@@ -407,6 +407,7 @@
 * [Creati.ai](https://creati.ai/)：AI 工具与智能体分类导航目录，收录 28,000+ 款，支持 9 种语言，提供每日 AI 资讯和月度排行。主动提交产品需付费。
 * [Tool Use Cases](https://tools.lalipublications.com/)：按具体任务（Vibe Coding、AI 编程智能体、代码调试、音视频等 30 个场景）分类的 AI 工具导航目录，可免费浏览。每款工具附一句话简介与官方定价说明。
 * [ChandlerAi](https://chandler.bet/)：国内可用的 AI 助手，可调用 GPT-4、Claude 3 Opus、Gemini、DALL·E 等先进模型。需要付费。
+* [Whizi](https://whizi.io/)：多模型 AI 聊天应用，一个订阅即可使用 GPT、Claude、Gemini、Grok、DeepSeek 等 280+ 个模型，对话中可随时切换模型。还支持图片和视频生成、与文件和 PDF 对话、带来源的深度研究。支持网页、iOS 和 Android。需要付费，有免费试用。
 
 ### 图像处理 / 图形设计 / UI 设计
 
