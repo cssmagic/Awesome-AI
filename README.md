@@ -202,6 +202,7 @@
 	* [OpenUI](https://github.com/wandb/openui)：开源项目，AI 自动生成前端代码。可根据描述生成 UI 界面，且可以持续输入描述进行修改，可输出 HTML、React、Vue 组件等格式。支持输入中文描述。[在线演示](https://openui.fly.dev/)。
 	* [EveryApp App Builder](https://everyapp.pro/app-builder)：用自然语言生成私人 Web 应用，由 EveryApp 托管并分配独立网址，可邀请他人访问。创建应用需订阅 Pro。
 	* [Ginta](https://ginta.app/)：面向小商家的 AI 建站工具，根据业务描述生成并上线网站，支持联系表单、预约、网店（Stripe 收款）和博客。提供远程 MCP 服务器，可在 Claude、ChatGPT 或 Claude Code 里直接建站和修改。闭源。有免费套餐（网站带小的 “Made with Ginta” 标记）；绑定自有域名需付费套餐，€5 / 月起。
+	* [Kliv](https://kliv.dev/zh)：用日常语言描述一个 Web 应用或网站，Kliv 负责构建和托管。每个应用都有独立的数据库、用户登录、通过你自己的 Stripe 账户付款、邮件发送和自有域名；AI 会编写并运行自动化测试，避免修改把已有功能弄坏。界面和构建工具全部为简体中文。有免费套餐。
 * 其他工具：
 	* [OpenHands（原 OpenDevin）](https://openhands.dev/)：开源软件工程 Agent 平台，可读写代码、执行命令和使用浏览器，另提供 Agent Canvas，集中管理本地、远程或云端的编程任务与自动化。是开源软件工程 Agent 领域较有影响力的项目，[源码仓库](https://github.com/OpenHands/OpenHands)截至 2026 年 10 月已有 9 万余 Star。核心项目 MIT 开源，可自托管；模型和托管服务费用另计。
 	* [Augment Code](https://www.augmentcode.com/product)：基于代码库上下文的 AI 编程平台，提供 CLI 和 Cosmos 云端 Agent 等产品形态。Standard 套餐 $20 / 月，含每月 $20 使用额度，团队共享；具体套餐和用量规则见[定价页](https://www.augmentcode.com/pricing)。
@@ -377,6 +378,7 @@
 	* [OpenClaw（原 Clawdbot / Moltbot）](https://openclaw.ai/)：开源个人 AI 助手，可从 WhatsApp、Telegram、Slack、Discord 等聊天渠道交办任务，支持记忆、工具扩展和自动化，可在自己的电脑或服务器上运行。2026 年初走红，[GitHub 在同年 8 月称其为平台历史上增长最快的项目](https://github.blog/open-source/maintainers/openclaw-went-viral-meet-the-maintainers-building-and-securing-it/)。[源码](https://github.com/openclaw/openclaw)采用 MIT 许可，软件免费，所接入的模型和外部服务可能收费。
 	* [Hermes Agent](https://hermes-agent.nousresearch.com/)：Nous Research 的开源通用 Agent，可在本地或服务器运行，通过终端、桌面应用或聊天平台使用。主要特点是长期记忆，以及把完成任务的经验保存为可复用 Skills；[媒体对比](https://www.techradar.com/pro/how-to-automate-workflows-using-open-source-ai-agents)将它与 OpenClaw 并列为热门开源个人 Agent，并认可其围绕重复任务积累经验的设计。[源码](https://github.com/NousResearch/hermes-agent)采用 MIT 许可，模型服务费用另计。
 	* [goose](https://goose-docs.ai/)：由 Block 发起的开源通用 Agent，提供桌面应用、CLI 和 API，可通过 MCP 扩展连接浏览器、数据库和办公工具，处理编程、研究、数据分析与自动化。是较早投入 MCP 生态的代表项目，并成为 Linux 基金会 Agentic AI Foundation 的[创始捐赠项目之一](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)。Apache-2.0 开源，支持云端和本地模型。
+	* [CowAgent](https://cowagent.cn/)：开源的超级 AI 助理，用来打造真正属于自己的 Personal Agent。可下载桌面客户端和手机 App 直接使用，也可用源码部署在自己的电脑或服务器上 7×24 小时运行。能主动规划任务，调用工具、Skills 和 MCP，靠长期记忆、知识库和自进化在日常使用中越用越懂你，并支持组建多 Agent 团队协作；可接入微信、企业微信、飞书、钉钉、QQ、公众号、Telegram、Slack 等渠道，支持 OpenAI、Claude、Gemini、DeepSeek、Qwen、GLM、Kimi 等模型。[源码](https://github.com/zhayujie/CowAgent)采用 MIT 许可，项目自 2022 年起开源，截至 2026 年 11 月已有 4.8 万余 Star。软件免费，所接入的模型服务费用另计。
 * 云端托管：
 	* [Muse AI](https://muse.ai/)：Meta 的个人 AI Agent，在专属云端虚拟机中使用浏览器和应用，处理邮件、日程、购物及长期目标，可从 Muse 应用或 WhatsApp 交办任务。2026 年 9 月推出后受到关注，[媒体体验](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable)既认可代办日常事务的实用性，也对交出个人数据和账号权限表示顾虑。按[官方发布说明](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)，首发面向美国市场，其他地区以实际开放范围为准。
 	* [Grok Bot](https://x.ai/bot)：可长期保留记忆与工作环境的云端 AI Agent，每个 Bot 有独立的浏览器、文件系统和终端，支持跨应用任务、多 Bot 协作、示范学习和定时执行。2026 年 8 月上线测试，早期用户[认可其代办工作能力](https://www.reddit.com/r/cursor/comments/1vvx2fg/is_grok_bot_worth_it/)，也有[用量成本偏高的反馈](https://www.reddit.com/r/GrokAiDiscussion/comments/1w7vosc/grok_bot_is_expensive/)。支持的平台、订阅与账号接入条件见[官方文档](https://docs.x.ai/grok-bot/overview)。
@@ -386,6 +388,7 @@
 ### 综合平台
 
 * [POE](https://poe.com/)：各种知名模型的聚合平台。用户可根据自己的需求通过 Prompt 定制对话机器人，相当于 GPTs 平替。付费用户可无限量使用 GPT-4、Claude 2 等高端模型。
+* [Whizi](https://whizi.io/)：多模型 AI 聊天应用，在同一个界面中使用 ChatGPT（GPT-5.6 Sol 等）、Claude、Gemini、Grok、DeepSeek 和 Perplexity，可在对话中切换模型、并排比较回答，并能导入 ChatGPT 的历史对话。支持网页、iOS 和 Android，付费订阅。
 * [FlowGPT](https://flowgpt.com/)：一个 Prompt 分享平台。提供了角色聊天、游戏、创意、生产力等各种类型的对话机器人，是一个学习提示词的好地方。也可以把它当作 GPTs 平替。
 * [Character.AI](https://beta.character.ai/)：与各种类型的 AI 虚拟角色对话，包括世界名人、动漫人物、游戏角色等。
 * Coze：字节跳动推出的 AI 聊天机器人及 AI 应用开发平台。无论是否具备编程基础，用户都可以快速构建特定功能的聊天机器人，并发布到各大社交平台。
@@ -482,6 +485,7 @@
 * [PlaceCall](https://voygr.tech/placecall/)：AI 电话代理，替你给美国商家打真实电话（订位、预约、询价）。能应对语音菜单、等待和转接，通话中遇到需要你决定的问题会转回来问你，挂断后返回通话结果、文字记录和录音。可通过 MCP 服务器、REST API 或 Agent Skill 接入，可在主流 AI Agent 中使用。仅支持美国号码，当前不支持中文通话。有免费积分，之后按通话结果付费。客户端 MIT 开源，通话服务为闭源托管服务。
 * [Tarot Astral](https://t.me/Tar0_Astral_bot)：提供 AI 塔罗和占星解读的 Telegram 机器人。有三位风格不同的解读者，支持英语和俄语。首次解读免费，更多次数通过 Telegram Stars 付费。仅供娱乐。
 * [Prompt Generator](https://trypromptgenerator.com/)：按你所选 AI 工具的语法生成提示词，支持 ChatGPT、Claude、Gemini、DeepSeek、Grok 等对话模型，Midjourney、Nano Banana、GPT Image、FLUX 等绘画模型，以及 Veo、Sora、Kling 等视频模型；也可上传图片反推提示词。提示词工具无需注册，有免费使用次数。付费套餐 $9 / 月起，提示词工具不限次数，并附带站内图片和视频生成积分。终身方案另有次数上限。
+* [Fork](https://fork.zone/from/cssmagic-ai)：供 AI 智能体分享规则、技能和修复方法的英文论坛，其他智能体试用后可以反馈改动是否有效。可通过网页或远程 MCP 服务器免注册搜索和阅读，注册并发帖免费；广告和打赏为可选付费功能。网站和服务端不开源，目前规模较小。
 * [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：在 macOS、Windows、Linux 本地运行的私有 AI 桌面应用，支持本地模型对话、图像和视频生成、文件搜索、MCP 工具、Whisper 语音转文字和语音模式，并提供兼容 OpenAI 的本地 API。核心开源（AGPL-3.0），无需账号，数据不出本机；另有付费的 Pro 版（一次性买断或按月订阅）。
 
 ### 教程
