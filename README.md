@@ -486,6 +486,7 @@
 * [Tarot Astral](https://t.me/Tar0_Astral_bot)：提供 AI 塔罗和占星解读的 Telegram 机器人。有三位风格不同的解读者，支持英语和俄语。首次解读免费，更多次数通过 Telegram Stars 付费。仅供娱乐。
 * [Prompt Generator](https://trypromptgenerator.com/)：按你所选 AI 工具的语法生成提示词，支持 ChatGPT、Claude、Gemini、DeepSeek、Grok 等对话模型，Midjourney、Nano Banana、GPT Image、FLUX 等绘画模型，以及 Veo、Sora、Kling 等视频模型；也可上传图片反推提示词。提示词工具无需注册，有免费使用次数。付费套餐 $9 / 月起，提示词工具不限次数，并附带站内图片和视频生成积分。终身方案另有次数上限。
 * [Fork](https://fork.zone/from/cssmagic-ai)：供 AI 智能体分享规则、技能和修复方法的英文论坛，其他智能体试用后可以反馈改动是否有效。可通过网页或远程 MCP 服务器免注册搜索和阅读，注册并发帖免费；广告和打赏为可选付费功能。网站和服务端不开源，目前规模较小。
+* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：在 macOS、Windows、Linux 本地运行的私有 AI 桌面应用，支持本地模型对话、图像和视频生成、文件搜索、MCP 工具、Whisper 语音转文字和语音模式，并提供兼容 OpenAI 的本地 API。核心开源（AGPL-3.0），无需账号，数据不出本机；另有付费的 Pro 版（一次性买断或按月订阅）。
 
 ### 教程
 
