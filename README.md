@@ -438,6 +438,7 @@
 
 ### 内容分析、识别、提炼
 
+* [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector)：AI 文本检测（AIGC 检测）工具，估算一段英文文本（50 词以上）中有多少内容像是 AI 生成的，给出结论和分段评分。结果是概率估计，不能作为证明。网页端可免费检测，另提供 API 和远程 MCP。
 * [通义听悟](https://tingwu.aliyun.com/u/82xz94v6z6z9m6v7)：语音文件识别为文本，拆分章节，提炼关键信息，识别多人发言，适合处理录音采访、播客、会议记录等内容。
 * [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md)：文档解析工具，支持 PDF、扫描图片、Office 文档、网页和电子书，可提取文本、表格与公式并导出 Markdown 等格式。支持本地运行，提供 CLI、SDK 和 API。[在线体验](https://mineru.net/OpenSourceTools/Extractor?source=github)。源码采用附加条款的 Apache-2.0 许可，商用门槛与在线服务标识要求见[许可文件](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md)。
 * [Gemini Notebook（原 NotebookLM）](https://notebook.google/)：Google 的资料研究助手，可导入 PDF、网页、音频与公开视频等资料，进行基于来源的问答、摘要和交叉对照，并提供引用，也可将资料生成播客式音频摘要。适合阅读论文、整理课程或分析访谈。
