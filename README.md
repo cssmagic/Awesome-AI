@@ -463,6 +463,7 @@ This list is updated regularly.
 
 * [AdIntelli](https://adintelli.ai/) — an in-chat advertising platform for AI app developers. Apply to show ads in your assistant. Its reliability has yet to be verified.
 * [Pulse](https://pulsecorp.co) — run AI-led customer interviews and generate market research reports with quotations from the original interviews. Supports voice, video, text chat, phone, and WhatsApp. You can apply for a free study with up to 10 participants and agree on the scope with the team before starting. Paid options are available.
+* [MimikFlow](https://mimikflow.com/) — an AI SDR for B2B sales. It finds leads showing buying signals (fundraising, hiring, a new role), people who engage with your or competitors' posts, and profile visitors, then follows up on LinkedIn, email, and WhatsApp and finds phone numbers for a call list that you work yourself. An AI setter answers replies and books meetings. Paid, from 97 EUR/month, with a 14-day free trial.
 
 ### Model Inference Platforms
 
