@@ -19,19 +19,16 @@
 
 ### OpenAI GPT / ChatGPT <a name="gpt"></a>
 
-* 简介：OpenAI 的 GPT 系列模型是全球最先进的大型语言模型之一。GPT 的原义是 “生成式预训练变换器”。目前全球最火的 AI 应用产品 ChatGPT 就是基于 GPT 模型实现的。
-* 官网：https://openai.com/api/
-* API：
-	* 定价：https://developers.openai.com/api/docs/pricing
-	* 官方文档：https://platform.openai.com/docs/overview
-* Web 产品（ChatGPT）： <a name="chatgpt"></a>
-	* 简介：ChatGPT 是目前全球最热门的 AI 应用产品，是一款能以自然语言对话进行交互的 AI 助手。除了对话之外，它还集成了绘画、代码解释器等功能。2022 年 11 月 30 日上线，2023 年 11 月推出 GPTs（自定义 ChatGPT），2024 年 1 月推出 GPTs 商店，持续引领 AI 领域的热潮。
-	* 入口：https://chatgpt.com/
-	* 定价（部分常用套餐，美元）：
-		* ChatGPT Free：免费。
-		* ChatGPT Plus：$20 / 月。
-		* ChatGPT Business：年付折合 $20 / 月 / 人，至少 2 人；月付 $25 / 月 / 人。
-		* 完整套餐、功能和使用额度见[官方说明](https://learn.chatgpt.com/docs/pricing)。ChatGPT 订阅与 API 调用单独计费。
+* 简介：GPT 是“生成式预训练变换器”的缩写。OpenAI 的 GPT 系列模型可理解文本和图像，也能编写代码。提供 Astra、Sol、Terra、Luna 等不同规格的模型，适合不同场景和成本需求。
+    * API：[快速入门](https://developers.openai.com/api/docs/quickstart) · [定价](https://developers.openai.com/api/docs/pricing)。GPT-6.2 的工具调用通过 Responses API 接入。
+    * OpenAI Agents SDK 提供 [Python](https://github.com/openai/openai-agents-python) 和 [TypeScript](https://github.com/openai/openai-agents-js) 版本，可给智能体配置工具、将子任务交给其他智能体，并追踪一次任务的执行过程。
+* 开放权重模型：[gpt-oss](https://openai.com/open-models/) 提供 20B 和 120B 两种规格，可在自己的设备或服务器上运行和微调，采用 Apache 2.0 许可。
+* ChatGPT： <a name="chatgpt"></a>
+    * OpenAI 于 2022 年 11 月 30 日推出的 AI 助手。2023 年 11 月推出自定义 GPT，次年 1 月上线 GPT 商店。
+    * [网页版](https://chatgpt.com/)可通过对话写作、分析上传的文件或生成图片。在[桌面应用](https://learn.chatgpt.com/docs/app)中可切换到 Work 模式，让它操作浏览器、使用插件或按计划执行任务。
+    * 自定义 GPT（GPTs）正迁移到插件。常规停用日期定为 2026 年 12 月 11 日，部分企业工作区有不同安排。创建者可迁移指令和知识文件，自定义 Actions 需单独配置，详见[官方迁移说明](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)。
+    * 定价（美元）：Free 免费，Go 每月 $8，Plus 每月 $20。Pro 有每月 $100、$200、$500 三档。Business 标准席位至少 2 人，年付折合每人每月 $20，月付每人 $25。各档功能和额度见[套餐对照](https://learn.chatgpt.com/docs/pricing)。
+    * API 按用量计费。符合条件的 Pro 和 Business 订阅可关联 API 组织领取抵用额度，具体金额、到期时间和领取条件见[官方说明](https://developers.openai.com/api/docs/guides/chatgpt-api-credits)。
 
 ### Claude
 
@@ -102,14 +99,15 @@
 	* [阶跃星辰](https://www.stepfun.com/)：宣称在图像理解、多轮指令跟随、数学能力、逻辑推理、文本创作等方面性能达到业界领先水平。
 		* Web 产品（跃问）：https://stepchat.cn/chats/new
 		* API 文档：https://platform.stepfun.com/docs/zh/welcome
-	* [面壁智能 / MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V/blob/main/README_zh.md)：面壁智能出品的端侧多模态大模型系列，接受图像和文本输入，提供高质量的文本输出。可运行于手机、平板等智能终端进行推理。MiniCPM-V 2.6 以极小的参数量实现了 GPT-4V 级别的性能。
+	* [面壁智能 / MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V/blob/main/README_zh.md)：面壁智能出品的端侧多模态大模型系列，接受图像和文本输入，提供高质量的文本输出。可运行于手机、平板等智能终端进行推理。在团队公布的 [OpenCompass 单图理解评测](https://huggingface.co/openbmb/MiniCPM-V-2_6)中，8B 参数的 MiniCPM-V 2.6 得分超过 GPT-4V。
 		* 体验地址：https://huggingface.co/spaces/openbmb/MiniCPM-V-2_6
 	* 开源的中文 LLM：https://github.com/HqWu-HITCS/Awesome-Chinese-LLM
 * 图片识别 API：
-	* GPT-4V：https://platform.openai.com/docs/guides/vision
+	* [OpenAI 图像理解](https://developers.openai.com/api/docs/guides/images-vision)：向支持视觉输入的 GPT 模型提交图片和问题，比如读取截图里的文字，或对比两张照片的差异。
 	* Gemini Pro Vision：https://ai.google.dev/tutorials/rest_quickstart#text-and-image_input
 * 人性化的聊天机器人：
 	* [Pi](https://pi.ai/)：人性化的 AI 对话助手。
+	* [GPT-Live](https://developers.openai.com/api/docs/models/gpt-live-1.1)：面向开发者的实时语音对话模型。GPT-Live-1.1 可在说话时继续听用户输入，适合需要随时插话或切换语言的语音助手。
 	* [Hume AI](https://www.hume.ai/)：能识别语音情绪的 AI 模型，提供 API。提供了一个 [在线演示](https://demo.hume.ai/)，可以与 AI 机器人语音对话。
 * [Artificial Analysis](https://artificialanalysis.ai/)：大模型性能多维度测评排行榜。
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
@@ -123,16 +121,13 @@
 
 ### Codex <a name="codex"></a>
 
-* 简介：OpenAI 的 AI 编程服务，可理解代码库、实现功能、修复问题、运行命令和审查改动。提供 CLI、桌面客户端、IDE 插件及云端任务等多种使用方式，适合从日常代码修改到持续跟进项目任务。
+* 简介：OpenAI 的编程助手，可在代码库中实现功能、修复问题、运行测试，也可审查改动并解释原因。
 * 产品形态与入口：
 	* [桌面客户端](https://learn.chatgpt.com/docs/app)：在 ChatGPT 桌面应用中使用 Codex，支持 macOS、Windows 和 Linux，可集中管理多个项目与任务，查看文件和工作结果。
-	* [Codex CLI](https://learn.chatgpt.com/docs/codex/cli)：在终端中操作本地代码库，可交互使用，也可接入脚本与 CI。
-	* 另提供 IDE 插件与 Codex Cloud，可在编辑器中工作，或将任务交给云端环境执行。
-* 定价（包含在 ChatGPT 相应套餐中）：https://learn.chatgpt.com/docs/pricing
-	* Free / Go：免费 / $8 / 月，提供桌面端的入门体验，模型和功能受限，具体以开放范围为准。
-	* Plus：$20 / 月，可使用 CLI、IDE 插件及云端任务等功能。
-	* Pro：有 $100、$200、$500 / 月三个档位，包含 Plus 功能，并提供更多使用额度。
-	* Business：年付折合 $20 / 月 / 人，至少 2 人；月付 $25 / 月 / 人。提供团队工作区和管理能力；Enterprise、Edu 另行联系销售。
+	* [Codex CLI](https://learn.chatgpt.com/docs/codex/cli)：在终端里修改本地项目，可用 `codex exec` 从脚本或 CI 调用。[源码](https://github.com/openai/codex)采用 Apache 2.0 许可。
+	* [IDE 插件](https://learn.chatgpt.com/docs/codex/ide)：在 VS Code 等兼容编辑器中，可直接引用打开的文件或选中的代码，就地查看改动。Xcode 和 JetBrains IDE 也提供各自的集成。
+	* [Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments)：每项任务有独立的云端工作区，可预设代码库、依赖和工具，本机关机后任务仍可继续。
+* 定价：Codex 与 ChatGPT Work 共用套餐额度。Free 和 Go 提供有限的桌面体验，Plus 增加 CLI、IDE 插件及云端集成，Pro 提供更高额度。在 CI 等环境中也可使用 API Key 按用量付费。见[各入口与套餐对照](https://learn.chatgpt.com/docs/pricing)。
 
 ### Claude Code <a name="claude-code"></a>
 
@@ -194,6 +189,7 @@
 	* [Imagera Code](https://imagera.ai/code)：在终端运行的 AI 编程 Agent，可读取和修改项目代码、运行命令和测试，支持非交互运行（`imagera-code run`，用于脚本和 CI），并可把 MCP 服务器作为工具。一个订阅可使用 Claude、GPT、Gemini 等数百个模型，用量额度每 3 小时重置，另有每周上限。通过 `npm i -g imagera-code` 安装，支持 macOS、Linux 和 Windows。
 		* 定价：专属订阅每月 20 美元起。已有 Imagera 付费套餐的用户也可按积分使用。
 * 网页设计与生成工具：
+	* [ChatGPT Sites](https://chatgpt.com/features/sites/)：用对话创建并发布网站或小应用，比如团队看板、计算器。可在预览中反复调整，再选定访问者、分享给工作区或公开发布，支持绑定自己的域名。公测面向符合条件的付费套餐。
 	* [Bolt.new](https://bolt.new/)：StackBlitz 出品的 AI 编程工具，可在线生成、编辑、运行、部署全栈网站，一站式解决网站开发需求。支持多种基于 JS 的前后端技术栈。
 	* [Lovable](https://lovable.dev/)：通过对话创建和修改网站、全栈应用，可视化调整界面，并提供后端、身份认证和部署能力。是 Vibe Coding（用自然语言描述需求来编程）的热门产品；[Zapier 的实测对比](https://zapier.com/blog/lovable-vs-bolt/)尤其认可其界面观感和面向非技术创业者的易用性。
 	* [Replit Agent](https://replit.com/products/agent)：集成在 Replit 云端开发平台中的 AI Agent，可通过对话创建应用，并在同一环境中运行、调试和部署。与 Lovable、Bolt 同为 Vibe Coding 热门工具；[实测对比](https://zapier.com/blog/lovable-vs-bolt/)认为它支持的应用类型和基础设施控制更灵活，但上手门槛也更高。Agent 用量和云资源按相应套餐计费。
@@ -213,8 +209,7 @@
 	* [CurlShot](https://curlshot.com/)：网页截图 API，并提供 MCP 服务器，让 Claude Code、Cursor 等 AI 编程 Agent 能 “看到” 网页。一次 HTTP 请求即可把 URL、HTML 或 Markdown 渲染为 PNG、JPEG、WebP、PDF 或滚动视频（MP4、WebM、GIF），基于真实浏览器（Headless Chromium）。另提供 OpenAPI 3.1、llms.txt 和 n8n 社区节点。有免费额度，付费套餐按截图额度订阅。
 	* [Frink](https://frink.dev/)：本地运行的 AI 编程 Agent 工作台，提供多 Agent 并行、可视化工作流、定时触发及人工审批节点。工作流支持 Claude Code 和 Codex，另提供其他 Agent 的预览接入。MIT 开源，本地运行，支持 macOS 和 Linux。软件免费，所接入的 Agent／模型服务费用另计。
 	* [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API)：Apache-2.0 开源的自托管工具，让已有的网页或脚本通过 OpenAI 兼容接口调用本机已接入的 Codex、Claude Code 等编程助手。自带无需模型账号的离线样例；调用真实智能体仍使用各自的账号与额度。
-	* [Codex with ChatGPT](https://github.com/XiaoDuoYa/codex-with-chatgpt)：让 ChatGPT 网页版负责代码规划与审查，Codex 负责执行修改和测试，通过只读 MCP 按需读取本地工作区。需配置 ChatGPT 连接器和公网隧道，并自备相关账号。非官方社区项目，MIT 开源。
-	* [CC Switch](https://github.com/farion1231/cc-switch)：AI 编程工具配置管理器，可为 Claude Code、Codex、Gemini CLI 等工具切换 API 供应商，统一管理 MCP、Skills 和提示词。支持 Windows、macOS 和 Linux。MIT 开源，模型服务费用另计。
+	* [CC Switch](https://github.com/farion1231/cc-switch)：AI 编程工具配置管理器，可为 Claude Code、Codex、Gemini CLI 等工具切换 API 供应商，统一管理 MCP、Skills 和提示词，也可查看 ChatGPT 订阅的额度重置时间和 Codex 积分余额。支持 Windows、macOS 和 Linux。MIT 开源，模型服务费用另计。
 	* [Orbi](https://orbi.build/zh/)：面向 GitHub 的 AI 编程交付工具。给 Issue 添加 `ai-ready` 标签后，在独立工作区实现和测试，通过独立 AI 会话评审与修复，并在满足合并条件后自动合并 PR。AGPL-3.0 开源，可自托管；模型服务费用另计，另有提供有限免费试用的付费 Cloud 托管版。
 	* [deed.page](https://deed.page)：面向 AI 编程 Agent 的静态网站托管服务，通过 HTTP API、MCP 或 [Agent Skill](https://github.com/f-o-x11/deed-page-skill) 发布 HTML 页面或静态文件夹，无需注册账号，生成的公开链接默认无到期时间。单次发布请求上限为 4 MB，较大站点需分步上传，详见[文档](https://deed.page/docs)。
 		* 定价：有额度限制的免费套餐及付费订阅。
@@ -236,7 +231,8 @@
 		* 至尊版套餐（60h Fast Time + Unlimited Relax Time）：$120 / 月
 
 * [OpenAI 图像生成 / GPT Image](https://developers.openai.com/api/docs/guides/image-generation)<a name="dall-e"></a>：OpenAI 的图像生成与编辑模型，可通过提示词创建图片或修改现有图片。开发者可通过 Images API 或 Responses API 接入，API 单独计费。
-	* [GPT Image 2](https://developers.openai.com/api/docs/models/gpt-image-2) / ChatGPT Images 2.0：2026 年 4 月推出，支持灵活尺寸和高保真参考图输入。文字排版、多语言文字和复杂指令跟随是这一代的主要看点，发布时受到设计与营销类媒体的关注。API 模型名为 `gpt-image-2`；同系列后续已有 2.5 模型，接入时以官方文档为准。
+	* [GPT Image 2.6](https://developers.openai.com/api/docs/guides/image-generation#gpt-image-26)：Flare 适合快速出多版草图，Sunburst 适合精细成图和编辑。可在参考图上标出要改的区域，也能通过 Image API 生成 SVG 或动态 GIF。
+	* [ChatGPT Images](https://chatgpt.com/images/) 是直接在 ChatGPT 里创作和修改图片的入口。2026 年 4 月发布的 [ChatGPT Images 2.0](https://openai.com/index/introducing-chatgpt-images-2-0/) 加强了多语言文字排版，对应的 API 模型为 [GPT Image 2](https://developers.openai.com/api/docs/models/gpt-image-2)。
 	* 历史模型：DALL·E 2 和 DALL·E 3 的 API 已于 2026 年 5 月 12 日停用，详见[官方弃用公告](https://developers.openai.com/api/docs/deprecations)。
 
 * [Nano Banana / Gemini 图像生成](https://deepmind.google/models/gemini-image/)：Google 的图像生成与编辑模型系列，可通过对话改图、融合参考图，并在连续编辑中保持人物和物体的一致性。初代于 2025 年 8 月因图像编辑效果走红。可在 Gemini 中使用，开发者可通过 Google AI Studio 和 API 接入。
@@ -277,7 +273,7 @@
 * [Stable Video Diffusion](https://stability.ai/stable-video)：Stability AI 发布的开源的视频生成模型。可本地部署。
 	* 简介：https://mp.weixin.qq.com/s/il3YahMQyw55KdQ7acxIow
 	* 教程：https://huggingface.co/docs/diffusers/main/en/using-diffusers/svd
-* [OpenAI Sora](https://openai.com/sora)：OpenAI 发布的视频生成模型。Sora 2 系列模型与 Videos API 已于 2026 年 9 月 24 日从 API 停用，详见[官方弃用公告](https://developers.openai.com/api/docs/deprecations)。
+* [OpenAI Sora（已停用）](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)：OpenAI 的视频生成产品。网页和 App 已于 2026 年 4 月 26 日停止服务，Sora 2 系列及 Videos API 于同年 9 月 24 日停用。官方说明附有历史作品的导出方式。
 * [可灵大模型](https://kling.kuaishou.com/) / [可灵AI](https://klingai.kuaishou.com/)：快手出品的视频生成大模型，支持文生视频、图生视频、视频续写等能力。支持最长 3 分钟高清视频生成，堪称 “中国版 Sora”。
 * [智谱清影](https://chatglm.cn/video)：智谱 AI 推出的视频生成工具，支持文生视频、图生视频等功能，比如 “老照片动起来” 等应用。可生成 10 秒、4K 分辨率、60 帧高清视频。目前免费开放，支持 API 调用。
 * [Vidu](https://www.vidu.studio/)：Vidu 是由清华大学朱军教授团队研发的 AI 视频生成器。支持生成高逼真度的 4 秒或 8 秒 1080p 高清视频。亮点包括生成速度快、角色一致性、支持写实和动漫风格、生成效果连续流畅等，可应用于游戏、影视、教育等领域。
@@ -349,6 +345,8 @@
 * [pyVideoTrans](https://pyvideotrans.com/)：开源视频翻译软件，一键字幕生成 + 字幕翻译 + 创建配音 + 合成 = 带字幕和配音的新视频。
 * [声之帆 VoxSail](https://voxsail.com/zh/)：在线音视频本地化工作台，处理已有音视频，将语音转录、字幕翻译、AI 配音与在线审校放在同一流程中，可按项目类型导出视频、音频、文稿及 SRT/ASS 字幕。提供一次性体验积分，持续使用需付费订阅，可在订阅有效期内加购积分。
 * [GVS 硬字幕提取](https://pyvideotrans.com/aiocr)：智能识别视频硬字幕，快速提取，支持中英文。
+* [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
+* [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 
 ### 其他创作工具
@@ -382,6 +380,7 @@
 	* [CowAgent](https://cowagent.ai/)：开源个人 AI 助理，可通过桌面客户端使用，或部署在自己的电脑和服务器上。支持任务规划、长期记忆、知识库、Skills、MCP 和多 Agent 协作，可接入微信、企业微信、飞书、钉钉、QQ、Telegram、Slack 等渠道及多家模型服务。手机 App 处于公测阶段。[源码](https://github.com/zhayujie/CowAgent)采用 MIT 许可，软件免费，模型服务费用另计。
 	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：支持 macOS、Windows 和 Linux 的本地 AI 桌面应用，可运行模型对话、图像和视频生成、文档问答、Whisper 语音转文字及语音模式，支持 MCP，并提供兼容 OpenAI 的本地 API。模型推理在本机完成，核心功能免费、无需账号，采用 AGPL-3.0-only 许可。另有闭源 Pro 版，增加屏幕记忆、会议转写等功能，支持买断或按月订阅。
 * 云端托管：
+	* [ChatGPT dots](https://chatgpt.com/dots/)：可持续交办任务的个人 AI 助手。每个 dot 有自己的云端电脑和浏览器，可连接日历、邮件等工具，定期跟进事项，再通过 ChatGPT、短信或邮件反馈。按[官方发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)，个人用户须年满 18 岁，并在开放地区使用 Plus 或 Pro 套餐。Business 和 Enterprise 也提供入口。
 	* [Muse AI](https://muse.ai/)：Meta 的个人 AI Agent，在专属云端虚拟机中使用浏览器和应用，处理邮件、日程、购物及长期目标，可从 Muse 应用或 WhatsApp 交办任务。2026 年 9 月推出后受到关注，[媒体体验](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable)既认可代办日常事务的实用性，也对交出个人数据和账号权限表示顾虑。按[官方发布说明](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)，首发面向美国市场，其他地区以实际开放范围为准。
 	* [Grok Bot](https://x.ai/bot)：可长期保留记忆与工作环境的云端 AI Agent，每个 Bot 有独立的浏览器、文件系统和终端，支持跨应用任务、多 Bot 协作、示范学习和定时执行。2026 年 8 月上线测试，早期用户[认可其代办工作能力](https://www.reddit.com/r/cursor/comments/1vvx2fg/is_grok_bot_worth_it/)，也有[用量成本偏高的反馈](https://www.reddit.com/r/GrokAiDiscussion/comments/1w7vosc/grok_bot_is_expensive/)。支持的平台、订阅与账号接入条件见[官方文档](https://docs.x.ai/grok-bot/overview)。
 	* [Manus](https://manus.im/)：通用 AI Agent，可在云端执行研究、数据分析、网站开发和文档制作，也提供桌面、移动端及自动化功能。2025 年 3 月因自主执行复杂任务的演示走红，是推动通用 Agent 出圈的代表产品。[Manus 2.0](https://manus.im/blog/introducing-manus-2-0)进一步整合文档、表格、幻灯片、网站和视频工作区；服务额度与云端资源按套餐计费。
@@ -389,20 +388,15 @@
 
 ### 综合平台
 
-* [POE](https://poe.com/)：各种知名模型的聚合平台。用户可根据自己的需求通过 Prompt 定制对话机器人，相当于 GPTs 平替。付费用户可无限量使用 GPT-4、Claude 2 等高端模型。
+* [Poe](https://poe.com/)：多模型聊天平台，可使用不同厂商的模型，也可通过提示词定制机器人。每个机器人按各自费率消耗积分，免费用户每天获得积分，订阅可增加额度。见[官方积分说明](https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs/)。
 * [Whizi](https://whizi.io/)：多模型 AI 聊天应用，可在同一对话中切换 GPT、Claude、Gemini 等模型，并排比较回答，并导入 ChatGPT 或 Claude 的历史对话。支持网页、iOS 和 Android，可用模型与用量依套餐而定。付费套餐月付 $15.99 起，另有 7 天付费体验，$0.99 起。
-* [FlowGPT](https://flowgpt.com/)：一个 Prompt 分享平台。提供了角色聊天、游戏、创意、生产力等各种类型的对话机器人，是一个学习提示词的好地方。也可以把它当作 GPTs 平替。
+* [FlowGPT](https://flowgpt.com/)：发现和发布社区创作的 AI 应用，可按用途浏览提示词、角色聊天、游戏、图像生成和编程工具。
 * [Character.AI](https://beta.character.ai/)：与各种类型的 AI 虚拟角色对话，包括世界名人、动漫人物、游戏角色等。
 * Coze：字节跳动推出的 AI 聊天机器人及 AI 应用开发平台。无论是否具备编程基础，用户都可以快速构建特定功能的聊天机器人，并发布到各大社交平台。
 	* 官网（海外版）：https://www.coze.com/
 	* 官网（国内版）：https://www.coze.cn/
 	* 中文文档（海外版）：https://www.coze.com/docs/zh_cn/welcome.html
 	* 中文文档（国内版）：https://www.coze.cn/docs/guides/welcome
-* [GPTsCopilot](https://chat.openai-now.com/)：第三方 GPTs 商店，提供 GPTs 中转访问服务。在 GPTs 的网址中，把 `openai.com` 改成 `openai-now.com` 就可以切换到 GPTsCopilot 提供的中转访问服务，无需成为 ChatGPT Plus 会员即可使用 GPTs。
-	* 定价：https://gptscopilot.ai/pricing
-		* 基础版（每天 5 积分）：免费
-		* 专业版（每月 1500 积分）：$9.99 / 月
-		* 按需付费方案：$5.99 / 500 积分 或 $9.99 / 1000 积分
 * [Toolify.ai](https://www.toolify.ai/)：AI 工具分类导航目录。
 * [There's An AI For That (TAAFT)](https://theresanaiforthat.com/)：提问我的需求可以用哪些 AI 工具来实现。
 * [RespawnStack](https://respawnstack.com/)：面向游戏开发者的精选 AI 工具目录。
@@ -411,7 +405,7 @@
 * [forkalt](https://forkalt.com/)：付费 AI 与专业软件的开源/免费替代品目录，附模型横向对比。
 * [Creati.ai](https://creati.ai/)：AI 工具与智能体分类导航目录，收录 28,000+ 款，支持 9 种语言，提供每日 AI 资讯和月度排行。主动提交产品需付费。
 * [Tool Use Cases](https://tools.lalipublications.com/)：按具体任务（Vibe Coding、AI 编程智能体、代码调试、音视频等 30 个场景）分类的 AI 工具导航目录，可免费浏览。每款工具附一句话简介与官方定价说明。
-* [ChandlerAi](https://chandler.bet/)：国内可用的 AI 助手，可调用 GPT-4、Claude 3 Opus、Gemini、DALL·E 等先进模型。需要付费。
+* [ChandlerAi](https://chandler.bet/)：第三方 AI 对话与写作助手，提供邮件起草等用法示例。付费套餐按月分配查询额度，见[积分说明](https://chandler.bet/FAQ/how-do-credits-work.html)。
 
 ### 图像处理 / 图形设计 / UI 设计
 
@@ -428,10 +422,12 @@
 ### 写作 / PPT 幻灯片
 
 * [Notion AI](https://www.notion.com/zh-cn/product/ai)：Notion 中的 AI 写作与工作助手，可起草文档、检索工作区信息，也可先建议修改，再由你逐项确认。AI 写作等核心功能包含在 Business 和 Enterprise 套餐中，Free 和 Plus 套餐提供限量试用；Custom Agents 等功能另行计费，详见[定价页](https://www.notion.com/zh-cn/pricing)。
+* [ChatGPT Space](https://chatgpt.com/features/space/)：把项目的页面和文件放在同一空间，团队可在同一份草稿上编辑、评论，也可让 ChatGPT 跟进资料变化来更新页面。适用于 Plus、Pro、Business 和 Enterprise 套餐。
 * [蛙蛙写作](https://www.wawawriter.com/)：国产写作模型，写长篇小说、视频脚本、论文等。免费试用 3000 字。
 * [ImagineYourBook](https://www.imagineyourbook.com/)：AI 写书工具，根据创意规划整本书结构并逐章起草小说、回忆录或非虚构作品，支持系列故事设定（story bible）保持多卷连贯，也能改写已有书稿，可导出 Word、EPUB。第一本 1 万字小书可免费写完，下载时开启 7 天试用（需绑定支付方式）。
 * [讯飞智文](https://zhiwen.xfyun.cn/)：Word、PPT 一键生成、AI 撰写助手、多语种互译、AI 自动配图、PPT 转演讲稿等。
 * [腾讯文档](https://docs.qq.com/desktop)：AI 助手提供生成 PPT、生成文档、生成表格、生成思维导图、生成收集表等功能。
+* [ChatGPT Slides](https://chatgpt.com/features/slides/)：从对话或模板生成演示文稿，可邀请同事逐页编辑、评论，也可让 ChatGPT 根据反馈修改。支持在线演示及导出到 PowerPoint 或 Google Slides。适用于 Pro、Business 和 Enterprise 套餐。
 * [Gamma](https://gamma.app/)：AI 设计助手，生成 PPT、文档和网页，优化现有 PPT 和文档。
 * [AiPPT.cn](https://www.aippt.cn/)：AI 一键生成 PPT。支持自动生成 PPT 大纲文案，文档秒变 PPT，支持多种模板，兼容 pptx 格式。
 * [ProcessOn](https://cmcm.link/p/processon)：老牌在线图表绘制工具，支持流程图、泳道图、思维导图、架构图、建筑平面图等等形式。支持 AI 自动生成图表。
@@ -443,6 +439,7 @@
 * [通义听悟](https://tingwu.aliyun.com/u/82xz94v6z6z9m6v7)：语音文件识别为文本，拆分章节，提炼关键信息，识别多人发言，适合处理录音采访、播客、会议记录等内容。
 * [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md)：文档解析工具，支持 PDF、扫描图片、Office 文档、网页和电子书，可提取文本、表格与公式并导出 Markdown 等格式。支持本地运行，提供 CLI、SDK 和 API。[在线体验](https://mineru.net/OpenSourceTools/Extractor?source=github)。源码采用附加条款的 Apache-2.0 许可，商用门槛与在线服务标识要求见[许可文件](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md)。
 * [Gemini Notebook（原 NotebookLM）](https://notebook.google/)：Google 的资料研究助手，可导入 PDF、网页、音频与公开视频等资料，进行基于来源的问答、摘要和交叉对照，并提供引用，也可将资料生成播客式音频摘要。适合阅读论文、整理课程或分析访谈。
+* [ChatGPT 深度研究 / Deep research](https://chatgpt.com/features/deep-research/)：围绕一个问题查阅多个来源，可指定网站、上传文件或接入资料库，最后得到带引用的报告。适合做产品调研或追溯某个结论的原始出处。
 * [Elicit](https://elicit.com/)：以超人速度分析论文。自动化耗时的研究任务，如总结论文、提取数据和汇总结论。
 * [Monica](https://monica.im/)：多功能 AI 工具箱，有浏览器插件、桌面应用和移动 App。最为人熟知的功能是基于网页内容的总结和问答。
 * 剪映：可识别语音生成字幕。
@@ -455,6 +452,7 @@
 > RAG：Retrieval-Augmented Generation，检索增强生成。是目前基于 LLM 实现 “外挂知识库” 的主流技术方案。
 
 * [SiteGPT](https://sitegpt.ai/)：基于你的官网内容和上传文档创建客服机器人，解答客户的咨询。
+* [OpenAI File Search](https://developers.openai.com/api/docs/guides/tools-file-search)：Responses API 内置的托管文件检索工具。将文档上传到向量库后，模型可结合关键词和语义检索回答问题，适合给自己的应用接入产品手册或内部资料。
 * [Dify](https://docs.dify.ai/zh/home)：LLM 应用开发平台，支持各种大模型，提供 Prompt 编排、RAG、Agent 框架、工作流编排等功能。
 * [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md)：基于深度文档理解的开源 RAG 引擎，支持文档解析、带引用的检索问答与 Agentic RAG。可将文档或数据集编译成 Wiki、知识图谱、树形索引、思维导图等结构，适合构建知识库与研究助手。
 * [MaxKB](https://github.com/1Panel-dev/MaxKB)：基于 LLM 大语言模型的知识库问答系统。开箱即用，支持快速嵌入到第三方业务系统。
@@ -462,8 +460,7 @@
 
 ### 广告 / 营销
 
-* [AdIntelli](https://adintelli.ai/)：面向 GPTs 生态的广告联盟（可靠性待验证）。
-* [GPT Wallets](https://gptwallets.co/)：为 GPTs 提供支付和数据分析解决方案。
+* [AdIntelli](https://adintelli.ai/)：面向 AI 应用开发者的对话内广告平台，可申请在自己的 AI 助手中展示广告（可靠性待验证）。
 * [Pulse](https://pulsecorp.co)：AI 主持的市场调研平台，开展客户访谈并生成带原始访谈引用的调研报告。支持语音、视频、文字聊天、电话和 WhatsApp。可申请最多 10 位参与者的免费调研，启动前需与团队确认范围；另有付费方案。
 
 ### API 聚合平台
@@ -492,6 +489,7 @@
 
 ### 教程
 
+* [OpenAI Cookbook](https://developers.openai.com/cookbook)：OpenAI 官方的 API 实战指南和代码示例，可按任务查找资料，再从[源码仓库](https://github.com/openai/openai-cookbook)下载 Notebook 运行。
 * [提示工程指南](https://www.promptingguide.ai/zh)
 * [通往 AGI 之路 / WayToAGI 的知识库](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e)
 * [AI 编程教程中文版](https://aiworkflowtutorials.com/)：面向中文开发者的 AI 编程教程站，覆盖 OpenAI Codex、Claude Code、Cursor、GitHub Copilot、Gemini CLI 等工具的入门、配置和实战教程。
