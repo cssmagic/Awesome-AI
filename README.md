@@ -113,6 +113,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Artificial Analysis](https://artificialanalysis.ai/) — leaderboards comparing language models across multiple performance measures.
 * [InferenceBench](https://inferencebench.io) — compares LLM inference costs and performance across models, GPUs, and cloud providers, including prices, throughput, context windows, and return on investment (ROI).
 * [ArtificialWatch](https://artificialwatch.com/) — checks major providers’ APIs every 60 seconds for new models and can alert you by email, browser notification, text message, or phone. A free plan is available.
+* [Free LLM API Hub](https://freellmapihub.com/) — an open dataset (MIT) of LLM API providers with free tiers or trial credits. Each entry has a check date and links to the provider’s docs, and the data is available as a no-auth JSON API, CSV and llms.txt.
 
 
 
