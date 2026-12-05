@@ -463,6 +463,7 @@ This list is updated regularly.
 
 * [AdIntelli](https://adintelli.ai/) — an in-chat advertising platform for AI app developers. Apply to show ads in your assistant. Its reliability has yet to be verified.
 * [Pulse](https://pulsecorp.co) — run AI-led customer interviews and generate market research reports with quotations from the original interviews. Supports voice, video, text chat, phone, and WhatsApp. You can apply for a free study with up to 10 participants and agree on the scope with the team before starting. Paid options are available.
+* [BulkPublish](https://www.bulkpublish.com/) — schedule and publish posts to 15 social media platforms from a web dashboard or REST API. A hosted [MCP server](https://www.bulkpublish.com/integrations/mcp-server/) lets MCP-compatible AI assistants draft, schedule, and publish posts on your connected accounts after sign-in. The free plan covers 3 channels and 1 post per day; paid plans add more channels and posts.
 
 ### Model Inference Platforms
 
