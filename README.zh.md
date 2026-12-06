@@ -113,6 +113,7 @@
 * [Artificial Analysis](https://artificialanalysis.ai/)：大模型性能多维度测评排行榜。
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
+* [Free LLM API Hub](https://freellmapihub.com/)：开放数据集（MIT），收录提供免费额度或试用额度的大模型 API 服务商，每条记录都注明核实日期并链接到服务商官方文档；提供无需认证的 JSON API、CSV 和 llms.txt。
 
 
 
