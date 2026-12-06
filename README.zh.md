@@ -467,6 +467,7 @@
 * [AdIntelli](https://adintelli.ai/)：面向 AI 应用开发者的对话内广告平台，可申请在自己的 AI 助手中展示广告（可靠性待验证）。
 * [Pulse](https://pulsecorp.co)：AI 主持的市场调研平台，开展客户访谈并生成带原始访谈引用的调研报告。支持语音、视频、文字聊天、电话和 WhatsApp。可申请最多 10 位参与者的免费调研，启动前需与团队确认范围；另有付费方案。
 * [MimikFlow](https://mimikflow.com/)：面向 B2B 销售的 AI SDR（销售开发代表）。自动寻找有购买信号的潜在客户（融资、招聘、新职位）、与你或竞争对手帖子互动的人以及主页访客，通过 LinkedIn、邮件和 WhatsApp 跟进，并找出电话号码生成待拨打名单（由你自己拨打）。AI setter 负责回复并预约会议。付费产品，每月 97 欧元起，可免费试用 14 天。
+* [BulkPublish](https://www.bulkpublish.com/)：社交媒体排期与发布工具，可通过网页后台或 REST API 向 15 个社交平台安排和发布帖子。提供托管的 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/)，登录授权后，支持 MCP 的 AI 助手可为已连接的账号起草、排期和发布帖子。免费版支持 3 个频道、每天 1 条帖子；付费套餐提供更多频道和发帖量。
 
 ### 模型推理平台
 
