@@ -220,6 +220,7 @@
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
 	* [LogBrew](https://logbrew.co/)：将应用错误归集为问题。通过 OAuth 授权项目后，AI 编程助手可借助托管的 [MCP 服务器](https://github.com/LogBrewCo/mcp)查看错误堆栈、相关日志和调用链。修改问题需单独授予写权限。MCP 服务器采用 Apache-2.0 许可，[Agent Skills](https://github.com/LogBrewCo/skills) 采用 MIT 许可。
 		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。
+	* [云起远程开发电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_cssmagic)：浏览器打开即用的远程开发云桌面，预装 VS Code、Claude Code、Codex、Gemini CLI、Cursor 等 AI 编程工具，无需在本地配置环境，换设备、出差时也能接着写代码。闭源商业服务，新用户可免费试用 6 小时，之后按月付费；AI 工具账号与模型订阅需自备，费用另计（Claude 账号需自备，限 Anthropic 支持的国家/地区使用）。
 
 
 
