@@ -218,6 +218,8 @@
 	* [agent-qa](https://github.com/vostride/agent-qa)：用自然语言测试网页、Android 和 iOS 应用的 QA Agent，保留运行证据，并通过 memidex 记忆引擎保存和复用已验证的测试经验。提供 CLI、可视化面板、MCP 和 Agent Skills。源码可见，采用限制竞争性用途的 FSL-1.1-ALv2；许可允许的用途无需软件费用，模型及外部浏览器／设备服务费用另计。
 	* [npmscan](https://github.com/salemalem/npmscan-mcp-plugin)：npm 依赖安全检查的 MCP 服务器与 Claude Code 插件，让 AI 编程 Agent 在推荐、安装或升级 npm 包之前，先检查恶意包、已知漏洞（OSV、GitHub Security Advisories、NVD）、仿冒包名、维护者变更、安装脚本和发布来源证明，也可审计整个 package.json / lockfile。远程 MCP 地址为 `https://npmscan.com/api/mcp`，只读、免费，无需注册或 API Key，每个 IP 限速 30 次／分钟。插件和 Skills 为 MIT 开源，服务端不开源；查询的包名和依赖清单会发送到 npmscan.com。
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
+	* [LogBrew](https://logbrew.co/)：错误追踪服务，同时收集日志和链路，AI 编程 Agent 可通过 MCP 读取。用 OAuth 连接托管 MCP 服务器 `https://logbrew.co/mcp` 后，Claude Code、Codex、Cursor 等 Agent 可在改代码前读取 issue 的堆栈，以及出错前后的日志和链路。修改 issue 需要单独授权写权限。[MCP 服务器](https://github.com/LogBrewCo/mcp)为 Apache-2.0 开源，[Agent Skills](https://github.com/LogBrewCo/skills) 为 MIT 开源。
+		* 定价：免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡；付费套餐提供更多用量。
 
 
 
