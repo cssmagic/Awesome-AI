@@ -220,7 +220,7 @@
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
 	* [LogBrew](https://logbrew.co/)：将应用错误归集为问题。通过 OAuth 授权项目后，AI 编程助手可借助托管的 [MCP 服务器](https://github.com/LogBrewCo/mcp)查看错误堆栈、相关日志和调用链。修改问题需单独授予写权限。MCP 服务器采用 Apache-2.0 许可，[Agent Skills](https://github.com/LogBrewCo/skills) 采用 MIT 许可。
 		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。
-  	* [DidItReset](https://diditreset.com/)：免费、无需注册的网站，记录已核实的 OpenAI Codex 用量上限全球重置和 banked reset，并提供 24/48 小时重置预测以及个人每周重置倒计时。
+	* [DidItReset](https://diditreset.com/)：免费、无需注册的网站，记录已核实的 OpenAI Codex 用量上限全球重置和 banked reset，并提供 24/48 小时重置预测以及个人每周重置倒计时。
 
 
 
