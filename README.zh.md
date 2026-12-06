@@ -268,6 +268,7 @@
 * [通义万相 / Wan](https://wan.video/)：阿里的视频生成模型及在线创作平台。开放权重的 [Wan2.2](https://github.com/Wan-Video/Wan2.2)支持文生视频、图生视频，也提供声音驱动、角色动画等模型，可结合 ComfyUI 和 Diffusers 本地运行。已形成较丰富的社区工作流，是本地视频生成领域较有影响力的模型系列；在线服务与开放权重版本的能力、许可需分别查看。
 * [LTX / LTX-2](https://ltx.io/)：Lightricks 的视频创作平台及音视频生成模型系列，支持同步生成画面与声音，并提供开放权重、本地推理、LoRA 训练及 API。是开放权重音视频生成领域的代表性项目，ComfyUI 也为其版本发布提供[原生接入支持](https://blog.comfy.org/p/ltx-23-day-0-supporte-in-comfyui)。[源码和模型入口](https://github.com/Lightricks/LTX-2)，商用与部署条件依具体版本许可而定。
 * [Runway](https://runway.com/)：云端 AI 创作平台，可在同一工作区生成和编辑视频、图片与音频。提供自有及第三方创作模型，另有面向开发者的 API。免费版提供一次性 125 credits，付费套餐与额度见[定价页](https://runway.com/pricing)。[开始创作](https://app.runwayml.com/)。
+* [Giky API](https://gikyapi.com/)：面向应用开发和自动化工作流的托管 REST API，支持文生视频和图生视频。以 Bearer API Key 提交任务，然后用任务 ID 查询进度。费用从预充值余额按用量扣除。[视频 API 文档](https://gikyapi.com/docs/videos/) · [计费说明](https://gikyapi.com/docs/billing/)。
 * [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5)：腾讯混元的视频生成模型，支持文生视频与图生视频，代码和模型权重已公开，可本地部署，并提供 ComfyUI 与 Diffusers 接入方式。官方原生部署面向 Linux + NVIDIA GPU，开启模型卸载时最低需 14GB 显存。
 * [Pika](https://pika.art/)：视频生成领域的热门产品，典型功能为图生视频。新版本主打趣味视频生成功能。有免费额度。
 * [PixVerse](https://pixverse.ai/)：视频生成工具，支持文生视频、图生视频、人物生成视频等。有免费额度。
