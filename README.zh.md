@@ -219,7 +219,8 @@
 	* [npmscan](https://github.com/salemalem/npmscan-mcp-plugin)：npm 依赖安全检查的 MCP 服务器与 Claude Code 插件，让 AI 编程 Agent 在推荐、安装或升级 npm 包之前，先检查恶意包、已知漏洞（OSV、GitHub Security Advisories、NVD）、仿冒包名、维护者变更、安装脚本和发布来源证明，也可审计整个 package.json / lockfile。远程 MCP 地址为 `https://npmscan.com/api/mcp`，只读、免费，无需注册或 API Key，每个 IP 限速 30 次／分钟。插件和 Skills 为 MIT 开源，服务端不开源；查询的包名和依赖清单会发送到 npmscan.com。
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
 	* [LogBrew](https://logbrew.co/)：将应用错误归集为问题。通过 OAuth 授权项目后，AI 编程助手可借助托管的 [MCP 服务器](https://github.com/LogBrewCo/mcp)查看错误堆栈、相关日志和调用链。修改问题需单独授予写权限。MCP 服务器采用 Apache-2.0 许可，[Agent Skills](https://github.com/LogBrewCo/skills) 采用 MIT 许可。
-		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。	* [DidItReset](https://diditreset.com/)：免费、无需注册的网站，记录已核实的 OpenAI Codex 用量上限全球重置和 banked reset，并提供 24/48 小时重置预测以及个人每周重置倒计时。
+		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB
+  * 月额度。数据保留 30 天，无需绑卡。	* [DidItReset](https://diditreset.com/)：免费、无需注册的网站，记录已核实的 OpenAI Codex 用量上限全球重置和 banked reset，并提供 24/48 小时重置预测以及个人每周重置倒计时。
 
 
 
