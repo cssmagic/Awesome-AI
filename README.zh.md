@@ -113,7 +113,7 @@
 * [Artificial Analysis](https://artificialanalysis.ai/)：大模型性能多维度测评排行榜。
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
-* [Free LLM API Hub](https://freellmapihub.com/)：开放数据集（MIT），收录提供免费额度或试用额度的大模型 API 服务商，每条记录都注明核实日期并链接到服务商官方文档；提供无需认证的 JSON API、CSV 和 llms.txt。
+* [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
 
 
 
@@ -218,8 +218,8 @@
 	* [agent-qa](https://github.com/vostride/agent-qa)：用自然语言测试网页、Android 和 iOS 应用的 QA Agent，保留运行证据，并通过 memidex 记忆引擎保存和复用已验证的测试经验。提供 CLI、可视化面板、MCP 和 Agent Skills。源码可见，采用限制竞争性用途的 FSL-1.1-ALv2；许可允许的用途无需软件费用，模型及外部浏览器／设备服务费用另计。
 	* [npmscan](https://github.com/salemalem/npmscan-mcp-plugin)：npm 依赖安全检查的 MCP 服务器与 Claude Code 插件，让 AI 编程 Agent 在推荐、安装或升级 npm 包之前，先检查恶意包、已知漏洞（OSV、GitHub Security Advisories、NVD）、仿冒包名、维护者变更、安装脚本和发布来源证明，也可审计整个 package.json / lockfile。远程 MCP 地址为 `https://npmscan.com/api/mcp`，只读、免费，无需注册或 API Key，每个 IP 限速 30 次／分钟。插件和 Skills 为 MIT 开源，服务端不开源；查询的包名和依赖清单会发送到 npmscan.com。
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
-	* [LogBrew](https://logbrew.co/)：错误追踪服务，同时收集日志和链路，AI 编程 Agent 可通过 MCP 读取。用 OAuth 连接托管 MCP 服务器 `https://logbrew.co/mcp` 后，Claude Code、Codex、Cursor 等 Agent 可在改代码前读取 issue 的堆栈，以及出错前后的日志和链路。修改 issue 需要单独授权写权限。[MCP 服务器](https://github.com/LogBrewCo/mcp)为 Apache-2.0 开源，[Agent Skills](https://github.com/LogBrewCo/skills) 为 MIT 开源。
-		* 定价：免费额度每月含 10 万条错误和 50 GB 日志，无需绑卡；付费套餐提供更多用量。
+	* [LogBrew](https://logbrew.co/)：将应用错误归集为问题。通过 OAuth 授权项目后，AI 编程助手可借助托管的 [MCP 服务器](https://github.com/LogBrewCo/mcp)查看错误堆栈、相关日志和调用链。修改问题需单独授予写权限。MCP 服务器采用 Apache-2.0 许可，[Agent Skills](https://github.com/LogBrewCo/skills) 采用 MIT 许可。
+		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。
 
 
 
@@ -466,8 +466,8 @@
 
 * [AdIntelli](https://adintelli.ai/)：面向 AI 应用开发者的对话内广告平台，可申请在自己的 AI 助手中展示广告（可靠性待验证）。
 * [Pulse](https://pulsecorp.co)：AI 主持的市场调研平台，开展客户访谈并生成带原始访谈引用的调研报告。支持语音、视频、文字聊天、电话和 WhatsApp。可申请最多 10 位参与者的免费调研，启动前需与团队确认范围；另有付费方案。
-* [MimikFlow](https://mimikflow.com/)：面向 B2B 销售的 AI SDR（销售开发代表）。自动寻找有购买信号的潜在客户（融资、招聘、新职位）、与你或竞争对手帖子互动的人以及主页访客，通过 LinkedIn、邮件和 WhatsApp 跟进，并找出电话号码生成待拨打名单（由你自己拨打）。AI setter 负责回复并预约会议。付费产品，每月 97 欧元起，可免费试用 14 天。
-* [BulkPublish](https://www.bulkpublish.com/)：社交媒体排期与发布工具，可通过网页后台或 REST API 向 15 个社交平台安排和发布帖子。提供托管的 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/)，登录授权后，支持 MCP 的 AI 助手可为已连接的账号起草、排期和发布帖子。免费版支持 3 个频道、每天 1 条帖子；付费套餐提供更多频道和发帖量。
+* [MimikFlow](https://mimikflow.com/)：面向 B2B 团队的 AI 销售助手。根据融资、招聘等信号寻找潜在客户，在 LinkedIn 上跟进、回复消息并预约会议。可选用邮件和 WhatsApp 跟进，也可查询电话号码。月付 97 欧元起，可免绑卡试用 14 天。
+* [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
 
 ### 模型推理平台
 
