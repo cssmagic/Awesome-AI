@@ -221,6 +221,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Bello](https://github.com/Makson179/Bello) — a command-line tool for coordinating coding agents. Enable run supervision, completion review, and adversarial testing as needed, with a separate model for each role. An optional local model condenses tool output. Works with Codex and Claude Code subscriptions or model APIs. The MIT-licensed software is free. Models and subscriptions are billed separately.
 	* [LogBrew](https://logbrew.co/) — groups application errors into issues. Its hosted [MCP server](https://github.com/LogBrewCo/mcp) lets coding agents read stack traces, logs, and traces for projects you authorize through OAuth. Updating an issue requires separate write access. The server is Apache-2.0-licensed and the [agent skills](https://github.com/LogBrewCo/skills) are MIT-licensed.
 		* The [free plan](https://logbrew.co/en/pricing) includes 100,000 errors per month, with a shared monthly allowance of 50 GB for logs and actions. Data is retained for 30 days. No card required.
+	* [DidItReset](https://diditreset.com/) — a free, no-signup website that tracks verified global OpenAI Codex usage-limit resets and banked resets, and publishes a 24/48-hour reset forecast plus a personal weekly-reset countdown.
 
 
 
