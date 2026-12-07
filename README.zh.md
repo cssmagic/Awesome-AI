@@ -41,6 +41,7 @@
 * 相关资料：
 	* [API 文档](https://docs.anthropic.com/en/api/getting-started)
 	* [anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook)：Anthropic 官方提供的案例演示
+	* [Claude 认证模拟题与练习](https://aicertexams.com/)：涵盖 4 条 Claude 认证路线与 CCDV-P 的免费练习题，提供免注册 20 题测试与逐项解析。
 
 ### Google Gemini <a name="gemini"></a>
 
