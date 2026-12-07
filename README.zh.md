@@ -115,6 +115,7 @@
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
 * [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
+* [TokenMost](https://tokenmost.com/)：免费与折扣 AI API 额度情报账本，覆盖免费层、试用积分和限时活动。每条记录均附核验日期和服务商官方页面，另有按平台拆分的额度页和领取攻略。无需注册。
 
 
 
