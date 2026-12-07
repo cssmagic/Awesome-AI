@@ -41,6 +41,7 @@ A curated guide to using and building with AI, covering large language models (L
 * Resources
 	* [API documentation](https://docs.anthropic.com/en/api/getting-started)
 	* [anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook) — examples from Anthropic.
+	* [Claude certification practice exams](https://aicertexams.com/) — free practice questions across four Claude certification tracks plus CCDV-P, with a 20-question no-signup test and per-option explanations.
 
 ### Google Gemini <a name="gemini"></a>
 
