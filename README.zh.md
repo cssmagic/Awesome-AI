@@ -41,7 +41,7 @@
 * 相关资料：
 	* [API 文档](https://docs.anthropic.com/en/api/getting-started)
 	* [anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook)：Anthropic 官方提供的案例演示
-	* [Claude 认证模拟题与练习](https://aicertexams.com/)：涵盖 4 条 Claude 认证路线与 CCDV-P 的免费练习题，提供免注册 20 题测试与逐项解析。
+	* [Claude 认证模拟题与练习](https://aicertexams.com/)：第三方备考网站。每个认证方向（含 CCDV-P）都有 20 道免注册的免费自测题，每个选项均附解析和 Anthropic 文档链接。另有付费计时模拟题包。
 
 ### Google Gemini <a name="gemini"></a>
 
@@ -131,6 +131,7 @@
 	* [IDE 插件](https://learn.chatgpt.com/docs/codex/ide)：在 VS Code 等兼容编辑器中，可直接引用打开的文件或选中的代码，就地查看改动。Xcode 和 JetBrains IDE 也提供各自的集成。
 	* [Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments)：每项任务有独立的云端工作区，可预设代码库、依赖和工具，本机关机后任务仍可继续。
 * 定价：Codex 与 ChatGPT Work 共用套餐额度。Free 和 Go 提供有限的桌面体验，Plus 增加 CLI、IDE 插件及云端集成，Pro 提供更高额度。在 CI 等环境中也可使用 API Key 按用量付费。见[各入口与套餐对照](https://learn.chatgpt.com/docs/pricing)。
+* [DidItReset](https://diditreset.com/)：免费、免注册的社区工具，记录 Codex 全局额度重置和可留待手动兑换的重置机会，并按历史记录估算未来 24 或 48 小时内出现这两类事件之一的概率。输入 `/status` 显示的个人周额度重置时间，即可在本机浏览器查看倒计时。
 
 ### Claude Code <a name="claude-code"></a>
 
@@ -221,7 +222,6 @@
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
 	* [LogBrew](https://logbrew.co/)：将应用错误归集为问题。通过 OAuth 授权项目后，AI 编程助手可借助托管的 [MCP 服务器](https://github.com/LogBrewCo/mcp)查看错误堆栈、相关日志和调用链。修改问题需单独授予写权限。MCP 服务器采用 Apache-2.0 许可，[Agent Skills](https://github.com/LogBrewCo/skills) 采用 MIT 许可。
 		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。
-	* [DidItReset](https://diditreset.com/)：免费、无需注册的网站，记录已核实的 OpenAI Codex 用量上限全球重置和 banked reset，并提供 24/48 小时重置预测以及个人每周重置倒计时。
 
 
 

@@ -41,7 +41,7 @@ A curated guide to using and building with AI, covering large language models (L
 * Resources
 	* [API documentation](https://docs.anthropic.com/en/api/getting-started)
 	* [anthropic-cookbook](https://github.com/anthropics/anthropic-cookbook) — examples from Anthropic.
-	* [Claude certification practice exams](https://aicertexams.com/) — free practice questions across four Claude certification tracks plus CCDV-P, with a 20-question no-signup test and per-option explanations.
+	* [Claude certification practice exams](https://aicertexams.com/) — an independent study site with a free 20-question diagnostic for each track, including CCDV-P. No signup is needed. Each answer choice has an explanation with links to Anthropic documentation. Additional timed mock exam packs are paid.
 
 ### Google Gemini <a name="gemini"></a>
 
@@ -131,6 +131,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [IDE extension](https://learn.chatgpt.com/docs/codex/ide) — reference open files or selected code and review changes inline in VS Code and compatible editors. Xcode and JetBrains IDEs also have integrations.
 	* [Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) — each task has its own cloud workspace. Configure the repository, dependencies, and tools in advance. Tasks keep running when your computer is off.
 * Codex shares plan limits with ChatGPT Work. Free and Go offer limited desktop access. Plus adds the CLI, IDE extension, and cloud integrations. Pro raises usage limits. An API key lets you pay by usage in environments such as CI. [Compare access by plan](https://learn.chatgpt.com/docs/pricing).
+* [DidItReset](https://diditreset.com/) — a free community tracker for global Codex usage resets and banked resets you can redeem later. It uses past events to estimate the chance of either happening in the next 24 or 48 hours. Enter the weekly reset time from `/status` for a personal countdown saved in your browser. No signup is needed.
 
 ### Claude Code <a name="claude-code"></a>
 
@@ -221,7 +222,6 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Bello](https://github.com/Makson179/Bello) — a command-line tool for coordinating coding agents. Enable run supervision, completion review, and adversarial testing as needed, with a separate model for each role. An optional local model condenses tool output. Works with Codex and Claude Code subscriptions or model APIs. The MIT-licensed software is free. Models and subscriptions are billed separately.
 	* [LogBrew](https://logbrew.co/) — groups application errors into issues. Its hosted [MCP server](https://github.com/LogBrewCo/mcp) lets coding agents read stack traces, logs, and traces for projects you authorize through OAuth. Updating an issue requires separate write access. The server is Apache-2.0-licensed and the [agent skills](https://github.com/LogBrewCo/skills) are MIT-licensed.
 		* The [free plan](https://logbrew.co/en/pricing) includes 100,000 errors per month, with a shared monthly allowance of 50 GB for logs and actions. Data is retained for 30 days. No card required.
-	* [DidItReset](https://diditreset.com/) — a free, no-signup website that tracks verified global OpenAI Codex usage-limit resets and banked resets, and publishes a 24/48-hour reset forecast plus a personal weekly-reset countdown.
 
 
 
