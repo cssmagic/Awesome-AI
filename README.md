@@ -306,6 +306,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Luma AI](https://lumalabs.ai/dashboard/captures) — reconstruct a 3D scene from video. Follow the capture instructions and film all the way around an object with a handheld device. Available on the web and iOS.
 * [3D-Agent](https://3d-agent.com/blender-ai) — a desktop agent for Blender that models objects, creates materials, sets up lighting, animates, and renders in the current scene from natural-language instructions. It can also retopologize existing meshes. Requires Blender 4.2 or later on macOS or Windows. Paid subscription with no free trial.
 * [objekto.io](https://objekto.io/en) — a French AI design and manufacturing service that turns a description, photo, or sketch into a physical object. It designs a 3D-printable model part by part, checks printability, and supplies an exploded view, parts list, and assembly guide. An industrial 3D printing workshop makes and ships the object, initially within France only. New accounts get 2,500 credits once, without a payment card. French subscriptions start at €29/month including VAT. Physical printing costs extra.
+* [Modelfy 3D](https://modelfy.art/) — browser-based AI image-to-3D and text-to-3D model generator with PBR textures and exports to GLB, OBJ, STL, and USDZ, plus 147 free local 3D tools. Includes a free tier.
 
 ### AI Avatars, Audio-Driven Video, and Text-to-Speech
 
