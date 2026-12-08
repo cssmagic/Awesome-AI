@@ -115,6 +115,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [InferenceBench](https://inferencebench.io) — compares LLM inference costs and performance across models, GPUs, and cloud providers, including prices, throughput, context windows, and return on investment (ROI).
 * [ArtificialWatch](https://artificialwatch.com/) — checks major providers’ APIs every 60 seconds for new models and can alert you by email, browser notification, text message, or phone. A free plan is available.
 * [Free LLM API Hub](https://freellmapihub.com/) — a searchable directory of model APIs with free tiers or trial credits. Each entry links to the provider’s documentation and shows when it was checked. Download the data as CSV or llms.txt, or read it through the public [JSON API](https://freellmapihub.com/api/). The dataset is MIT-licensed, with LMArena rating data under CC BY 4.0.
+* [TokenMost](https://tokenmost.com/en.html) — a ledger of free tiers, trial credits and discounts for AI APIs. Each entry links to the provider’s official page and shows when it was checked, with per-platform pages and claim guides. No sign-up needed.
 
 
 
