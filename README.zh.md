@@ -465,6 +465,7 @@
 * [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md)：基于深度文档理解的开源 RAG 引擎，支持文档解析、带引用的检索问答与 Agentic RAG。可将文档或数据集编译成 Wiki、知识图谱、树形索引、思维导图等结构，适合构建知识库与研究助手。
 * [MaxKB](https://github.com/1Panel-dev/MaxKB)：基于 LLM 大语言模型的知识库问答系统。开箱即用，支持快速嵌入到第三方业务系统。
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)：开源的 LLM 调试框架，用一张 16 Problem Map 帮你系统排查大模型和 RAG 管线里的常见失效模式，附带实战教程和修复清单，适合开发者做 Debug 和压力测试。
+* [Knovum](https://github.com/madebyzan/knovum)：macOS 与 Windows 桌面知识库工作台，检索全部在本机完成。文档、图片、音频、视频放进一个 Space 后，由内置的 whisper.cpp 转写、PP-OCR 识别、pyannote 说话人分离与 Qwen3 向量索引在本地处理，不需要 API Key；答案逐句标注出处并可跳回原文段落，源文件更换后命中的旧结果会被标记为过期，避免继续引用已经失效的内容。采用 MIT 许可，软件免费，端侧模型直接打进安装包（约 223 MB），暂无 Linux 版。另外提供只监听 127.0.0.1 的 MCP 服务，外部 Agent 可以直接查询这个知识库。
 
 ### 广告 / 营销
 

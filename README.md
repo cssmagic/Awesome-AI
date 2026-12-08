@@ -466,6 +466,7 @@ This list is updated regularly.
 * [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md) — an open-source RAG engine for document parsing, retrieval-based Q&A with citations, and agentic RAG. Compile documents or datasets into wikis, knowledge graphs, tree indexes, or mind maps for knowledge bases and research assistants.
 * [MaxKB](https://github.com/1Panel-dev/MaxKB) — a ready-to-use LLM question-answering system for knowledge bases that you can embed in an existing business application.
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) — an open-source LLM debugging framework with a map of 16 common failure modes in LLMs and RAG pipelines. Includes hands-on tutorials and remediation checklists for debugging and stress testing.
+* [Knovum](https://github.com/madebyzan/knovum) — an open-source desktop knowledge workspace for macOS and Windows where retrieval stays on your own machine. Documents, images, audio and video go into a Space, whisper.cpp transcription, PP-OCR, pyannote speaker diarization and Qwen3 embeddings run locally with no API key, and each answer cites the passage it came from, marking cached results stale when the source file is replaced. MIT-licensed and free, with the models bundled in the installer, so the download is around 223 MB. It also serves a loopback-only MCP endpoint so an external agent can query the library.
 
 ### Advertising and Marketing
 
