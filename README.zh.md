@@ -223,6 +223,7 @@
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
 	* [LogBrew](https://logbrew.co/)：将应用错误归集为问题。通过 OAuth 授权项目后，AI 编程助手可借助托管的 [MCP 服务器](https://github.com/LogBrewCo/mcp)查看错误堆栈、相关日志和调用链。修改问题需单独授予写权限。MCP 服务器采用 Apache-2.0 许可，[Agent Skills](https://github.com/LogBrewCo/skills) 采用 MIT 许可。
 		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。
+	* [Agent Duel](https://agentduel.com/)：在自己的代码仓库里对编程模型做盲测 A/B 对比的桌面应用。两个隐藏名称的模型接收同一条提示，各自在独立的 Git worktree 中工作；比较双方的改动并在模型名称揭晓前投票，对话随后基于你选中的一方继续。投票汇总为公开[排行榜](https://agentduel.com/leaderboard)。两个模型都在 OpenCode 中运行，使用相同的工具和系统提示词。[源代码](https://github.com/bottomless/agent-duel)采用 AGPL-3.0 许可，支持 macOS、Windows 和 Linux。官方下载版需登录，模型调用免费。
 
 
 
