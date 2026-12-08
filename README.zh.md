@@ -115,7 +115,7 @@
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
 * [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
-* [TokenMost](https://tokenmost.com/)：免费与折扣 AI API 额度情报账本，覆盖免费层、试用积分和限时活动。每条记录均附核验日期和服务商官方页面，另有按平台拆分的额度页和领取攻略。无需注册。
+* [TokenMost](https://tokenmost.com/)：AI API 免费额度、试用积分和折扣目录。可按服务商查看领取条件、领取方法和最近核验日期，区分已核实、待复核和已过期的活动。无需注册。
 
 
 
@@ -223,7 +223,8 @@
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
 	* [LogBrew](https://logbrew.co/)：将应用错误归集为问题。通过 OAuth 授权项目后，AI 编程助手可借助托管的 [MCP 服务器](https://github.com/LogBrewCo/mcp)查看错误堆栈、相关日志和调用链。修改问题需单独授予写权限。MCP 服务器采用 Apache-2.0 许可，[Agent Skills](https://github.com/LogBrewCo/skills) 采用 MIT 许可。
 		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。
-	* [Agent Duel](https://agentduel.com/)：在自己的代码仓库里对编程模型做盲测 A/B 对比的桌面应用。两个隐藏名称的模型接收同一条提示，各自在独立的 Git worktree 中工作；比较双方的改动并在模型名称揭晓前投票，对话随后基于你选中的一方继续。投票汇总为公开[排行榜](https://agentduel.com/leaderboard)。两个模型都在 OpenCode 中运行，使用相同的工具和系统提示词。[源代码](https://github.com/bottomless/agent-duel)采用 AGPL-3.0 许可，支持 macOS、Windows 和 Linux。官方下载版需登录，模型调用免费。
+	* [Agent Duel](https://agentduel.com/)：用自己的代码仓库盲测两个编程模型。两个模型各自在独立的 Git worktree 中完成同一任务，投票后揭晓模型名称，可保留选中的改动继续工作。官方客户端的投票计入公开[排行榜](https://agentduel.com/leaderboard)。[桌面客户端](https://github.com/bottomless/agent-duel)采用 AGPL-3.0 许可，支持 macOS、Windows 和 Linux。官方版登录后可免费调用模型，自行构建时可用自己的 OpenRouter 密钥。
+	* [VibeAudit](https://vibeaudit.sh/)：上线前检查 AI 编写的应用，查找权限校验遗漏、计费错误等问题。公开 GitHub 仓库可免登录免费快扫，检查高风险文件，给出首要问题的详情和修复提示词。付费深度审计覆盖更多文件，提供完整报告。
 
 
 
@@ -306,6 +307,7 @@
 * [Luma AI](https://lumalabs.ai/dashboard/captures)：通过视频来重建 3D 场景。你只需要有一台手持拍摄设备，按要求对物体进行 360°旋转拍摄。有网页版和 iOS App。
 * [3D-Agent](https://3d-agent.com/blender-ai)：Blender 桌面 AI Agent，用自然语言在当前场景中建模、制作材质、布置灯光、生成动画和渲染，也可对已有模型做重拓扑。支持 macOS 和 Windows，需 Blender 4.2 或更高版本。付费订阅，无免费试用。
 * [objekto.io](https://objekto.io/en)：用文字描述物品即可得到实物的 AI 设计与制造服务（法国）。用几句话、一张照片或一张草图描述，AI 逐个部件设计可直接 3D 打印的多部件模型，检查每个部件是否可打印，并提供爆炸图、零件清单和装配指南；随后由工业 3D 打印工坊制造并配送（上线初期仅配送至法国）。注册一次性赠送 2,500 积分，无需绑卡。法国站按月订阅 29 欧元起（含增值税），实体打印另行收费。
+* [Modelfy 3D](https://modelfy.art/)：在浏览器中用图片或文字生成带纹理的 3D 模型。免费版支持标准精度生成和 GLB 下载，付费版可导出用于 3D 打印的 STL，以及 OBJ、USDZ 等格式。见[套餐限制和模型许可](https://modelfy.art/pricing)。
 
 ### 数字人 / 语音驱动视频 / TTS
 
@@ -356,7 +358,7 @@
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
-* [VideoTranslator.org](https://videotranslator.org/)：网页端视频字幕翻译与配音工作台，支持上传最长 120 分钟（最大 2 GB）的视频，覆盖 31 种语言，支持双语字幕在线精修、导出 SRT/VTT/TXT，或渲染带硬烧录/软封装字幕与 AI 配音的 MP4；另提供独立的 [AI SRT 字幕翻译器](https://videotranslator.org/tools/srt-translator)（免登录 50 条、免费登录 500 条）。新账号赠送 100 免费积分，长视频可免费试看前 2 分钟；永久积分包 $2 起（1,200 积分，支持银行卡和支付宝），另有月度订阅方案。
+* [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
 
 ### 其他创作工具
 
@@ -388,7 +390,7 @@
 	* [goose](https://goose-docs.ai/)：由 Block 发起的开源通用 Agent，提供桌面应用、CLI 和 API，可通过 MCP 扩展连接浏览器、数据库和办公工具，处理编程、研究、数据分析与自动化。是较早投入 MCP 生态的代表项目，并成为 Linux 基金会 Agentic AI Foundation 的[创始捐赠项目之一](https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation)。Apache-2.0 开源，支持云端和本地模型。
 	* [CowAgent](https://cowagent.ai/)：开源个人 AI 助理，可通过桌面客户端使用，或部署在自己的电脑和服务器上。支持任务规划、长期记忆、知识库、Skills、MCP 和多 Agent 协作，可接入微信、企业微信、飞书、钉钉、QQ、Telegram、Slack 等渠道及多家模型服务。手机 App 处于公测阶段。[源码](https://github.com/zhayujie/CowAgent)采用 MIT 许可，软件免费，模型服务费用另计。
 	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：支持 macOS、Windows 和 Linux 的本地 AI 桌面应用，可运行模型对话、图像和视频生成、文档问答、Whisper 语音转文字及语音模式，支持 MCP，并提供兼容 OpenAI 的本地 API。模型推理在本机完成，核心功能免费、无需账号，采用 AGPL-3.0-only 许可。另有闭源 Pro 版，增加屏幕记忆、会议转写等功能，支持买断或按月订阅。
-	* [Orkas](https://orkas.ai/?source=gh_cssmagic&lang=zh)：适用于 macOS 和 Windows 的开源、本地优先桌面 AI 工作台。Commander 协调专业 Agent，把项目资料和任务要求整理为报告、演示文稿等交付物。可使用官方模型或接入支持的模型服务商。[源码](https://github.com/Orkas-AI/Orkas)采用 MIT 许可。
+	* [Orkas](https://orkas.ai/?lang=zh)：面向 macOS 和 Windows 的本地优先 AI 工作台。主控 Agent 根据任务要求给多个专业 Agent 分工，用项目资料生成报告或演示文稿。[桌面应用](https://github.com/Orkas-AI/Orkas)免费，采用 MIT 许可。托管模型消耗 Orkas 积分，也可接入自己的模型服务。
 * 云端托管：
 	* [ChatGPT dots](https://chatgpt.com/dots/)：可持续交办任务的个人 AI 助手。每个 dot 有自己的云端电脑和浏览器，可连接日历、邮件等工具，定期跟进事项，再通过 ChatGPT、短信或邮件反馈。按[官方发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)，个人用户须年满 18 岁，并在开放地区使用 Plus 或 Pro 套餐。Business 和 Enterprise 也提供入口。
 	* [Muse AI](https://muse.ai/)：Meta 的个人 AI Agent，在专属云端虚拟机中使用浏览器和应用，处理邮件、日程、购物及长期目标，可从 Muse 应用或 WhatsApp 交办任务。2026 年 9 月推出后受到关注，[媒体体验](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable)既认可代办日常事务的实用性，也对交出个人数据和账号权限表示顾虑。按[官方发布说明](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)，首发面向美国市场，其他地区以实际开放范围为准。
@@ -467,7 +469,7 @@
 * [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md)：基于深度文档理解的开源 RAG 引擎，支持文档解析、带引用的检索问答与 Agentic RAG。可将文档或数据集编译成 Wiki、知识图谱、树形索引、思维导图等结构，适合构建知识库与研究助手。
 * [MaxKB](https://github.com/1Panel-dev/MaxKB)：基于 LLM 大语言模型的知识库问答系统。开箱即用，支持快速嵌入到第三方业务系统。
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)：开源的 LLM 调试框架，用一张 16 Problem Map 帮你系统排查大模型和 RAG 管线里的常见失效模式，附带实战教程和修复清单，适合开发者做 Debug 和压力测试。
-* [Knovum](https://github.com/madebyzan/knovum)：macOS 与 Windows 桌面知识库工作台，检索全部在本机完成。文档、图片、音频、视频放进一个 Space 后，由内置的 whisper.cpp 转写、PP-OCR 识别、pyannote 说话人分离与 Qwen3 向量索引在本地处理，不需要 API Key；答案逐句标注出处并可跳回原文段落，源文件更换后命中的旧结果会被标记为过期，避免继续引用已经失效的内容。采用 MIT 许可，软件免费，端侧模型直接打进安装包（约 223 MB），暂无 Linux 版。另外提供只监听 127.0.0.1 的 MCP 服务，外部 Agent 可以直接查询这个知识库。
+* [Knovum](https://github.com/madebyzan/knovum)：macOS 和 Windows 上的免费桌面知识库，采用 MIT 许可。按需下载模型后，可在本机转写录音、识别扫描件并检索资料。接入本地或云端模型后，还可生成能跳回原文的答案。使用云端模型时，相关上下文会发给所选服务商。
 
 ### 广告 / 营销
 
@@ -475,6 +477,7 @@
 * [Pulse](https://pulsecorp.co)：AI 主持的市场调研平台，开展客户访谈并生成带原始访谈引用的调研报告。支持语音、视频、文字聊天、电话和 WhatsApp。可申请最多 10 位参与者的免费调研，启动前需与团队确认范围；另有付费方案。
 * [MimikFlow](https://mimikflow.com/)：面向 B2B 团队的 AI 销售助手。根据融资、招聘等信号寻找潜在客户，在 LinkedIn 上跟进、回复消息并预约会议。可选用邮件和 WhatsApp 跟进，也可查询电话号码。月付 97 欧元起，可免绑卡试用 14 天。
 * [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
+* [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 
 ### 模型推理平台
 
