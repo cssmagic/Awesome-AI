@@ -293,6 +293,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [BeatMV](https://beatmv.ai/) — upload a song to generate a storyboard and a music video cut to the beat. Keep characters consistent across shots, sync lyrics, and adjust individual shots. New accounts receive trial credits. Continued use is billed in credits.
 * [Angry Dance](https://angrydance.com/zh) — turn a portrait or pet photo into a short clip of dancing, hugging, or other actions. See the credit cost before generation and download without a watermark. One-time packs start at $6.99 for 500 credits.
 * [Twistavo](https://twistavo.com/) — an AI video studio for character swaps. Use one to four photos to replace a person in live-action footage or create virtual influencer videos. Models include Kling 3.0, Google Veo 3.1, and GPT Image 2.6. New users can generate one image or one video of up to five seconds for free without a payment card. Free video generation depends on the site’s daily capacity. Paid plans start at $3.99/month.
+* [Kleo](https://kleooai.com/) — a chat-based studio for video, images, voiceovers, and music. Describe what you want and Kleo picks the model (Seedance 2.5, Kling 4.0, Wan 3.0, Nano Banana Pro, and others), proposes the settings, and shows the exact credit price before anything runs. It also makes narrated films up to five minutes long in 4K and works inside Claude and ChatGPT as a remote MCP server. New accounts get 5 free credits where available. Credit packs start at €5 with no subscription.
 
 ### 3D Modeling
 
