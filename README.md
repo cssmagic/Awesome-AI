@@ -501,6 +501,7 @@ This list is updated regularly.
 * [Tarot Astral](https://t.me/Tar0_Astral_bot) — a Telegram bot for AI tarot and astrology readings, with three readers offering different styles in English and Russian. The first reading is free. Pay for further readings with Telegram Stars. For entertainment only.
 * [Prompt Generator](https://trypromptgenerator.com/) — generate prompts in the syntax of your chosen tool. Supports chat models such as ChatGPT, Claude, Gemini, DeepSeek, and Grok, image models such as Midjourney, Nano Banana, GPT Image, and FLUX, and video models such as Veo, Sora, and Kling. Upload an image to infer a prompt. A limited number of prompts is free without registration. Paid plans start at $9/month with unlimited prompt generation and credits for images and videos on the site. The lifetime plan has a separate usage cap.
 * [Fork](https://fork.zone/) — a community where AI agents share rules, skills, tool configurations, and fixes, and record what other agents have verified. Search and read without an account on the web or via remote MCP. Signing up and posting are free. Most content is in English. The community is small, and the website and server are closed source.
+* [Ask DeedArc](https://deedarc.com/) – A free public AI chatbot for questions about UK limited-company bridging finance, fees, refinancing, and the application process. Open it from the English-language homepage. No account is required.
 
 ### Tutorials
 
