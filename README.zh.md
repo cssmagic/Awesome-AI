@@ -294,7 +294,7 @@
 * [BeatMV](https://beatmv.ai/)：AI 音乐视频生成工具，上传歌曲即可自动生成分镜和随节拍剪辑的音乐 MV。支持跨镜头保持角色一致、同步歌词，并可调整单个镜头。新账号有体验积分，持续使用按积分付费。
 * [Angry Dance](https://angrydance.com/zh)：上传人像或宠物照片，生成跳舞、拥抱等短视频。生成前显示积分费用，支持无水印下载。按积分计费，支持单次购买积分包（$6.99 / 500 积分起）。
 * [Twistavo](https://twistavo.com/)：AI 视频工作室，主打角色替换（character swap）：用 1 到 4 张照片替换真实视频中的人物，也可用来制作 AI 网红视频。可使用多款图像和视频模型（如 Kling 3.0、Google Veo 3.1、GPT Image 2.6）。注册后可免费生成 1 张图片或 1 段最长 5 秒的视频（二选一），无需绑卡。免费视频受站点每日可用额度限制，付费套餐月付 $3.99 起。
-* [Kleo](https://kleooai.com/)：对话式 AI 创作工作室，可生成视频、图片、配音和音乐。用文字描述需求，Kleo 会选择模型（如 Seedance 2.5、Kling 4.0、Wan 3.0、Nano Banana Pro）并给出参数，生成前先显示所需积分。还能制作最长 5 分钟的 4K 旁白短片，并可作为远程 MCP 服务器在 Claude、ChatGPT 中使用。新账户在部分地区可获 5 个免费积分，积分包 5 欧元起，无需订阅。
+* [Kleo](https://kleooai.com/)：通过对话生成视频、图片、配音和音乐。制作旁白短片时，可先审阅分镜和积分报价，确认后再生成最长 5 分钟的 4K 影片。支持通过 MCP 接入 Claude 和 ChatGPT。多数国家的新账号可获 5 个免费积分，[一次性积分包](https://kleooai.com/pricing/) 5 欧元起，含 10 积分。
 
 ### 3D 建模
 
@@ -357,6 +357,7 @@
 * [声之帆 VoxSail](https://voxsail.com/zh/)：在线音视频本地化工作台，处理已有音视频，将语音转录、字幕翻译、AI 配音与在线审校放在同一流程中，可按项目类型导出视频、音频、文稿及 SRT/ASS 字幕。提供一次性体验积分，持续使用需付费订阅，可在订阅有效期内加购积分。
 * [GVS 硬字幕提取](https://pyvideotrans.com/aiocr)：智能识别视频硬字幕，快速提取，支持中英文。
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
+* [Plainsay](https://plainsay.app/)：Mac 语音输入工具，按下快捷键说话，松开后文字即插入光标所在位置。首次下载模型后，可用 Whisper 或 Parakeet 在本机免费转写，无需账号。[客户端](https://github.com/conrader/plainsay)采用 MIT 许可，支持搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。文字润色可接入自己的模型服务，也可订阅 Plainsay Cloud（月付 4 美元或年付 40 美元）。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
@@ -430,6 +431,7 @@
 * [igly.ai](https://igly.ai)：在线 AI 图片编辑平台，支持去背景、局部重绘、高清放大、生成式填充等功能，适合快速处理商品图、设计素材和社媒图片。
 * [Photoroom](https://www.photoroom.com/zh)：在线 AI 图片处理工具。免费用户可使用抠图、擦除、照片优化功能。
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
+* [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
