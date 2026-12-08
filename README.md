@@ -428,6 +428,7 @@ This list is updated regularly.
 * [igly.ai](https://igly.ai) — an online image editor for product photos, design assets, and social media images. Features include background removal, inpainting, upscaling, and generative fill.
 * [Photoroom](https://www.photoroom.com/zh) — an online photo editor. Free users can remove backgrounds, erase objects, and enhance photos.
 * [Enhance.Place](https://enhance.place/) — enhance images and video. The web tool upscales one JPG, PNG, or WebP image for free without login and uploads it to a server for processing. Inputs can be up to 6 MB and 8 megapixels. It offers 2× upscaling, or 4× for images up to 2 megapixels. The Windows 10/11 app uses your GPU to upscale, denoise, and restore photos and videos in batches. Exporting from the app requires a subscription.
+* [AI Photo Enhancer](https://enhancephoto.org/) — an online AI photo enhancement tool that unblurs images and restores portraits, e-commerce product shots, and vintage photos up to 4K clarity. Free preview with no sign-up required.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
 
 ### Writing and Presentations
