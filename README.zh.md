@@ -355,6 +355,7 @@
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
+* [VideoTranslator.org](https://videotranslator.org/)：网页端视频字幕翻译与配音工作台，支持上传最长 120 分钟（最大 2 GB）的视频，覆盖 31 种语言，支持双语字幕在线精修、导出 SRT/VTT/TXT，或渲染带硬烧录/软封装字幕与 AI 配音的 MP4；另提供独立的 [AI SRT 字幕翻译器](https://videotranslator.org/tools/srt-translator)（免登录 50 条、免费登录 500 条）。新账号赠送 100 免费积分，长视频可免费试看前 2 分钟；永久积分包 $2 起（1,200 积分，支持银行卡和支付宝），另有月度订阅方案。
 
 ### 其他创作工具
 
