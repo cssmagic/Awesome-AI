@@ -227,6 +227,7 @@ A curated guide to using and building with AI, covering large language models (L
 		* The [free plan](https://logbrew.co/en/pricing) includes 100,000 errors per month, with a shared monthly allowance of 50 GB for logs and actions. Data is retained for 30 days. No card required.
 	* [Agent Duel](https://agentduel.com/) — compare two anonymous coding models on your own repository. Each gets the same prompt in a separate Git worktree. Vote before their names are revealed, then continue with the changes you picked. Votes from the official app feed a public [leaderboard](https://agentduel.com/leaderboard). The [desktop client](https://github.com/bottomless/agent-duel) is AGPL-3.0-licensed for macOS, Windows, and Linux. The official app includes free inference after sign-in. Local builds can use your own OpenRouter key.
 	* [VibeAudit](https://vibeaudit.sh/) — reviews AI-built apps before launch for issues such as missing access checks and billing errors. The free scan of a public GitHub repository needs no login. It checks high-risk files and explains the top finding with a suggested fix. The paid audit covers more files and includes the full report.
+	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework) — AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases. Works with Claude Code, Cursor, GitHub Copilot, Codex, and more. MIT licensed.
 
 
 
