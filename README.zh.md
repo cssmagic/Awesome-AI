@@ -489,6 +489,7 @@
 ### 模型推理平台
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
+* [APIVALE](https://apivale.com/)：一站式大模型 API 网关，提供兼容 OpenAI 与 Anthropic 协议的 DeepSeek、Qwen、GLM、Kimi 等模型接入服务，支持 Claude Code、Cursor 等 AI 编程工具快速配置。
 
 ### 其他工具 / 开源项目
 

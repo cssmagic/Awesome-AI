@@ -489,6 +489,7 @@ This list is updated regularly.
 ### Model Inference Platforms
 
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
+* [APIVALE](https://apivale.com/) — a unified LLM API gateway offering OpenAI- and Anthropic-compatible endpoints for DeepSeek, Qwen, GLM, and Kimi models, with drop-in integration for Claude Code and Cursor.
 
 ### Other Tools and Open-Source Projects
 
