@@ -433,6 +433,7 @@
 * [Photoroom](https://www.photoroom.com/zh)：在线 AI 图片处理工具。免费用户可使用抠图、擦除、照片优化功能。
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
 * [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
+* [Tattoo Stencil Online](https://tattoostencilonline.com/)：浏览器端纹身转印线稿与热敏打印工作台，支持照片转线稿、上身试戴与 1:1（72 pt/in）热敏 PDF/PNG 导出。本地照片转线稿、上身试戴与单页导出均在设备本地运行，免注册、零上传、无水印免费使用；可选的 AI 线稿提取、AI 纹身定制生成与多页拼接 PDF 导出按账号积分计费。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
