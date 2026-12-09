@@ -489,6 +489,7 @@ This list is updated regularly.
 ### Model Inference Platforms
 
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
+* [Hemmingway Cloud](https://cloud.hemmingway.io/) — an OpenAI-compatible inference API serving `qwen4-35b` and prose models (`hemmingway-1.5`, `hemmingway-1`, `hemmingway-script`) with a 1M-token context window and up to 1,500 tok/s output. Pricing is `$0.30/M` input, `$0.06/M` cached input, and `$1.00/M` output; new accounts receive a `$0.50` starter credit and three free chat prompts on sign-in.
 
 ### Other Tools and Open-Source Projects
 
