@@ -358,6 +358,7 @@
 * [GVS 硬字幕提取](https://pyvideotrans.com/aiocr)：智能识别视频硬字幕，快速提取，支持中英文。
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
 * [Plainsay](https://plainsay.app/)：Mac 语音输入工具，按下快捷键说话，松开后文字即插入光标所在位置。首次下载模型后，可用 Whisper 或 Parakeet 在本机免费转写，无需账号。[客户端](https://github.com/conrader/plainsay)采用 MIT 许可，支持搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。文字润色可接入自己的模型服务，也可订阅 Plainsay Cloud（月付 4 美元或年付 40 美元）。
+* [Stenografista](https://stenografista.com/)：Mac 通话录音工具（Apple 芯片），录下麦克风和对方的声音，在本机用本地模型转写、区分说话人并生成摘要，录音不上传。免费开源，MIT 协议（[源码](https://github.com/pantafive/stenografista)）。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
