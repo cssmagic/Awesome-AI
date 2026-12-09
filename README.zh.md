@@ -436,8 +436,7 @@
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
 * [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
 * [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
-* 
-* [FrameSprite](https://cn.framesprite.com/)：面向 2D 游戏开发的 AI 精灵图生成器，可将单张静态角色图片转换为透明背景的精灵图集与多动作帧动画（待机、行走、奔跑、攻击、跳跃等），可直接用于 Unity、Godot 和 Unreal 等引擎。提供免费试用与付费方案。
+  * [FrameSprite](https://cn.framesprite.com/)：面向 2D 游戏开发的 AI 精灵图生成器，可将单张静态角色图片转换为透明背景的精灵图集与多动作帧动画（待机、行走、奔跑、攻击、跳跃等），可直接用于 Unity、Godot 和 Unreal 等引擎。提供免费试用与付费方案。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
