@@ -113,6 +113,7 @@
 	* [Hume AI](https://www.hume.ai/)：能识别语音情绪的 AI 模型，提供 API。提供了一个 [在线演示](https://demo.hume.ai/)，可以与 AI 机器人语音对话。
 * [Artificial Analysis](https://artificialanalysis.ai/)：大模型性能多维度测评排行榜。
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
+* [Mode VC LLM Inference Cost Calculator](https://modevc.com/tools/llm-inference-calculator)：根据请求量和输入、输出 token 数估算每月模型开支与单用户成本。可调整提示词缓存命中比例，或将部分请求分给低价模型，比较不同方案。毛利率估算仅从收入中扣除模型费用。浏览器端免费使用，无需账号或 API Key。
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
 * [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
 * [TokenMost](https://tokenmost.com/)：AI API 免费额度、试用积分和折扣目录。可按服务商查看领取条件、领取方法和最近核验日期，区分已核实、待复核和已过期的活动。无需注册。
@@ -215,7 +216,7 @@
 	* [Frink](https://frink.dev/)：本地运行的 AI 编程 Agent 工作台，提供多 Agent 并行、可视化工作流、定时触发及人工审批节点。工作流支持 Claude Code 和 Codex，另提供其他 Agent 的预览接入。MIT 开源，本地运行，支持 macOS 和 Linux。软件免费，所接入的 Agent／模型服务费用另计。
 	* [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API)：Apache-2.0 开源的自托管工具，让已有的网页或脚本通过 OpenAI 兼容接口调用本机已接入的 Codex、Claude Code 等编程助手。自带无需模型账号的离线样例；调用真实智能体仍使用各自的账号与额度。
 	* [CC Switch](https://github.com/farion1231/cc-switch)：AI 编程工具配置管理器，可为 Claude Code、Codex、Gemini CLI 等工具切换 API 供应商，统一管理 MCP、Skills 和提示词，也可查看 ChatGPT 订阅的额度重置时间和 Codex 积分余额。支持 Windows、macOS 和 Linux。MIT 开源，模型服务费用另计。
-	* [VelCode](https://huanvel.com/download/)：基于开源 t3code 定制的多模型 AI 编程桌面工作台（支持 macOS Apple Silicon/Intel 与 Windows，配套 Android 手机端用于查看额度与远程审批）。内置 Claude Code、Codex CLI、Gemini CLI 与 Grok，提供可视化 Diff 审阅、Git 工作树、统一 Skills/MCP 管理与 5h/7d 额度实时看板。客户端免费，需登录 Huanvel 账号使用。[发布仓库](https://github.com/pumpkinn-sn/huanvel-studio-releases)。
+	* [VelCode](https://huanvel.com/download/)：基于 t3code 的免费 macOS 和 Windows 编程客户端，可切换 Claude Code、Codex、Gemini 和 Grok，在独立的 Git 工作树中运行任务、审阅改动，统一管理 Skills 和 MCP 服务。桌面端运行时，可用 Android 手机远程审批。登录 Huanvel 可使用其共享套餐或预付余额，并查看剩余额度，也可接入自己的 API Key 或官方 CLI 订阅，模型费用按所选渠道结算。[版本下载](https://github.com/pumpkinn-sn/huanvel-studio-releases)。
 	* [Orbi](https://orbi.build/zh/)：面向 GitHub 的 AI 编程交付工具。给 Issue 添加 `ai-ready` 标签后，在独立工作区实现和测试，通过独立 AI 会话评审与修复，并在满足合并条件后自动合并 PR。AGPL-3.0 开源，可自托管；模型服务费用另计，另有提供有限免费试用的付费 Cloud 托管版。
 	* [deed.page](https://deed.page)：面向 AI 编程 Agent 的静态网站托管服务，通过 HTTP API、MCP 或 [Agent Skill](https://github.com/f-o-x11/deed-page-skill) 发布 HTML 页面或静态文件夹，无需注册账号，生成的公开链接默认无到期时间。单次发布请求上限为 4 MB，较大站点需分步上传，详见[文档](https://deed.page/docs)。
 		* 定价：有额度限制的免费套餐及付费订阅。
@@ -359,7 +360,7 @@
 * [GVS 硬字幕提取](https://pyvideotrans.com/aiocr)：智能识别视频硬字幕，快速提取，支持中英文。
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
 * [Plainsay](https://plainsay.app/)：Mac 语音输入工具，按下快捷键说话，松开后文字即插入光标所在位置。首次下载模型后，可用 Whisper 或 Parakeet 在本机免费转写，无需账号。[客户端](https://github.com/conrader/plainsay)采用 MIT 许可，支持搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。文字润色可接入自己的模型服务，也可订阅 Plainsay Cloud（月付 4 美元或年付 40 美元）。
-* [Stenografista](https://stenografista.com/)：Mac 通话录音工具（Apple 芯片），录下麦克风和对方的声音，在本机用本地模型转写、区分说话人并生成摘要，录音不上传。免费开源，MIT 协议（[源码](https://github.com/pantafive/stenografista)）。
+* [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
@@ -434,7 +435,7 @@
 * [Photoroom](https://www.photoroom.com/zh)：在线 AI 图片处理工具。免费用户可使用抠图、擦除、照片优化功能。
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
 * [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
-* [Tattoo Stencil Online](https://tattoostencilonline.com/)：浏览器端纹身转印线稿与热敏打印工作台，支持照片转线稿、上身试戴与 1:1（72 pt/in）热敏 PDF/PNG 导出。本地照片转线稿、上身试戴与单页导出均在设备本地运行，免注册、零上传、无水印免费使用；可选的 AI 线稿提取、AI 纹身定制生成与多页拼接 PDF 导出按账号积分计费。
+* [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
