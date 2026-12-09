@@ -364,6 +364,7 @@
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
+* [ClipReap](https://freeaiclipper.com/)：浏览器端免费 AI 视频切片工具，可将 YouTube 长视频、Twitch 录播和播客自动剪成带字幕的 9:16 竖屏短视频，提供保留完整 16:9 画面、不裁切幻灯片与游戏 HUD 的全画幅布局（标题栏、模糊填充、分屏）。免注册每天可免费剪 1 个最长 15 分钟的视频（720p 带动态水印，保留 7 天，最佳片段可免费保存）；注册免费账号一次性赠送 15 分钟。[按次分钟包](https://freeaiclipper.com/pricing) 4.99 美元起（30 分钟，1080p 无水印，保留 90 天），并开源配套 MIT 协议 [FFmpeg 竖屏脚本](https://github.com/xxrenzhe/ai-video-clipper-benchmark)。
 
 ### 其他创作工具
 
