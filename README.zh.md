@@ -440,6 +440,7 @@
 * [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
 * [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background)：在浏览器中去除图片背景。抠图在单次下载约 84 MB 模型后在本机设备上运行。缩减后的副本也可能发送到 AI 服务器，用于生成第二个对比版本。
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：在线 AI 电影感人像布光与调色工具，内置 6 套电影光影预设、前后对比滑块、实时调色滑块与可下载 `.CUBE` 3D LUT。免注册可免费体验每日 2 次带水印 AI 人像预览，并可免费下载 `17x17x17` Portra 400 `.CUBE` LUT 示例；一次性付费 $9 可解锁全部 6 套 `.CUBE` LUT 与 15 张无水印高清人像导出。
+  * [FrameSprite](https://cn.framesprite.com/)：面向 2D 游戏开发的 AI 精灵图生成器，可将单张静态角色图片转换为透明背景的精灵图集与多动作帧动画（待机、行走、奔跑、攻击、跳跃等），可直接用于 Unity、Godot 和 Unreal 等引擎。提供免费试用与付费方案。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
