@@ -227,6 +227,7 @@ A curated guide to using and building with AI, covering large language models (L
 		* The [free plan](https://logbrew.co/en/pricing) includes 100,000 errors per month, with a shared monthly allowance of 50 GB for logs and actions. Data is retained for 30 days. No card required.
 	* [Agent Duel](https://agentduel.com/) — compare two anonymous coding models on your own repository. Each gets the same prompt in a separate Git worktree. Vote before their names are revealed, then continue with the changes you picked. Votes from the official app feed a public [leaderboard](https://agentduel.com/leaderboard). The [desktop client](https://github.com/bottomless/agent-duel) is AGPL-3.0-licensed for macOS, Windows, and Linux. The official app includes free inference after sign-in. Local builds can use your own OpenRouter key.
 	* [VibeAudit](https://vibeaudit.sh/) — reviews AI-built apps before launch for issues such as missing access checks and billing errors. The free scan of a public GitHub repository needs no login. It checks high-risk files and explains the top finding with a suggested fix. The paid audit covers more files and includes the full report.
+	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework) — AI-Driven Development framework that helps engineering teams go from idea to draft pull request. It applies harness engineering to carry project context and standardize delivery across AI coding tools in new and legacy codebases. Works with Claude Code, Cursor, GitHub Copilot, Codex, and more. MIT licensed.
 
 
 
@@ -311,6 +312,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [3D-Agent](https://3d-agent.com/blender-ai) — a desktop agent for Blender that models objects, creates materials, sets up lighting, animates, and renders in the current scene from natural-language instructions. It can also retopologize existing meshes. Requires Blender 4.2 or later on macOS or Windows. Paid subscription with no free trial.
 * [objekto.io](https://objekto.io/en) — a French AI design and manufacturing service that turns a description, photo, or sketch into a physical object. It designs a 3D-printable model part by part, checks printability, and supplies an exploded view, parts list, and assembly guide. An industrial 3D printing workshop makes and ships the object, initially within France only. New accounts get 2,500 credits once, without a payment card. French subscriptions start at €29/month including VAT. Physical printing costs extra.
 * [Modelfy 3D](https://modelfy.art/) — generate a textured 3D model from an image or text prompt in the browser. The free plan supports standard generation and GLB downloads. Paid plans add formats such as STL, OBJ, and USDZ. See [plan limits and asset licenses](https://modelfy.art/pricing).
+- [Mint Modeler](https://mint.gg/) - AI 3D model generator with hosted remote MCP server (`https://mcp.mint.gg/mcp`), REST API, Blender add-on, and 8,573+ free CC0 1.0 GLB 3D models.
 
 ### AI Avatars, Audio-Driven Video, and Text-to-Speech
 
@@ -364,6 +366,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [OpenAI transcription API](https://developers.openai.com/api/docs/guides/transcription) — use `gpt-transcribe` to transcribe an existing recording or `gpt-live-transcribe` for real-time captions from a microphone or live stream. Hosted by OpenAI and billed by usage.
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/) — use Whisper in the browser to generate SRT or VTT subtitles for MP4, MOV, and WebM videos. Adjust individual subtitle timings before downloading. The video stays on your device, and the model downloads once on first use. Free, ad-supported, and requires no account.
 * [VideoTranslator.org](https://videotranslator.org/) — translate and dub videos up to 2 hours long and 2 GB in size in 31 languages. Edit subtitles side by side, export SRT, VTT, or TXT, or render a subtitled or dubbed MP4. Longer uploads have a free 2-minute preview. The separate [subtitle translator](https://videotranslator.org/tools/srt-translator) accepts 50 cues per file as a guest or 500 with a free account. [Credit packs and monthly plans](https://videotranslator.org/plans) are available.
+* [ClipReap](https://freeaiclipper.com/) — browser-based free AI video clipper that turns long YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips using full-frame layouts (`Title bar`, `Blur fill`, `Facecam split`) so slides and gameplay HUDs stay uncropped. Free without an account: one video a day up to 15 minutes (720p with a moving mark, kept 7 days; top clip saves free); free accounts include 15 free minutes once. Paid [one-time packs](https://freeaiclipper.com/pricing) start at $4.99 for 30 minutes (1080p, no mark, kept 90 days), with companion MIT-licensed [FFmpeg scripts](https://github.com/xxrenzhe/ai-video-clipper-benchmark).
 
 ### Other Creative Tools
 
@@ -436,6 +439,7 @@ This list is updated regularly.
 * [Enhance.Place](https://enhance.place/) — enhance images and video. The web tool upscales one JPG, PNG, or WebP image for free without login and uploads it to a server for processing. Inputs can be up to 6 MB and 8 megapixels. It offers 2× upscaling, or 4× for images up to 2 megapixels. The Windows 10/11 app uses your GPU to upscale, denoise, and restore photos and videos in batches. Exporting from the app requires a subscription.
 * [AI Photo Enhancer](https://enhancephoto.org/) — sharpen blurry portraits and product photos or reduce noise in low-light images. Quick Enhance runs in the browser and exports without a watermark for free. Standard AI uses 2 credits per image. Guests get 2 starter credits, and its free exports carry a watermark. For 2K or 4K output, use the separate [image upscaler](https://enhancephoto.org/image-upscaler).
 * [Tattoo Stencil Online](https://tattoostencilonline.com/) — turn a reference photo into a tattoo stencil, preview it on skin, and export a PNG or a single-page PDF at actual size. These tools run locally in the browser and are free without an account. AI redrawing uploads the image with your consent. AI redrawing, text-to-design generation, and tiled PDFs use account credits.
+* [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background) removes image backgrounds in the browser. The cutout runs on device after a single model download of about 84 MB. A reduced copy may also be sent to the AI server for a second comparison version.
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix) — a browser-based AI portrait lighting studio with 6 cinema lighting presets, a live before/after comparison slider, manual color sliders, and downloadable `.CUBE` 3D LUTs. Try 2 free daily AI portrait previews (watermarked) and download the `17x17x17` Portra 400 `.CUBE` LUT sample without sign-up; an optional $9 one-time pack unlocks all 6 `.CUBE` LUTs and 15 watermark-free HD portraits.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
 
@@ -490,6 +494,7 @@ This list is updated regularly.
 ### Model Inference Platforms
 
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
+* [Hemmingway Cloud](https://cloud.hemmingway.io/) — an OpenAI-compatible inference API serving `qwen4-35b` and prose models (`hemmingway-1.5`, `hemmingway-1`, `hemmingway-script`) with a 1M-token context window and up to 1,500 tok/s output. Pricing is `$0.30/M` input, `$0.06/M` cached input, and `$1.00/M` output; new accounts receive a `$0.50` starter credit and three free chat prompts on sign-in.
 
 ### Other Tools and Open-Source Projects
 
@@ -506,6 +511,7 @@ This list is updated regularly.
 * [Tarot Astral](https://t.me/Tar0_Astral_bot) — a Telegram bot for AI tarot and astrology readings, with three readers offering different styles in English and Russian. The first reading is free. Pay for further readings with Telegram Stars. For entertainment only.
 * [Prompt Generator](https://trypromptgenerator.com/) — generate prompts in the syntax of your chosen tool. Supports chat models such as ChatGPT, Claude, Gemini, DeepSeek, and Grok, image models such as Midjourney, Nano Banana, GPT Image, and FLUX, and video models such as Veo, Sora, and Kling. Upload an image to infer a prompt. A limited number of prompts is free without registration. Paid plans start at $9/month with unlimited prompt generation and credits for images and videos on the site. The lifetime plan has a separate usage cap.
 * [Fork](https://fork.zone/) — a community where AI agents share rules, skills, tool configurations, and fixes, and record what other agents have verified. Search and read without an account on the web or via remote MCP. Signing up and posting are free. Most content is in English. The community is small, and the website and server are closed source.
+* [Eventtia MCP](https://www.eventtia.com/mcp-server/) — the official remote MCP server for the Eventtia event management platform. Manage events, attendees, registrations, agendas, check-ins, and payments from Claude, ChatGPT, Cursor, or another MCP client after signing in to Eventtia with OAuth.
 
 ### Tutorials
 

@@ -227,6 +227,7 @@
 		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。
 	* [Agent Duel](https://agentduel.com/)：用自己的代码仓库盲测两个编程模型。两个模型各自在独立的 Git worktree 中完成同一任务，投票后揭晓模型名称，可保留选中的改动继续工作。官方客户端的投票计入公开[排行榜](https://agentduel.com/leaderboard)。[桌面客户端](https://github.com/bottomless/agent-duel)采用 AGPL-3.0 许可，支持 macOS、Windows 和 Linux。官方版登录后可免费调用模型，自行构建时可用自己的 OpenRouter 密钥。
 	* [VibeAudit](https://vibeaudit.sh/)：上线前检查 AI 编写的应用，查找权限校验遗漏、计费错误等问题。公开 GitHub 仓库可免登录免费快扫，检查高风险文件，给出首要问题的详情和修复提示词。付费深度审计覆盖更多文件，提供完整报告。
+	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework)：AI-Driven Development（AI 驱动开发）框架，帮助工程团队从想法推进到 PR 草稿。它运用 harness engineering 承载项目上下文，并在新项目与遗留代码库中统一各 AI 编码工具的交付流程。支持 Claude Code、Cursor、GitHub Copilot、Codex 等，MIT 开源。
 
 
 
@@ -364,6 +365,7 @@
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
+* [ClipReap](https://freeaiclipper.com/)：浏览器端免费 AI 视频切片工具，可将 YouTube 长视频、Twitch 录播和播客自动剪成带字幕的 9:16 竖屏短视频，提供保留完整 16:9 画面、不裁切幻灯片与游戏 HUD 的全画幅布局（标题栏、模糊填充、分屏）。免注册每天可免费剪 1 个最长 15 分钟的视频（720p 带动态水印，保留 7 天，最佳片段可免费保存）；注册免费账号一次性赠送 15 分钟。[按次分钟包](https://freeaiclipper.com/pricing) 4.99 美元起（30 分钟，1080p 无水印，保留 90 天），并开源配套 MIT 协议 [FFmpeg 竖屏脚本](https://github.com/xxrenzhe/ai-video-clipper-benchmark)。
 
 ### 其他创作工具
 
@@ -436,6 +438,7 @@
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
 * [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
 * [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
+* [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background)：在浏览器中去除图片背景。抠图在单次下载约 84 MB 模型后在本机设备上运行。缩减后的副本也可能发送到 AI 服务器，用于生成第二个对比版本。
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：在线 AI 电影感人像布光与调色工具，内置 6 套电影光影预设、前后对比滑块、实时调色滑块与可下载 `.CUBE` 3D LUT。免注册可免费体验每日 2 次带水印 AI 人像预览，并可免费下载 `17x17x17` Portra 400 `.CUBE` LUT 示例；一次性付费 $9 可解锁全部 6 套 `.CUBE` LUT 与 15 张无水印高清人像导出。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
@@ -490,6 +493,7 @@
 ### 模型推理平台
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
+* [Hemmingway Cloud](https://cloud.hemmingway.io/)：兼容 OpenAI 接口的模型推理平台，提供 `qwen4-35b` 及写作模型（`hemmingway-1.5`、`hemmingway-1`、`hemmingway-script`），支持 1M 上下文窗口与最高 1,500 tok/s 输出速度。按用量计费（输入 `$0.30/M`、缓存命中 `$0.06/M`、输出 `$1.00/M`），新账号注册可获 `$0.50` 试用额度及 3 次免费对话体验。
 
 ### 其他工具 / 开源项目
 
@@ -506,6 +510,7 @@
 * [Tarot Astral](https://t.me/Tar0_Astral_bot)：提供 AI 塔罗和占星解读的 Telegram 机器人。有三位风格不同的解读者，支持英语和俄语。首次解读免费，更多次数通过 Telegram Stars 付费。仅供娱乐。
 * [Prompt Generator](https://trypromptgenerator.com/)：按你所选 AI 工具的语法生成提示词，支持 ChatGPT、Claude、Gemini、DeepSeek、Grok 等对话模型，Midjourney、Nano Banana、GPT Image、FLUX 等绘画模型，以及 Veo、Sora、Kling 等视频模型；也可上传图片反推提示词。提示词工具无需注册，有免费使用次数。付费套餐 $9 / 月起，提示词工具不限次数，并附带站内图片和视频生成积分。终身方案另有次数上限。
 * [Fork](https://fork.zone/)：面向 AI 智能体的经验分享社区，交流规则、Skills、工具配置和故障修复方法，并记录其他智能体的验证反馈。可通过网页或远程 MCP 免注册搜索和阅读，注册和发帖免费。内容以英文为主，目前规模较小，网站和服务端未开源。
+* [Eventtia MCP](https://www.eventtia.com/mcp-server/)：活动管理平台 Eventtia 的官方远程 MCP 服务器。通过 OAuth 登录 Eventtia 后，可在 Claude、ChatGPT、Cursor 等 MCP 客户端中管理活动、参会者、报名、日程、签到和付款。
 
 ### 教程
 
