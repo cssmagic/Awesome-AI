@@ -441,6 +441,7 @@
 * [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
 * [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background)：去除照片背景、修整边缘，可免费导出无水印的透明 PNG。浏览器首次下载约 84 MB 的模型后在本机抠图。当服务端在线时，工具还会发送一份缩小的图片，生成第二个抠图结果供对比。
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：用 6 套布光预设为人像重新打光，可对照原图调整色调和对比度。免注册每天可生成 2 张带水印预览图，并可免费下载 Portra 400 调色预设。高清无水印下载 4 美元起，一次性支付 9 美元可生成 15 张高清图，并下载全部 6 套 `.CUBE` 调色预设。
+* [Reletter](https://aiedittextinimage.com/)：替换图片里已有文字的在线工具，适合原设计稿已丢失的截图、菜单图和商品图。上传 PNG、JPEG 或 WebP 后，标准模式在浏览器本地识别中英文文字，可逐块改写文字并预览效果；文字压在复杂纹理上时，Pro 会重绘该区域，而不是贴一块纯色补丁。只改文字、不改版式，字迹清晰、对比度高时效果最好。标准模式可免费预览，无水印 PNG 导出和 Pro 重绘消耗积分，最小一次性套餐 4.99 美元 / 100 积分。
 * [FrameSprite](https://cn.framesprite.com/)：从一张 2D 游戏角色图生成行走、奔跑、跳跃等动作，可导出透明 PNG 序列帧、GIF 动图或供游戏引擎使用的精灵图集。新账号获赠 30 积分，无需绑卡，生成费用随分辨率而异。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
