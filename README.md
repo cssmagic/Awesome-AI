@@ -457,7 +457,7 @@ This list is updated regularly.
 * [AiPPT.cn](https://www.aippt.cn/) — generate a slide deck in one click. Draft an outline and slide copy automatically or turn a document into slides. Supports multiple templates and PPTX files.
 * [ProcessOn](https://www.processon.com/) — an established online diagramming tool with AI generation for flowcharts, swimlane diagrams, mind maps, architecture diagrams, floor plans, and more.
 * [GuruTrans](https://gurutrans.app/) — a translation and text tool covering language pairs such as Chinese–English and Japanese–English, as well as Greek. Rewrite English in historical styles such as Shakespeare’s, or convert Morse code. Registered users get five free translations per day. Additional uses require a one-time credit pack.
-* [Unive AI](https://unive.ai) - AI admissions tutor for US college applicants that reviews the whole application, grades essays, estimates admission chances and finds scholarships.
+* [Unive AI](https://unive.ai/) — a US college application coach. Its [essay grader](https://unive.ai/college-essay-grader) reviews a draft against the application prompt and suggests revisions to specific sentences. One essay review is free without an account. The application workspace also matches students with colleges and scholarships based on their grades, activities, and goals, and tracks deadlines.
 
 ### Content Analysis, Recognition, and Summarization
 
