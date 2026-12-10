@@ -311,6 +311,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [3D-Agent](https://3d-agent.com/blender-ai) — a desktop agent for Blender that models objects, creates materials, sets up lighting, animates, and renders in the current scene from natural-language instructions. It can also retopologize existing meshes. Requires Blender 4.2 or later on macOS or Windows. Paid subscription with no free trial.
 * [objekto.io](https://objekto.io/en) — a French AI design and manufacturing service that turns a description, photo, or sketch into a physical object. It designs a 3D-printable model part by part, checks printability, and supplies an exploded view, parts list, and assembly guide. An industrial 3D printing workshop makes and ships the object, initially within France only. New accounts get 2,500 credits once, without a payment card. French subscriptions start at €29/month including VAT. Physical printing costs extra.
 * [Modelfy 3D](https://modelfy.art/) — generate a textured 3D model from an image or text prompt in the browser. The free plan supports standard generation and GLB downloads. Paid plans add formats such as STL, OBJ, and USDZ. See [plan limits and asset licenses](https://modelfy.art/pricing).
+- [Mint Modeler](https://mint.gg/) - AI 3D model generator with hosted remote MCP server (`https://mcp.mint.gg/mcp`), REST API, Blender add-on, and 8,573+ free CC0 1.0 GLB 3D models.
 
 ### AI Avatars, Audio-Driven Video, and Text-to-Speech
 
