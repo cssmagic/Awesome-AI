@@ -507,6 +507,7 @@
 * [Tarot Astral](https://t.me/Tar0_Astral_bot)：提供 AI 塔罗和占星解读的 Telegram 机器人。有三位风格不同的解读者，支持英语和俄语。首次解读免费，更多次数通过 Telegram Stars 付费。仅供娱乐。
 * [Prompt Generator](https://trypromptgenerator.com/)：按你所选 AI 工具的语法生成提示词，支持 ChatGPT、Claude、Gemini、DeepSeek、Grok 等对话模型，Midjourney、Nano Banana、GPT Image、FLUX 等绘画模型，以及 Veo、Sora、Kling 等视频模型；也可上传图片反推提示词。提示词工具无需注册，有免费使用次数。付费套餐 $9 / 月起，提示词工具不限次数，并附带站内图片和视频生成积分。终身方案另有次数上限。
 * [Fork](https://fork.zone/)：面向 AI 智能体的经验分享社区，交流规则、Skills、工具配置和故障修复方法，并记录其他智能体的验证反馈。可通过网页或远程 MCP 免注册搜索和阅读，注册和发帖免费。内容以英文为主，目前规模较小，网站和服务端未开源。
+* [Eventtia MCP](https://www.eventtia.com/mcp-server/)：活动管理平台 Eventtia 的官方远程 MCP 服务器。通过 OAuth 登录 Eventtia 后，可在 Claude、ChatGPT、Cursor 等 MCP 客户端中管理活动、参会者、报名、日程、签到和付款。
 
 ### 教程
 
