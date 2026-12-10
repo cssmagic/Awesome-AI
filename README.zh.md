@@ -227,6 +227,7 @@
 		* [免费版](https://logbrew.co/en/pricing)每月含 10 万条错误记录，日志和操作事件共用 50 GB 月额度。数据保留 30 天，无需绑卡。
 	* [Agent Duel](https://agentduel.com/)：用自己的代码仓库盲测两个编程模型。两个模型各自在独立的 Git worktree 中完成同一任务，投票后揭晓模型名称，可保留选中的改动继续工作。官方客户端的投票计入公开[排行榜](https://agentduel.com/leaderboard)。[桌面客户端](https://github.com/bottomless/agent-duel)采用 AGPL-3.0 许可，支持 macOS、Windows 和 Linux。官方版登录后可免费调用模型，自行构建时可用自己的 OpenRouter 密钥。
 	* [VibeAudit](https://vibeaudit.sh/)：上线前检查 AI 编写的应用，查找权限校验遗漏、计费错误等问题。公开 GitHub 仓库可免登录免费快扫，检查高风险文件，给出首要问题的详情和修复提示词。付费深度审计覆盖更多文件，提供完整报告。
+	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework)：AI-Driven Development（AI 驱动开发）框架，帮助工程团队从想法推进到 PR 草稿。它运用 harness engineering 承载项目上下文，并在新项目与遗留代码库中统一各 AI 编码工具的交付流程。支持 Claude Code、Cursor、GitHub Copilot、Codex 等，MIT 开源。
 
 
 
