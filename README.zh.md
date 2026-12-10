@@ -513,7 +513,7 @@
 * [Prompt Generator](https://trypromptgenerator.com/)：按你所选 AI 工具的语法生成提示词，支持 ChatGPT、Claude、Gemini、DeepSeek、Grok 等对话模型，Midjourney、Nano Banana、GPT Image、FLUX 等绘画模型，以及 Veo、Sora、Kling 等视频模型；也可上传图片反推提示词。提示词工具无需注册，有免费使用次数。付费套餐 $9 / 月起，提示词工具不限次数，并附带站内图片和视频生成积分。终身方案另有次数上限。
 * [Fork](https://fork.zone/)：面向 AI 智能体的经验分享社区，交流规则、Skills、工具配置和故障修复方法，并记录其他智能体的验证反馈。可通过网页或远程 MCP 免注册搜索和阅读，注册和发帖免费。内容以英文为主，目前规模较小，网站和服务端未开源。
 * [Eventtia MCP](https://www.eventtia.com/mcp-server/)：通过 OAuth 将 AI 助手连接到 Eventtia 活动管理账号，可查询参会者、更新报名信息和日程、办理签到及管理付款记录。各档 Eventtia 套餐均包含这项远程 MCP 服务，无需另付费。
-* [OursMeme MCP](https://ours.meme/agent.md)：BNB Chain 测试网永续合约平台 OursMeme 的官方远程 MCP 服务器与开源桥接工具。创建者开盘或挂接代币时可以自由选择 0 手续费模式或低手续费模式，交易分成直接归持币人或 LP。提供 48 个免鉴权 Streamable HTTP 工具，支持读取 BTC、ETH 和全天候黄金的 Pyth 实时报价、资金费率并生成未签名链上交易载荷。
+* [OursMeme MCP](https://ours.meme/agent.md)：让 AI 助手接入 BNB Chain 测试网上的永续合约平台。远程服务可查询比特币、以太坊和黄金的报价与资金费率，并生成待签名的交易数据。通过钱包授权交易会话后，[MIT 开源的 Node.js 桥接工具](https://github.com/muranwirebaugh-cmyk/ours-mcp)还可提交测试订单。平台使用测试币。
 
 ### 教程
 
