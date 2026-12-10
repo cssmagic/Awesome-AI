@@ -492,6 +492,7 @@
 ### 模型推理平台
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
+* [Hemmingway Cloud](https://cloud.hemmingway.io/)：兼容 OpenAI 接口的模型推理平台，提供 `qwen4-35b` 及写作模型（`hemmingway-1.5`、`hemmingway-1`、`hemmingway-script`），支持 1M 上下文窗口与最高 1,500 tok/s 输出速度。按用量计费（输入 `$0.30/M`、缓存命中 `$0.06/M`、输出 `$1.00/M`），新账号注册可获 `$0.50` 试用额度及 3 次免费对话体验。
 
 ### 其他工具 / 开源项目
 
