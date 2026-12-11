@@ -495,6 +495,7 @@
 * [MimikFlow](https://mimikflow.com/)：面向 B2B 团队的 AI 销售助手。根据融资、招聘等信号寻找潜在客户，在 LinkedIn 上跟进、回复消息并预约会议。可选用邮件和 WhatsApp 跟进，也可查询电话号码。月付 97 欧元起，可免绑卡试用 14 天。
 * [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
+* [Sitewalk](https://sitewalkseo.com/) —— ChatGPT 中的技术 SEO 审计与监控应用。它会抓取你的网站，按影响程度排列问题并给出修复方法，发现新的严重问题时发邮件提醒。提供免费版。
 
 ### 模型推理平台
 

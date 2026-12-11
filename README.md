@@ -495,6 +495,7 @@ This list is updated regularly.
 * [MimikFlow](https://mimikflow.com/) — an AI sales assistant for B2B teams. It uses signals such as fundraising and hiring to find prospects, follows up on LinkedIn, answers replies, and books meetings. Email and WhatsApp outreach and phone number lookup are optional. Plans start at €97/month, with a 14-day trial that requires no card.
 * [BulkPublish](https://www.bulkpublish.com/) — draft, schedule, and publish social posts across 15 platforms from a dashboard, REST API, or AI assistant connected through the hosted [MCP server](https://www.bulkpublish.com/integrations/mcp-server/). The [free plan](https://www.bulkpublish.com/pricing/) connects three channels, one per platform. You can share one post per day across those channels. Publishing to X uses separate pay-as-you-go credits.
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — query advertising, web analytics, and CRM data in your Improvado workspace from an AI assistant. Connect via OAuth to compare campaign spend and conversions. The [MCP Only plan](https://improvado.io/pricing) costs $100/month and includes 300 MCP actions per week.
+* [Sitewalk](https://sitewalkseo.com/) — a technical SEO audit and monitoring app inside ChatGPT. It crawls your site, ranks problems by impact with a plain fix for each, and emails you when a new serious problem appears. A free plan is available.
 
 ### Model Inference Platforms
 
