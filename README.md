@@ -298,6 +298,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Angry Dance](https://angrydance.com/zh) — turn a portrait or pet photo into a short clip of dancing, hugging, or other actions. See the credit cost before generation and download without a watermark. One-time packs start at $6.99 for 500 credits.
 * [Twistavo](https://twistavo.com/) — an AI video studio for character swaps. Use one to four photos to replace a person in live-action footage or create virtual influencer videos. Models include Kling 3.0, Google Veo 3.1, and GPT Image 2.6. New users can generate one image or one video of up to five seconds for free without a payment card. Free video generation depends on the site’s daily capacity. Paid plans start at $3.99/month.
 * [Kleo](https://kleooai.com/) — a chat-based studio for video, images, voiceovers, and music. For narrated films, review the proposed scenes and credit cost before rendering up to five minutes in 4K. It also connects to Claude and ChatGPT via MCP. New accounts in most countries receive 5 free credits. [One-time packs](https://kleooai.com/pricing/) start at €5 for 10 credits.
+* [iArt](https://www.iart.ai/) — create motion graphics from a text prompt, refine them by describing changes in chat, and export the result as a video. Use it for logo animations, kinetic typography, and explainer videos. Free to start.
 
 ### 3D Modeling
 

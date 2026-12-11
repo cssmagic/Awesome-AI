@@ -298,6 +298,7 @@
 * [Angry Dance](https://angrydance.com/zh)：上传人像或宠物照片，生成跳舞、拥抱等短视频。生成前显示积分费用，支持无水印下载。按积分计费，支持单次购买积分包（$6.99 / 500 积分起）。
 * [Twistavo](https://twistavo.com/)：AI 视频工作室，主打角色替换（character swap）：用 1 到 4 张照片替换真实视频中的人物，也可用来制作 AI 网红视频。可使用多款图像和视频模型（如 Kling 3.0、Google Veo 3.1、GPT Image 2.6）。注册后可免费生成 1 张图片或 1 段最长 5 秒的视频（二选一），无需绑卡。免费视频受站点每日可用额度限制，付费套餐月付 $3.99 起。
 * [Kleo](https://kleooai.com/)：通过对话生成视频、图片、配音和音乐。制作旁白短片时，可先审阅分镜和积分报价，确认后再生成最长 5 分钟的 4K 影片。支持通过 MCP 接入 Claude 和 ChatGPT。多数国家的新账号可获 5 个免费积分，[一次性积分包](https://kleooai.com/pricing/) 5 欧元起，含 10 积分。
+* [iArt](https://www.iart.ai/)：用一句提示词生成动效视频（motion graphics），再在对话里说出修改意见逐步调整，最后导出视频。适合做 Logo 动画、文字动画（kinetic typography）和讲解视频。可免费开始使用。
 
 ### 3D 建模
 
