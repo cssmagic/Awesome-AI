@@ -298,7 +298,7 @@
 * [Angry Dance](https://angrydance.com/zh)：上传人像或宠物照片，生成跳舞、拥抱等短视频。生成前显示积分费用，支持无水印下载。按积分计费，支持单次购买积分包（$6.99 / 500 积分起）。
 * [Twistavo](https://twistavo.com/)：AI 视频工作室，主打角色替换（character swap）：用 1 到 4 张照片替换真实视频中的人物，也可用来制作 AI 网红视频。可使用多款图像和视频模型（如 Kling 3.0、Google Veo 3.1、GPT Image 2.6）。注册后可免费生成 1 张图片或 1 段最长 5 秒的视频（二选一），无需绑卡。免费视频受站点每日可用额度限制，付费套餐月付 $3.99 起。
 * [Kleo](https://kleooai.com/)：通过对话生成视频、图片、配音和音乐。制作旁白短片时，可先审阅分镜和积分报价，确认后再生成最长 5 分钟的 4K 影片。支持通过 MCP 接入 Claude 和 ChatGPT。多数国家的新账号可获 5 个免费积分，[一次性积分包](https://kleooai.com/pricing/) 5 欧元起，含 10 积分。
-* [iArt](https://www.iart.ai/)：用一句提示词生成动效视频（motion graphics），再在对话里说出修改意见逐步调整，最后导出视频。适合做 Logo 动画、文字动画（kinetic typography）和讲解视频。可免费开始使用。
+* [iArt](https://www.iart.ai/)：用提示词生成 Logo 动画、文字动画和讲解视频，再通过对话调整动效。新账号获赠 1 美元试用额度，可预览视频并分享链接。导出视频需订阅[付费套餐](https://www.iart.ai/pricing)，每月 20 美元起。
 
 ### 3D 建模
 
@@ -364,7 +364,7 @@
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
 * [Plainsay](https://plainsay.app/)：Mac 语音输入工具，按下快捷键说话，松开后文字即插入光标所在位置。首次下载模型后，可用 Whisper 或 Parakeet 在本机免费转写，无需账号。[客户端](https://github.com/conrader/plainsay)采用 MIT 许可，支持搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。文字润色可接入自己的模型服务，也可订阅 Plainsay Cloud（月付 4 美元或年付 40 美元）。
 * [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
-* [echo99](https://www.echo99.app/)：免费的 Mac AI 通话录音和会议笔记工具，可在本机转写会议内容并生成摘要。
+* [echo99](https://www.echo99.app/)：免费的 Mac 通话录音工具，支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 15 或更高版本。可分轨录制麦克风和系统声音，首次下载模型后即可离线转写通话并生成摘要，无需注册。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
@@ -443,7 +443,7 @@
 * [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
 * [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background)：去除照片背景、修整边缘，可免费导出无水印的透明 PNG。浏览器首次下载约 84 MB 的模型后在本机抠图。当服务端在线时，工具还会发送一份缩小的图片，生成第二个抠图结果供对比。
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：用 6 套布光预设为人像重新打光，可对照原图调整色调和对比度。免注册每天可生成 2 张带水印预览图，并可免费下载 Portra 400 调色预设。高清无水印下载 4 美元起，一次性支付 9 美元可生成 15 张高清图，并下载全部 6 套 `.CUBE` 调色预设。
-* [Reletter](https://aiedittextinimage.com/)：替换图片里已有文字的在线工具，适合原设计稿已丢失的截图、菜单图和商品图。上传 PNG、JPEG 或 WebP 后，标准模式在浏览器本地识别中英文文字，可逐块改写文字并预览效果；文字压在复杂纹理上时，Pro 会重绘该区域，而不是贴一块纯色补丁。只改文字、不改版式，字迹清晰、对比度高时效果最好。标准模式可免费预览，无水印 PNG 导出和 Pro 重绘消耗积分，最小一次性套餐 4.99 美元 / 100 积分。
+* [Reletter](https://aiedittextinimage.com/)：替换截图、菜单和商品图中的文字，支持 PNG、JPEG 和 WebP。标准模式在浏览器本地识别英文和简体中文，免注册即可免费编辑和预览带水印的效果图。遇到复杂纹理时，Pro 模式会上传选区及周边背景进行 AI 重绘。用 Google 账号登录后，可在标准模式下导出无水印 PNG（每张 5 积分），或使用 Pro 重绘（每次 10 积分，含下载）。[积分包](https://aiedittextinimage.com/#pricing) 4.99 美元起，含 100 积分。
 * [FrameSprite](https://cn.framesprite.com/)：从一张 2D 游戏角色图生成行走、奔跑、跳跃等动作，可导出透明 PNG 序列帧、GIF 动图或供游戏引擎使用的精灵图集。新账号获赠 30 积分，无需绑卡，生成费用随分辨率而异。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
@@ -495,7 +495,7 @@
 * [MimikFlow](https://mimikflow.com/)：面向 B2B 团队的 AI 销售助手。根据融资、招聘等信号寻找潜在客户，在 LinkedIn 上跟进、回复消息并预约会议。可选用邮件和 WhatsApp 跟进，也可查询电话号码。月付 97 欧元起，可免绑卡试用 14 天。
 * [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
-* [Sitewalk](https://sitewalkseo.com/) —— ChatGPT 中的技术 SEO 审计与监控应用。它会抓取你的网站，按影响程度排列问题并给出修复方法，发现新的严重问题时发邮件提醒。提供免费版。
+* [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
 
 ### 模型推理平台
 
@@ -526,7 +526,6 @@
 * [提示工程指南](https://www.promptingguide.ai/zh)
 * [通往 AGI 之路 / WayToAGI 的知识库](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e)
 * [AI 编程教程中文版](https://aiworkflowtutorials.com/)：面向中文开发者的 AI 编程教程站，覆盖 OpenAI Codex、Claude Code、Cursor、GitHub Copilot、Gemini CLI 等工具的入门、配置和实战教程。
-
 * [NanoBanana 商品图提示词与核对表](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos)：六个可复制的商品图提示词，附可下载文本包和离线核对表，用于检查 logo、包装文字、颜色、形状等细节。资料可免登录免费阅读下载；图片需在外部服务生成，账号限制和费用另计。
 
 （持续更新中……）
