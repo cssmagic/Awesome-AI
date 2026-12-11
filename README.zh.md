@@ -25,9 +25,8 @@
     * OpenAI Agents SDK 提供 [Python](https://github.com/openai/openai-agents-python) 和 [TypeScript](https://github.com/openai/openai-agents-js) 版本，可给智能体配置工具、将子任务交给其他智能体，并追踪一次任务的执行过程。
 * 开放权重模型：[gpt-oss](https://openai.com/open-models/) 提供 20B 和 120B 两种规格，可在自己的设备或服务器上运行和微调，采用 Apache 2.0 许可。
 * ChatGPT： <a name="chatgpt"></a>
-    * OpenAI 于 2022 年 11 月 30 日推出的 AI 助手。2023 年 11 月推出自定义 GPT，次年 1 月上线 GPT 商店。
+    * OpenAI 于 2022 年 11 月 30 日推出的 AI 助手。
     * [网页版](https://chatgpt.com/)可通过对话写作、分析上传的文件或生成图片。在[桌面应用](https://learn.chatgpt.com/docs/app)中可切换到 Work 模式，让它操作浏览器、使用插件或按计划执行任务。
-    * 自定义 GPT（GPTs）正迁移到插件。常规停用日期定为 2026 年 12 月 11 日，部分企业工作区有不同安排。创建者可迁移指令和知识文件，自定义 Actions 需单独配置，详见[官方迁移说明](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)。
     * 定价（美元）：Free 免费，Go 每月 $8，Plus 每月 $20。Pro 有每月 $100、$200、$500 三档。Business 标准席位至少 2 人，年付折合每人每月 $20，月付每人 $25。各档功能和额度见[套餐对照](https://learn.chatgpt.com/docs/pricing)。
     * API 按用量计费。符合条件的 Pro 和 Business 订阅可关联 API 组织领取抵用额度，具体金额、到期时间和领取条件见[官方说明](https://developers.openai.com/api/docs/guides/chatgpt-api-credits)。
 
@@ -422,7 +421,7 @@
 * [Toolify.ai](https://www.toolify.ai/)：AI 工具分类导航目录。
 * [There's An AI For That (TAAFT)](https://theresanaiforthat.com/)：提问我的需求可以用哪些 AI 工具来实现。
 * [RespawnStack](https://respawnstack.com/)：面向游戏开发者的精选 AI 工具目录。
-* [通往 AGI 之路 / WayToAGI](https://www.waytoagi.com/)：AI 工具（包含网站和 GPTs）分类导航目录，也可搜索。
+* [通往 AGI 之路 / WayToAGI](https://www.waytoagi.com/)：AI 工具分类导航目录，也可搜索。
 * [CodeTrendy](https://codetrendy.com/)：包含 AI 工具的产品与 SaaS 导航目录，支持分类浏览、热门榜和替代品查找。提供免费只读 MCP 接口，供 AI 助手搜索条目，无需账号或 API 密钥。可免费提交产品，另有付费推广，付费 Verified 条目在 MCP 搜索中优先展示。
 * [forkalt](https://forkalt.com/)：付费 AI 与专业软件的开源/免费替代品目录，附模型横向对比。
 * [Creati.ai](https://creati.ai/)：AI 工具与智能体分类导航目录，收录 28,000+ 款，支持 9 种语言，提供每日 AI 资讯和月度排行。主动提交产品需付费。

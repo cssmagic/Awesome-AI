@@ -25,9 +25,8 @@ A curated guide to using and building with AI, covering large language models (L
     * The OpenAI Agents SDK for [Python](https://github.com/openai/openai-agents-python) and [TypeScript](https://github.com/openai/openai-agents-js) lets you give agents tools, hand off subtasks to other agents, and trace a task from start to finish.
 * The open-weight [gpt-oss](https://openai.com/open-models/) family comes in 20B and 120B parameter sizes. You can run and fine-tune either on your own hardware under the Apache 2.0 license.
 * ChatGPT <a name="chatgpt"></a>
-    * OpenAI launched its AI assistant on November 30, 2022. Custom GPTs followed in November 2023 and the GPT Store in January 2024.
+    * OpenAI launched its AI assistant on November 30, 2022.
     * Use the [web app](https://chatgpt.com/) to write, analyze uploaded files, or generate images through conversation. In the [desktop app](https://learn.chatgpt.com/docs/app), switch to Work mode to let ChatGPT operate a browser, use plugins, or run scheduled tasks.
-    * Custom GPTs are migrating to plugins. The general retirement date is December 11, 2026, with different arrangements for some enterprise workspaces. Creators can migrate instructions and knowledge files. Custom Actions need separate configuration. See the [migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq).
     * Plans are priced in US dollars. Free has no subscription fee, Go costs $8/month, and Plus costs $20/month. Pro comes in $100, $200, and $500 monthly tiers. Business requires at least two standard seats, at $20 per person per month billed annually or $25 billed monthly. [Compare features and usage limits](https://learn.chatgpt.com/docs/pricing).
     * API usage is metered separately. Eligible Pro and Business subscribers can link an API organization to claim credits. See the [official guide](https://developers.openai.com/api/docs/guides/chatgpt-api-credits) for amounts, expiration dates, and eligibility.
 
@@ -422,7 +421,7 @@ This list is updated regularly.
 * [Toolify.ai](https://www.toolify.ai/) — a directory of AI tools organized by category.
 * [There's An AI For That (TAAFT)](https://theresanaiforthat.com/) — describe a task to find AI tools that can do it.
 * [RespawnStack](https://respawnstack.com/) — a curated directory of AI tools for game developers.
-* [WayToAGI](https://www.waytoagi.com/) — a searchable directory of AI tools, including websites and GPTs, organized by category.
+* [WayToAGI](https://www.waytoagi.com/) — a searchable directory of AI tools organized by category.
 * [CodeTrendy](https://codetrendy.com/) — a directory of products and SaaS offerings, including AI tools. Browse categories, popular listings, and alternatives. AI assistants can search through a free, read-only MCP interface without an account or API key. Product submission is free. Paid promotion is available, and paid Verified listings get priority in MCP search results.
 * [forkalt](https://forkalt.com/) — a directory of open-source or free alternatives to paid AI and professional software, with side-by-side model comparisons.
 * [Creati.ai](https://creati.ai/) — a directory of more than 28,000 AI tools and agents in nine languages, with daily AI news and monthly rankings. Submitting a product requires payment.
