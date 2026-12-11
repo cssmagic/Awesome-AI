@@ -525,6 +525,8 @@ This list is updated regularly.
 * [WayToAGI knowledge base (in Chinese)](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e)
 * [AI coding tutorials in Chinese](https://aiworkflowtutorials.com/) — setup guides, introductions, and hands-on tutorials for Chinese-speaking developers using OpenAI Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other tools.
 
+* [NanoBanana for Photos: product-photo prompt guide](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos) — six copyable prompt templates for product images, a downloadable text pack, and an offline checklist for reviewing logos, packaging text, color, shape, and other details. Free to read and download without an account; image generation uses an external service with its own access limits and fees.
+
 This list is updated regularly.
 
 
