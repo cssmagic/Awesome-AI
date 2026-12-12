@@ -382,6 +382,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Huiwa](https://www.ihuiwa.com/) — Alibaba’s tool for generating e-commerce product photos that show AI fashion models wearing selected outfits.
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) — an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
+* [Santa Says](https://personalizedsantavideo.io/) — turn a child's first name and one thing they did this year into a short AI video of Santa saying it, in English, French, German, Italian, or Spanish. Read and edit the script for free. Each video is a one-time purchase of $19.99 or $29.99, plus tax where applicable. Also has free printable Santa letters and certificates made in the browser without an account.
 
 This list is updated regularly.
 
