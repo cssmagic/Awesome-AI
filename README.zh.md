@@ -299,6 +299,7 @@
 * [Twistavo](https://twistavo.com/)：AI 视频工作室，主打角色替换（character swap）：用 1 到 4 张照片替换真实视频中的人物，也可用来制作 AI 网红视频。可使用多款图像和视频模型（如 Kling 3.0、Google Veo 3.1、GPT Image 2.6）。注册后可免费生成 1 张图片或 1 段最长 5 秒的视频（二选一），无需绑卡。免费视频受站点每日可用额度限制，付费套餐月付 $3.99 起。
 * [Kleo](https://kleooai.com/)：通过对话生成视频、图片、配音和音乐。制作旁白短片时，可先审阅分镜和积分报价，确认后再生成最长 5 分钟的 4K 影片。支持通过 MCP 接入 Claude 和 ChatGPT。多数国家的新账号可获 5 个免费积分，[一次性积分包](https://kleooai.com/pricing/) 5 欧元起，含 10 积分。
 * [iArt](https://www.iart.ai/)：用提示词生成 Logo 动画、文字动画和讲解视频，再通过对话调整动效。新账号获赠 1 美元试用额度，可预览视频并分享链接。导出视频需订阅[付费套餐](https://www.iart.ai/pricing)，每月 20 美元起。
+* [Santa Says](https://personalizedsantavideo.io/)：生成个性化的 AI 圣诞祝福视频，让圣诞老人叫出孩子的名字，聊聊孩子今年做过的一件事。支持英语、法语、德语、意大利语和西班牙语。可免费编辑台词，无需注册或上传照片。视频按条付费，约 30 秒的短片售价 19.99 美元，约 45 秒的售价 29.99 美元，税费另计。另提供免费的圣诞老人来信和证书，均可打印。
 
 ### 3D 建模
 
@@ -383,7 +384,6 @@
 * [绘蛙](https://www.ihuiwa.com/)：面向电商领域的 AI 模特换装生图工具。阿里出品。
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion)：一个开源的 “试衣” 模型。[在线演示](https://huggingface.co/spaces/levihsu/OOTDiffusion)。
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff)：一个开源的 “脱衣” 模型，从图片中提取服装标准图。[在线演示](https://huggingface.co/spaces/rizavelioglu/tryoffdiff)。
-* [Santa Says](https://personalizedsantavideo.io/)：输入孩子的名字和今年做过的一件事，生成一段圣诞老人叫出名字的 AI 短视频，支持英、法、德、意、西五种语言。台词可免费查看和逐字修改，视频按条一次性付费，19.99 或 29.99 美元，税费另计。另有免费的圣诞老人来信和证书，在浏览器里生成，无需注册。
 
 （持续更新中……）
 

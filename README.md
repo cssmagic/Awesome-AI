@@ -299,6 +299,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Twistavo](https://twistavo.com/) — an AI video studio for character swaps. Use one to four photos to replace a person in live-action footage or create virtual influencer videos. Models include Kling 3.0, Google Veo 3.1, and GPT Image 2.6. New users can generate one image or one video of up to five seconds for free without a payment card. Free video generation depends on the site’s daily capacity. Paid plans start at $3.99/month.
 * [Kleo](https://kleooai.com/) — a chat-based studio for video, images, voiceovers, and music. For narrated films, review the proposed scenes and credit cost before rendering up to five minutes in 4K. It also connects to Claude and ChatGPT via MCP. New accounts in most countries receive 5 free credits. [One-time packs](https://kleooai.com/pricing/) start at €5 for 10 credits.
 * [iArt](https://www.iart.ai/) — create logo animations, kinetic typography, and explainer videos from a text prompt, then refine them in chat. New accounts get $1 in credits to try the tool, preview videos, and share links. Video export requires a [paid plan](https://www.iart.ai/pricing) starting at $20/month.
+* [Santa Says](https://personalizedsantavideo.io/) — create a personalized AI video in which Santa greets a child by name and talks about something they did this year. Choose English, French, German, Italian, or Spanish. You can edit the script for free without an account or a photo. Videos cost $19.99 for about 30 seconds or $29.99 for about 45 seconds, plus applicable tax. Printable letters and certificates are free.
 
 ### 3D Modeling
 
@@ -383,7 +384,6 @@ A curated guide to using and building with AI, covering large language models (L
 * [Huiwa](https://www.ihuiwa.com/) — Alibaba’s tool for generating e-commerce product photos that show AI fashion models wearing selected outfits.
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) — an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
-* [Santa Says](https://personalizedsantavideo.io/) — turn a child's first name and one thing they did this year into a short AI video of Santa saying it, in English, French, German, Italian, or Spanish. Read and edit the script for free. Each video is a one-time purchase of $19.99 or $29.99, plus tax where applicable. Also has free printable Santa letters and certificates made in the browser without an account.
 
 This list is updated regularly.
 
