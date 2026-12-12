@@ -382,6 +382,7 @@
 * [绘蛙](https://www.ihuiwa.com/)：面向电商领域的 AI 模特换装生图工具。阿里出品。
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion)：一个开源的 “试衣” 模型。[在线演示](https://huggingface.co/spaces/levihsu/OOTDiffusion)。
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff)：一个开源的 “脱衣” 模型，从图片中提取服装标准图。[在线演示](https://huggingface.co/spaces/rizavelioglu/tryoffdiff)。
+* [Santa Says](https://personalizedsantavideo.io/)：输入孩子的名字和今年做过的一件事，生成一段圣诞老人叫出名字的 AI 短视频，支持英、法、德、意、西五种语言。台词可免费查看和逐字修改，视频按条一次性付费，19.99 或 29.99 美元，税费另计。另有免费的圣诞老人来信和证书，在浏览器里生成，无需注册。
 
 （持续更新中……）
 
