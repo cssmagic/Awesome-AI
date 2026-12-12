@@ -229,6 +229,7 @@
 	* [Agent Duel](https://agentduel.com/)：用自己的代码仓库盲测两个编程模型。两个模型各自在独立的 Git worktree 中完成同一任务，投票后揭晓模型名称，可保留选中的改动继续工作。官方客户端的投票计入公开[排行榜](https://agentduel.com/leaderboard)。[桌面客户端](https://github.com/bottomless/agent-duel)采用 AGPL-3.0 许可，支持 macOS、Windows 和 Linux。官方版登录后可免费调用模型，自行构建时可用自己的 OpenRouter 密钥。
 	* [VibeAudit](https://vibeaudit.sh/)：上线前检查 AI 编写的应用，查找权限校验遗漏、计费错误等问题。公开 GitHub 仓库可免登录免费快扫，检查高风险文件，给出首要问题的详情和修复提示词。付费深度审计覆盖更多文件，提供完整报告。
 	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework)：面向 Claude Code、Codex、Cursor、GitHub Copilot 等编程工具的 Agent、Skills 和项目模板集，采用 MIT 许可。可将功能需求整理为规格和实施计划，在隔离环境中完成修改，经检查和独立评审后创建 PR 草稿。
+	* [punchtape](https://github.com/neurophant/punchtape)：一台外部状态机，把宣布任务做完的权利从编程 agent 手中拿走。你的原话逐字记下，成为任务的法则。agent 提交已声明的检查，把它们钉在工作对应的行上，由机器亲自运行并逐字节比较。完成只有机器的裁决才算数，树一旦变动，先前的完成即告过期。可与任何有 shell 的 agent 一起工作。软件采用 MIT 许可证，免费。它能在 Linux 与 macOS 上离线工作，无账户。所接入的 agent／模型服务费用另计。
 
 
 
