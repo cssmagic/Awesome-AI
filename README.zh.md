@@ -405,6 +405,7 @@
 	* [Muse AI](https://muse.ai/)：Meta 的个人 AI Agent，在专属云端虚拟机中使用浏览器和应用，处理邮件、日程、购物及长期目标，可从 Muse 应用或 WhatsApp 交办任务。2026 年 9 月推出后受到关注，[媒体体验](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable)既认可代办日常事务的实用性，也对交出个人数据和账号权限表示顾虑。按[官方发布说明](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)，首发面向美国市场，其他地区以实际开放范围为准。
 	* [Grok Bot](https://x.ai/bot)：可长期保留记忆与工作环境的云端 AI Agent，每个 Bot 有独立的浏览器、文件系统和终端，支持跨应用任务、多 Bot 协作、示范学习和定时执行。2026 年 8 月上线测试，早期用户[认可其代办工作能力](https://www.reddit.com/r/cursor/comments/1vvx2fg/is_grok_bot_worth_it/)，也有[用量成本偏高的反馈](https://www.reddit.com/r/GrokAiDiscussion/comments/1w7vosc/grok_bot_is_expensive/)。支持的平台、订阅与账号接入条件见[官方文档](https://docs.x.ai/grok-bot/overview)。
 	* [Manus](https://manus.im/)：通用 AI Agent，可在云端执行研究、数据分析、网站开发和文档制作，也提供桌面、移动端及自动化功能。2025 年 3 月因自主执行复杂任务的演示走红，是推动通用 Agent 出圈的代表产品。[Manus 2.0](https://manus.im/blog/introducing-manus-2-0)进一步整合文档、表格、幻灯片、网站和视频工作区；服务额度与云端资源按套餐计费。
+	* [CareerBoom](https://careerboom.ai/)：按技能匹配职位，针对岗位调整简历和求职信，并跟踪申请进度。可通过托管的 MCP 服务（`https://mcp.careerboom.ai`）接入 AI 助手。免费版每月最多可添加 10 个职位到跟踪列表。付费 [Autopilot 套餐](https://careerboom.ai/en/us/pricing)可按设定的偏好寻找职位并自动投递。
 	* [Genspark](https://www.genspark.ai/)：以通用 Agent 为核心的 AI 工作空间，可进行研究、生成幻灯片与表格，并连接外部工具执行任务。2025 年 Super Agent 以“一句话交办完整任务”和代打电话等演示受到关注，见[产品与应用案例](https://www.genspark.ai/blog/genspark-less-control-more-tools)。另提供 [Genspark Claw](https://www.genspark.ai/genspark-claw)，把常驻云端电脑、记忆和聊天渠道结合为个人助手。
 
 ### 综合平台
