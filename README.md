@@ -515,6 +515,8 @@ This list is updated regularly.
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/) — an OpenAI-compatible inference API for Qwen4 35B and specialized Hemmingway writing models. Qwen4 35B supports a 1M-token context and costs $0.30 per million input tokens, $0.06 for cached input, and $1 for output. The writing models support a 256K context and have [separate rates](https://cloud.hemmingway.io/models/pricing.json). Sign in for three free chat prompts.
 
+* [unbottled.ai](https://unbottled.ai/) — multi-model AI chat and OpenAI/Anthropic-compatible inference API covering 140+ chat models (including uncensored and abliterated DeepSeek, GLM, Qwen, Kimi, Gemma, and Venice builds) plus image, video, music, and speech models on one credit balance. Free monthly guest credits with no sign-up required; paid plans start at $8/month and include API keys. Self-hostable open-source codebase at [next-vibe](https://github.com/techfreaque/next-vibe).
+
 ### Other Tools and Open-Source Projects
 
 * [Perplexity](https://www.perplexity.ai/) — an AI search engine.

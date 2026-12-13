@@ -515,6 +515,8 @@
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/)：兼容 OpenAI 接口的模型推理服务，提供 Qwen4 35B 和 Hemmingway 写作模型。Qwen4 35B 支持 1M token 上下文，每百万 token 的输入、缓存输入、输出费用分别为 0.30、0.06、1 美元。写作模型支持 256K 上下文，按[各自费率](https://cloud.hemmingway.io/models/pricing.json)计费。登录后可免费试用 3 次对话提问。
 
+* [unbottled.ai](https://unbottled.ai/)：多模型 AI 对话与兼容 OpenAI / Anthropic 的推理 API，覆盖 140+ 对话模型（含 DeepSeek、GLM、Qwen、Kimi、Gemma、Venice 等无审查及 abliterated 版本）以及图像、视频、音乐与语音模型，共用同一积分余额。免注册每月赠送访客额度，付费方案 8 美元/月起并包含 API 密钥。开源自托管代码仓库见 [next-vibe](https://github.com/techfreaque/next-vibe)。
+
 ### 其他工具 / 开源项目
 
 * [Perplexity](https://www.perplexity.ai/)：AI 搜索。
