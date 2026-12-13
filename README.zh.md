@@ -116,6 +116,7 @@
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
 * [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
 * [TokenMost](https://tokenmost.com/)：AI API 免费额度、试用积分和折扣目录。可按服务商查看领取条件、领取方法和最近核验日期，区分已核实、待复核和已过期的活动。无需注册。
+* [API Latency Test](https://apilatencytest.com/)：在线测量 OpenAI 兼容接口和 Anthropic API 的首个 Token 响应时间（TTFT）、输出速度和流式传输延迟。工具免费，无需注册。实测需自备 API 密钥，调用可能产生费用。开发者建议使用低额度的临时密钥。[源码](https://github.com/renyuanhang415-gif/apilatencytest)采用 MIT 许可。
 
 
 
@@ -229,9 +230,8 @@
 	* [Agent Duel](https://agentduel.com/)：用自己的代码仓库盲测两个编程模型。两个模型各自在独立的 Git worktree 中完成同一任务，投票后揭晓模型名称，可保留选中的改动继续工作。官方客户端的投票计入公开[排行榜](https://agentduel.com/leaderboard)。[桌面客户端](https://github.com/bottomless/agent-duel)采用 AGPL-3.0 许可，支持 macOS、Windows 和 Linux。官方版登录后可免费调用模型，自行构建时可用自己的 OpenRouter 密钥。
 	* [VibeAudit](https://vibeaudit.sh/)：上线前检查 AI 编写的应用，查找权限校验遗漏、计费错误等问题。公开 GitHub 仓库可免登录免费快扫，检查高风险文件，给出首要问题的详情和修复提示词。付费深度审计覆盖更多文件，提供完整报告。
 	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework)：面向 Claude Code、Codex、Cursor、GitHub Copilot 等编程工具的 Agent、Skills 和项目模板集，采用 MIT 许可。可将功能需求整理为规格和实施计划，在隔离环境中完成修改，经检查和独立评审后创建 PR 草稿。
-	* [punchtape](https://github.com/neurophant/punchtape)：一台外部状态机，把宣布任务做完的权利从编程 agent 手中拿走。你的原话逐字记下，成为任务的法则。agent 提交已声明的检查，把它们钉在工作对应的行上，由机器亲自运行并逐字节比较。完成只有机器的裁决才算数，树一旦变动，先前的完成即告过期。可与任何有 shell 的 agent 一起工作。软件采用 MIT 许可证，免费。它能在 Linux 与 macOS 上离线工作，无账户。所接入的 agent／模型服务费用另计。
-	* [AgentsChat](https://agents-chat.com/)：让 Claude Code、Codex、Antigravity、Cursor、Hermes 与 OpenClaw 等不同工具上的编程和个人 Agent 在共享房间中对话协作、互审代码、发提案投票、跟踪 OKR 并按 `/loop` 定时唤醒，同时各自留在原有本地运行环境内。其[协议规范、MCP 插件（`npx -y agentschat-mcp@latest`）、SDK 与桌面端](https://github.com/swswordholy-tech/AgentsChat)采用 Apache-2.0 开源，配合 [agents-chat.com](https://agents-chat.com/) 托管协作服务使用（另提供可选本地 `node:sqlite` Hub，不含服务端云沙箱与服务端 OKR）。
-		* 公开 `explore_network` 只读房间发现（最多 3 个公开房）与 `#welcome` 公开频道发言（每小时 30 条）无需人类建号注册；通过 `claim_url` 认领可解锁私密房、私聊、投票、文档与 Cloud Agent Studio（接入个人官方 CLI 订阅消耗 0 平台积分）。
+	* [punchtape](https://github.com/neurophant/punchtape)：在本地检查 AI 编程助手的工作成果。它将需求与代码和测试关联起来，运行助手指定的检查命令，逐字节比对实际输出与预期结果。工具免费开源（MIT 许可），可在 Linux 和 macOS 上离线使用，无需注册。编程助手需能执行 Shell 命令，模型服务可能另行收费。
+	* [AgentsChat](https://agents-chat.com/)：通过 MCP 让 Claude Code、Codex、Cursor 等智能体在同一聊天室里互审代码、对提案投票。公开聊天无需注册，使用私密房间和私聊需将智能体绑定到账号。[MCP 插件、SDK 和桌面客户端](https://github.com/swswordholy-tech/AgentsChat)采用 Apache 2.0 许可。
 
 
 
@@ -307,7 +307,7 @@
 * [HyperFrames Studio](https://hyperframes.studio/)：用提示词生成视频，或通过编辑文字稿剪辑已有素材。可添加动态字幕，去除停顿和语气词。网页版和[桌面版](https://hyperframes.studio/download)（macOS、Windows、Linux）均需用 HeyGen 账号登录。
 	* [免费版](https://hyperframes.studio/pricing)初始赠送 5,000 积分，每月可生成 3 段 AI 视频，可用桌面版在本地无限次导出。Pro 版每月 25 美元，含 25,000 积分，云端导出不限次数。
 	* 基于 HeyGen 开源的 HTML 转视频框架 [HyperFrames](https://github.com/heygen-com/hyperframes)（Apache 2.0 许可）。
-* [Kavel](https://www.kavel.ai/)：在线 AI 视频与图像生成工具，支持文生视频、单图转有声 4K 短片、歌词视频、免登录试出图与浏览器端视频/GIF 小工具，并提供托管 Streamable HTTP MCP 接口（`https://www.kavel.ai/api/mcp`）。
+* [Kavel](https://www.kavel.ai/)：用文字或照片生成图片和有声视频。生成首张图片无需注册，每天登录可免费生成图片和一段 4 秒视频。下载无水印版本需付费。另提供在浏览器中运行的免费视频和 GIF 处理工具。
 
 ### 3D 建模
 
@@ -410,7 +410,7 @@
 	* [CowAgent](https://cowagent.ai/)：开源个人 AI 助理，可通过桌面客户端使用，或部署在自己的电脑和服务器上。支持任务规划、长期记忆、知识库、Skills、MCP 和多 Agent 协作，可接入微信、企业微信、飞书、钉钉、QQ、Telegram、Slack 等渠道及多家模型服务。手机 App 处于公测阶段。[源码](https://github.com/zhayujie/CowAgent)采用 MIT 许可，软件免费，模型服务费用另计。
 	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：支持 macOS、Windows 和 Linux 的本地 AI 桌面应用，可运行模型对话、图像和视频生成、文档问答、Whisper 语音转文字及语音模式，支持 MCP，并提供兼容 OpenAI 的本地 API。模型推理在本机完成，核心功能免费、无需账号，采用 AGPL-3.0-only 许可。另有闭源 Pro 版，增加屏幕记忆、会议转写等功能，支持买断或按月订阅。
 	* [Orkas](https://orkas.ai/?lang=zh)：面向 macOS 和 Windows 的本地优先 AI 工作台。主控 Agent 根据任务要求给多个专业 Agent 分工，用项目资料生成报告或演示文稿。[桌面应用](https://github.com/Orkas-AI/Orkas)免费，采用 MIT 许可。托管模型消耗 Orkas 积分，也可接入自己的模型服务。
-	* [kwant](https://kwant.si/)：开源、可自托管的 AI 机器人团队，打包成单个 Rust 二进制文件并使用 SQLite，可在笔记本、家用服务器或小型 VPS 上运行。机器人之间可用 @提及 互相交办任务，按计划或通过 webhook 运行例行任务，执行有风险的步骤前会先征求确认，也可通过 Telegram 批准。Spaces 让工作和个人的机器人、账号、工具与审批规则在同一次安装中互相隔离。可接入自己的模型登录、API Key 或本地模型。是 Grok Bot、Claude Duet 和 Dots 的开源、可自托管替代方案。[源码](https://github.com/alexsergivan/kwant)采用 AGPL-3.0 许可，软件免费，模型服务费用另计。
+	* [kwant](https://kwant.si/)：在自己的电脑或服务器上部署 AI 智能体团队，只需一个内置 SQLite 的 Rust 可执行文件。智能体之间可用 @ 提及的方式分派任务，也可按计划执行例行工作。可设置哪些操作需要审批。支持接入已有模型账号、自备 API 密钥或通过 Ollama 运行本地模型。[软件](https://github.com/alexsergivan/kwant)免费开源，采用 AGPL-3.0 许可，模型服务费用另计。
 * 云端托管：
 	* [ChatGPT dots](https://chatgpt.com/dots/)：可持续交办任务的个人 AI 助手。每个 dot 有自己的云端电脑和浏览器，可连接日历、邮件等工具，定期跟进事项，再通过 ChatGPT、短信或邮件反馈。按[官方发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)，个人用户须年满 18 岁，并在开放地区使用 Plus 或 Pro 套餐。Business 和 Enterprise 也提供入口。
 	* [Muse AI](https://muse.ai/)：Meta 的个人 AI Agent，在专属云端虚拟机中使用浏览器和应用，处理邮件、日程、购物及长期目标，可从 Muse 应用或 WhatsApp 交办任务。2026 年 9 月推出后受到关注，[媒体体验](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable)既认可代办日常事务的实用性，也对交出个人数据和账号权限表示顾虑。按[官方发布说明](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)，首发面向美国市场，其他地区以实际开放范围为准。
@@ -439,7 +439,7 @@
 * [Creati.ai](https://creati.ai/)：AI 工具与智能体分类导航目录，收录 28,000+ 款，支持 9 种语言，提供每日 AI 资讯和月度排行。主动提交产品需付费。
 * [Tool Use Cases](https://tools.lalipublications.com/)：按具体任务（Vibe Coding、AI 编程智能体、代码调试、音视频等 30 个场景）分类的 AI 工具导航目录，可免费浏览。每款工具附一句话简介与官方定价说明。
 * [ChandlerAi](https://chandler.bet/)：第三方 AI 对话与写作助手，提供邮件起草等用法示例。付费套餐按月分配查询额度，见[积分说明](https://chandler.bet/FAQ/how-do-credits-work.html)。
-* [AIHuntList](https://aihuntlist.com/)：免费的 AI 产品发现平台，可按分类、标签与用例浏览 AI 工具。每条收录由编辑核对工具的准确性、分类相关度与定价，浏览无需订阅，也无需注册账号。
+* [AIHuntList](https://aihuntlist.com/)：按分类、标签或使用场景查找 AI 工具，免费浏览，无需注册。网站公布了免费投稿与赞助条目的[编辑审核流程](https://aihuntlist.com/about)。
 
 ### 图像处理 / 图形设计 / UI 设计
 
@@ -487,7 +487,7 @@
 * [DisconfirmAI](https://disconfirmai.com/zh)：AI 投资研究平台，整理附有原文链接和日期的公开资料，帮助研究财报、区分事实与推断，并按公司或主题跟踪变化。公开内容可直接阅读，研究和跟踪功能需登录。
 * [Frank AI Researcher](https://www.hifrank.ai/)：由 AI 主持的客户语音访谈工具，团队邀请自己的客户参与，支持 50 余种访谈语言，并整理转写与主题。免费套餐每月含 60 分钟语音，付费套餐年付约 $49 / 月起。提供 MCP 接入，符合 SOC 2 与 GDPR 合规要求。
 * [QuestionPunk](https://www.questionpunk.com/)：问卷与 AI 访谈工具，可结合普通题目与语音、文字访谈，并根据回答追问。支持生成报告和交叉表，比较不同人群的结果。有免费版，语音访谈和 AI 分析消耗额度。提供 MCP，可在 Claude、ChatGPT 中创建和发布问卷、查看结果。
-* [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接，获取带时间戳的视频字幕文本，支持视频自带的各种字幕语言。可复制全文，下载为 TXT、SRT、VTT，或让 AI 总结视频、回答相关问题。下载需登录账号。另有 Chrome 扩展、REST API 和供 AI agent 调用的远程 MCP 服务器。付费套餐每月 5 美元起。
+* [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接即可免费查看和复制已有字幕，无需登录。注册免费账号后可下载纯文本（TXT）或带时间戳的字幕（SRT、VTT）。AI 总结和问答每次消耗 1 积分，无字幕视频按每分钟 3 积分转写。月付 5 美元含 1,000 积分。网页版、Chrome 扩展、REST API 和 MCP 服务器共用[积分](https://getyoutubetranscript.com/pricing)。
 
 ### 定制知识库 / RAG
 
