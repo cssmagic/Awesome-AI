@@ -480,6 +480,7 @@
 * [DisconfirmAI](https://disconfirmai.com/zh)：AI 投资研究平台，整理附有原文链接和日期的公开资料，帮助研究财报、区分事实与推断，并按公司或主题跟踪变化。公开内容可直接阅读，研究和跟踪功能需登录。
 * [Frank AI Researcher](https://www.hifrank.ai/)：由 AI 主持的客户语音访谈工具，团队邀请自己的客户参与，支持 50 余种访谈语言，并整理转写与主题。免费套餐每月含 60 分钟语音，付费套餐年付约 $49 / 月起。提供 MCP 接入，符合 SOC 2 与 GDPR 合规要求。
 * [QuestionPunk](https://www.questionpunk.com/)：问卷与 AI 访谈工具，可结合普通题目与语音、文字访谈，并根据回答追问。支持生成报告和交叉表，比较不同人群的结果。有免费版，语音访谈和 AI 分析消耗额度。提供 MCP，可在 Claude、ChatGPT 中创建和发布问卷、查看结果。
+* [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接，获取带时间戳的视频字幕文本，支持视频自带的各种字幕语言。可复制全文，下载为 TXT、SRT、VTT，或让 AI 总结视频、回答相关问题。下载需登录账号。另有 Chrome 扩展、REST API 和供 AI agent 调用的远程 MCP 服务器。付费套餐每月 5 美元起。
 
 ### 定制知识库 / RAG
 
