@@ -433,6 +433,7 @@
 * [Creati.ai](https://creati.ai/)：AI 工具与智能体分类导航目录，收录 28,000+ 款，支持 9 种语言，提供每日 AI 资讯和月度排行。主动提交产品需付费。
 * [Tool Use Cases](https://tools.lalipublications.com/)：按具体任务（Vibe Coding、AI 编程智能体、代码调试、音视频等 30 个场景）分类的 AI 工具导航目录，可免费浏览。每款工具附一句话简介与官方定价说明。
 * [ChandlerAi](https://chandler.bet/)：第三方 AI 对话与写作助手，提供邮件起草等用法示例。付费套餐按月分配查询额度，见[积分说明](https://chandler.bet/FAQ/how-do-credits-work.html)。
+* [AIHuntList](https://aihuntlist.com/)：免费的 AI 产品发现平台，可按分类、标签与用例浏览 AI 工具。每条收录由编辑核对工具的准确性、分类相关度与定价，浏览无需订阅，也无需注册账号。
 
 ### 图像处理 / 图形设计 / UI 设计
 
