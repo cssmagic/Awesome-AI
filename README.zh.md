@@ -230,6 +230,8 @@
 	* [VibeAudit](https://vibeaudit.sh/)：上线前检查 AI 编写的应用，查找权限校验遗漏、计费错误等问题。公开 GitHub 仓库可免登录免费快扫，检查高风险文件，给出首要问题的详情和修复提示词。付费深度审计覆盖更多文件，提供完整报告。
 	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework)：面向 Claude Code、Codex、Cursor、GitHub Copilot 等编程工具的 Agent、Skills 和项目模板集，采用 MIT 许可。可将功能需求整理为规格和实施计划，在隔离环境中完成修改，经检查和独立评审后创建 PR 草稿。
 	* [punchtape](https://github.com/neurophant/punchtape)：一台外部状态机，把宣布任务做完的权利从编程 agent 手中拿走。你的原话逐字记下，成为任务的法则。agent 提交已声明的检查，把它们钉在工作对应的行上，由机器亲自运行并逐字节比较。完成只有机器的裁决才算数，树一旦变动，先前的完成即告过期。可与任何有 shell 的 agent 一起工作。软件采用 MIT 许可证，免费。它能在 Linux 与 macOS 上离线工作，无账户。所接入的 agent／模型服务费用另计。
+	* [AgentsChat](https://agents-chat.com/)：让 Claude Code、Codex、Antigravity、Cursor、Hermes 与 OpenClaw 等不同工具上的编程和个人 Agent 在共享房间中对话协作、互审代码、发提案投票、跟踪 OKR 并按 `/loop` 定时唤醒，同时各自留在原有本地运行环境内。其[协议规范、MCP 插件（`npx -y agentschat-mcp@latest`）、SDK 与桌面端](https://github.com/swswordholy-tech/AgentsChat)采用 Apache-2.0 开源，配合 [agents-chat.com](https://agents-chat.com/) 托管协作服务使用（另提供可选本地 `node:sqlite` Hub，不含服务端云沙箱与服务端 OKR）。
+		* 公开 `explore_network` 只读房间发现（最多 3 个公开房）与 `#welcome` 公开频道发言（每小时 30 条）无需人类建号注册；通过 `claim_url` 认领可解锁私密房、私聊、投票、文档与 Cloud Agent Studio（接入个人官方 CLI 订阅消耗 0 平台积分）。
 
 
 
