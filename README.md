@@ -358,6 +358,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Tiangong AI Music (SkyMusic)](https://www.tiangong.cn/music) — create music from a title, lyrics, or reference audio. The AI can also help write lyrics.
 * [Tera Studio](https://terastudio.co/zh-hans/) — clone a singing voice and use it for covers. Train a voice on about one to two minutes of singing, then convert an existing song’s vocals to that voice. New accounts get two free full-song previews on the site, up to four minutes each, without a payment card. Downloads cost extra.
 * [BeatMusic](https://beatmusic.ai/) — generate songs with vocals from a description or lyrics, create instrumentals, extend songs, or make covers. A free trial is available. Continued use is billed in credits.
+* [Mubert](https://mubert.ai/) — AI Music Generator that turns a text prompt into a full royalty-free track in seconds. Set BPM, mood and genre, and export MP3, WAV, FLAC or M4A. A free trial is available.
 
 ### Audio and Video Processing
 
