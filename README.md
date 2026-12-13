@@ -116,6 +116,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [ArtificialWatch](https://artificialwatch.com/) — checks major providers’ APIs every 60 seconds for new models and can alert you by email, browser notification, text message, or phone. A free plan is available.
 * [Free LLM API Hub](https://freellmapihub.com/) — a searchable directory of model APIs with free tiers or trial credits. Each entry links to the provider’s documentation and shows when it was checked. Download the data as CSV or llms.txt, or read it through the public [JSON API](https://freellmapihub.com/api/). The dataset is MIT-licensed, with LMArena rating data under CC BY 4.0.
 * [TokenMost](https://tokenmost.com/en.html) — a directory of free AI API quotas, trial credits, and discounts. Browse by provider to see eligibility, claim instructions, and when an offer was last checked. Offers are marked as verified, pending review, or expired. No sign-up needed.
+* [API Latency Test](https://apilatencytest.com/) — browser workbench for testing OpenAI-compatible and Anthropic API endpoints, measuring Time to First Token (TTFT), tokens per second, and reverse-proxy SSE buffering, alongside a remote MCP inspector, Claude Code router generator, and verified free LLM API directory. Free and open-source with no sign-up or key storage.
 
 
 
