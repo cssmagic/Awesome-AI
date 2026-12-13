@@ -436,6 +436,7 @@ This list is updated regularly.
 * [Creati.ai](https://creati.ai/) — a directory of more than 28,000 AI tools and agents in nine languages, with daily AI news and monthly rankings. Submitting a product requires payment.
 * [Tool Use Cases](https://tools.lalipublications.com/) — a free directory organized around 30 tasks, including vibe coding, coding agents, debugging, and audio and video production. Each entry includes a short description and official pricing information.
 * [ChandlerAi](https://chandler.bet/) — a third-party chat and writing assistant with examples such as drafting email. Paid plans include a monthly query allowance. [How credits work](https://chandler.bet/FAQ/how-do-credits-work.html).
+* [AIHuntList](https://aihuntlist.com/) — a free AI product discovery platform for browsing tools by category, tag and use case. Each listing is reviewed by an editor for accuracy, category fit and pricing, and browsing needs no subscription and no account.
 
 ### Image Editing, Graphic Design, and UI Design
 
