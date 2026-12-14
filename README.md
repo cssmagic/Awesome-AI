@@ -273,6 +273,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Adobe Firefly](https://www.adobe.com/products/firefly.html) — Adobe’s generative platform and model family offers text-to-image generation, image editing, and Generative Fill in design tools such as Photoshop. Designers know it for its integration with Adobe workflows and Adobe’s approach to licensing training material for its own models. Third-party models on the platform have their own terms.
 
 * [Rao Edits](https://raoedits.top/) — an online platform for generating images and editing reference images for social posts, marketing visuals, and product concepts.
+* [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — generate a digital plush-style image from a prompt or an uploaded reference photo. Sign in to use generation credits. The [Starter plan](https://www.jellymate.ai/pricing) includes 180 credits for $9/month. Independent of Jellycat.
 
 ### AI Video Generation
 
@@ -310,6 +311,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* The [free plan](https://hyperframes.studio/pricing) includes 5,000 credits to start, 3 AI video clips per month, and unlimited local exports on desktop. Pro costs $25/month and includes 25,000 credits per month and unlimited cloud exports.
 	* Built on [HyperFrames](https://github.com/heygen-com/hyperframes), HeyGen’s open-source framework for rendering HTML to video (Apache 2.0).
 * [Kavel](https://www.kavel.ai/) — turn a prompt or photo into an image or a video with sound. Generate your first image without an account. Sign in daily for free images and a 4-second clip. Removing watermarks requires a purchase. The site also offers free video and GIF tools that run in your browser.
+* [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator) — create videos, images, music, and voiceovers in a browser. Verify your email for $0.50 in trial credit. No subscription required. Top-ups start at $5 and never expire. Failed video renders cost nothing.
 
 ### 3D Modeling
 
@@ -377,7 +379,6 @@ A curated guide to using and building with AI, covering large language models (L
 * [Stenografista](https://stenografista.com/) — a free call recorder for Apple silicon Macs running macOS 14.2 or later. It records the microphone and the call app on separate tracks. After the first model download, it transcribes calls, labels speakers, and produces searchable notes and summaries locally. [MIT-licensed source](https://github.com/pantafive/stenografista).
 * [echo99](https://www.echo99.app/) — a free call recorder for Apple silicon and Intel Macs running macOS 15 or later. It records your microphone and system audio on separate tracks. After the initial model downloads, you can transcribe calls and generate summaries offline without an account.
 * [OpenAI transcription API](https://developers.openai.com/api/docs/guides/transcription) — use `gpt-transcribe` to transcribe an existing recording or `gpt-live-transcribe` for real-time captions from a microphone or live stream. Hosted by OpenAI and billed by usage.
-* [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator): pay-as-you-go browser studio and unified OpenAI-compatible API for 450+ AI video, image, music, and voice models (Veo 3.1, Seedance 2.5, Wan 3.0, HappyWan, Nano Banana, FLUX, and Google Lyria 3). No monthly subscription; $0.50 free verified starter credit and non-expiring top-ups from $5, billed per clip, image, or song with $0 charged on failed renders.
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/) — use Whisper in the browser to generate SRT or VTT subtitles for MP4, MOV, and WebM videos. Adjust individual subtitle timings before downloading. The video stays on your device, and the model downloads once on first use. Free, ad-supported, and requires no account.
 * [VideoTranslator.org](https://videotranslator.org/) — translate and dub videos up to 2 hours long and 2 GB in size in 31 languages. Edit subtitles side by side, export SRT, VTT, or TXT, or render a subtitled or dubbed MP4. Longer uploads have a free 2-minute preview. The separate [subtitle translator](https://videotranslator.org/tools/srt-translator) accepts 50 cues per file as a guest or 500 with a free account. [Credit packs and monthly plans](https://videotranslator.org/plans) are available.
 * [ClipReap](https://freeaiclipper.com/) — turn YouTube or Twitch videos into captioned vertical clips. Full-frame layouts keep slides and game interfaces visible. Guests can process up to 15 minutes from one video per day and save the top clip at 720p with a watermark. Guest usage counts toward the one-time 15 minutes for a new account. [Paid packs](https://freeaiclipper.com/pricing) start at $4.99 for 30 minutes and include 1080p downloads without a watermark. The companion [FFmpeg scripts](https://github.com/xxrenzhe/ai-video-clipper-benchmark) are MIT-licensed.
@@ -396,8 +397,6 @@ A curated guide to using and building with AI, covering large language models (L
 * [Huiwa](https://www.ihuiwa.com/) — Alibaba’s tool for generating e-commerce product photos that show AI fashion models wearing selected outfits.
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) — an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
-
-* [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — turn a permitted photo or text idea into a digital plush-style image. Sign-in and credits are required; review current costs and output details. No physical toy manufacturing or shipping; independent of the Jellycat brand.
 
 This list is updated regularly.
 
