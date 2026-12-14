@@ -396,6 +396,8 @@ A curated guide to using and building with AI, covering large language models (L
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) — an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
 
+* [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — turn a permitted photo or text idea into a digital plush-style image. Sign-in and credits are required; review current costs and output details. No physical toy manufacturing or shipping; independent of the Jellycat brand.
+
 This list is updated regularly.
 
 
