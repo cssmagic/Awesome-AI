@@ -240,6 +240,7 @@ A curated guide to using and building with AI, covering large language models (L
 ## AI Art, Audio, and Video <a name="index--art"></a>
 
 ### AI Image Generation
+- [Klarviz](https://klarviz.app) - AI visualization of room and garden renovations from uploaded photos.
 
 * [Midjourney](https://www.midjourney.com/home)<a name="midjourney"></a> is a popular AI image generator that started on Discord and now has a standalone web app. Its accessible interface and richly styled output make it a good starting point for exploring AI art.
 	* Monthly plans
