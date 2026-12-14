@@ -511,6 +511,7 @@
 * [AdIntelli](https://adintelli.ai/)：面向 AI 应用开发者的对话内广告平台，可申请在自己的 AI 助手中展示广告（可靠性待验证）。
 * [Pulse](https://pulsecorp.co)：AI 主持的市场调研平台，开展客户访谈并生成带原始访谈引用的调研报告。支持语音、视频、文字聊天、电话和 WhatsApp。可申请最多 10 位参与者的免费调研，启动前需与团队确认范围；另有付费方案。
 * [MimikFlow](https://mimikflow.com/)：面向 B2B 团队的 AI 销售助手。根据融资、招聘等信号寻找潜在客户，在 LinkedIn 上跟进、回复消息并预约会议。可选用邮件和 WhatsApp 跟进，也可查询电话号码。月付 97 欧元起，可免绑卡试用 14 天。
+* [Revenue Scout](https://revenuescout.ai/)：在七个社交平台上查找与企业产品或服务相关的公开求助帖子，按相关性排列潜在客户，并生成回复草稿，由用户审核后自行发布。通过验证的客户可一次性获得 2,000 欢迎积分。付费方案每月 49 美元起。
 * [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
