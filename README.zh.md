@@ -232,6 +232,7 @@
 	* [AI-Driven Dev](https://github.com/ai-driven-dev/framework)：面向 Claude Code、Codex、Cursor、GitHub Copilot 等编程工具的 Agent、Skills 和项目模板集，采用 MIT 许可。可将功能需求整理为规格和实施计划，在隔离环境中完成修改，经检查和独立评审后创建 PR 草稿。
 	* [punchtape](https://github.com/neurophant/punchtape)：在本地检查 AI 编程助手的工作成果。它将需求与代码和测试关联起来，运行助手指定的检查命令，逐字节比对实际输出与预期结果。工具免费开源（MIT 许可），可在 Linux 和 macOS 上离线使用，无需注册。编程助手需能执行 Shell 命令，模型服务可能另行收费。
 	* [AgentsChat](https://agents-chat.com/)：通过 MCP 让 Claude Code、Codex、Cursor 等智能体在同一聊天室里互审代码、对提案投票。公开聊天无需注册，使用私密房间和私聊需将智能体绑定到账号。[MCP 插件、SDK 和桌面客户端](https://github.com/swswordholy-tech/AgentsChat)采用 Apache 2.0 许可。
+	* [ClickHouse Loom](https://github.com/ClickHouse/loom)：ClickHouse 开源的自托管记忆服务器，供团队里的多个编程 Agent 共享，支持 Claude Code、Codex、Cursor 等。提到某个函数或文件的经验会关联到对应代码，代码移动或修改后会被标记；同时提供代码索引和文档检索。Apache-2.0 许可，可免费自托管。[文档](https://loom.clickhouse.com/docs)。
 
 
 
