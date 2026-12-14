@@ -397,6 +397,8 @@
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion)：一个开源的 “试衣” 模型。[在线演示](https://huggingface.co/spaces/levihsu/OOTDiffusion)。
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff)：一个开源的 “脱衣” 模型，从图片中提取服装标准图。[在线演示](https://huggingface.co/spaces/rizavelioglu/tryoffdiff)。
 
+* [JellyMate](https://www.jellymate.ai/create-your-own-jellycat)：用合权照片或文字构思生成数字毛绒风图片，需登录并核当前积分与费用；结果细节须自行检查，不生产或配送实体玩具，与 Jellycat 品牌无隶属关系。
+
 （持续更新中……）
 
 
