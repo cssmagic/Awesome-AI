@@ -380,6 +380,7 @@
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
 * [ClipReap](https://freeaiclipper.com/)：从 YouTube 视频或 Twitch 录播中挑选片段，生成带字幕的竖屏短视频，可保留横屏画面中的幻灯片或游戏界面。免注册每天可处理一个视频中的最多 15 分钟，排名第一的片段可免费保存为带水印的 720p 视频。新账号一次性赠送的 15 分钟会扣除已用的访客时长。[付费时长包](https://freeaiclipper.com/pricing) 4.99 美元起，含 30 分钟和 1080p 无水印下载。配套 [FFmpeg 脚本](https://github.com/xxrenzhe/ai-video-clipper-benchmark)采用 MIT 许可。
+* [Vidmoat](https://www.vidmoat.com/)：在浏览器中使用的托管式 AI 视频编辑器。用对话描述剪辑需求，例如去除静音、添加字幕或改为竖屏，然后在多轨时间线上检查调整并渲染 MP4。也可通过 Telegram 和 MCP 使用。提供免费方案，4K 导出和实时 MCP 访问需付费方案。
 
 ### 其他创作工具
 
