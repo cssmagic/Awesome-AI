@@ -377,6 +377,7 @@
 * [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
 * [echo99](https://www.echo99.app/)：免费的 Mac 通话录音工具，支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 15 或更高版本。可分轨录制麦克风和系统声音，首次下载模型后即可离线转写通话并生成摘要，无需注册。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
+* [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator)：按量付费的 AI 视频、图片、音乐与语音浏览器工作室及统一 OpenAI 兼容 API，集成 Veo 3.1、Seedance 2.5、Wan 3.0、HappyWan、Nano Banana、FLUX 与 Google Lyria 3 等 450+ 模型。无需月度订阅，邮箱验证即送 0.50 美元试用额度，5 美元起充值且余额永久有效，按条/按张/按首计费，生成失败不扣费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
 * [ClipReap](https://freeaiclipper.com/)：从 YouTube 视频或 Twitch 录播中挑选片段，生成带字幕的竖屏短视频，可保留横屏画面中的幻灯片或游戏界面。免注册每天可处理一个视频中的最多 15 分钟，排名第一的片段可免费保存为带水印的 720p 视频。新账号一次性赠送的 15 分钟会扣除已用的访客时长。[付费时长包](https://freeaiclipper.com/pricing) 4.99 美元起，含 30 分钟和 1080p 无水印下载。配套 [FFmpeg 脚本](https://github.com/xxrenzhe/ai-video-clipper-benchmark)采用 MIT 许可。
