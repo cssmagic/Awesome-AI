@@ -516,6 +516,7 @@ This list is updated regularly.
 * [BulkPublish](https://www.bulkpublish.com/) — draft, schedule, and publish social posts across 15 platforms from a dashboard, REST API, or AI assistant connected through the hosted [MCP server](https://www.bulkpublish.com/integrations/mcp-server/). The [free plan](https://www.bulkpublish.com/pricing/) connects three channels, one per platform. You can share one post per day across those channels. Publishing to X uses separate pay-as-you-go credits.
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — query advertising, web analytics, and CRM data in your Improvado workspace from an AI assistant. Connect via OAuth to compare campaign spend and conversions. The [MCP Only plan](https://improvado.io/pricing) costs $100/month and includes 300 MCP actions per week.
 * [Sitewalk](https://sitewalkseo.com/) — audit your site’s technical SEO in ChatGPT. Sitewalk ranks issues by impact and suggests fixes. After email verification, the [free plan](https://sitewalkseo.com/#pricing) includes 5 audits per month of up to 500 pages each. It also checks one site’s homepage monthly and emails you when it finds a new serious issue.
+* [Adspy](https://www.adspy.sh) — an MCP server for ad research: Claude, ChatGPT, Claude Code or Codex search brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts, with counts and dates. It does not show spend or ROAS. Plans start at $19/month, with a 3-day trial that requires a card.
 
 ### Model Inference Platforms
 
