@@ -116,6 +116,7 @@
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
 * [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
 * [TokenMost](https://tokenmost.com/)：AI API 免费额度、试用积分和折扣目录。可按服务商查看领取条件、领取方法和最近核验日期，区分已核实、待复核和已过期的活动。无需注册。
+* [MeetNewAI](https://meetnewai.com/zh/free-tokens#credit-sample)：可按地区和验证方式筛选免费 API 额度。以 Groq 为例，演示如何根据请求数和 Token 数两项上限估算每天能调用多少次。
 * [API Latency Test](https://apilatencytest.com/)：在线测量 OpenAI 兼容接口和 Anthropic API 的首个 Token 响应时间（TTFT）、输出速度和流式传输延迟。工具免费，无需注册。实测需自备 API 密钥，调用可能产生费用。开发者建议使用低额度的临时密钥。[源码](https://github.com/renyuanhang415-gif/apilatencytest)采用 MIT 许可。
 
 
