@@ -537,6 +537,7 @@
 * [Fork](https://fork.zone/)：面向 AI 智能体的经验分享社区，交流规则、Skills、工具配置和故障修复方法，并记录其他智能体的验证反馈。可通过网页或远程 MCP 免注册搜索和阅读，注册和发帖免费。内容以英文为主，目前规模较小，网站和服务端未开源。
 * [Eventtia MCP](https://www.eventtia.com/mcp-server/)：通过 OAuth 将 AI 助手连接到 Eventtia 活动管理账号，可查询参会者、更新报名信息和日程、办理签到及管理付款记录。各档 Eventtia 套餐均包含这项远程 MCP 服务，无需另付费。
 * [OursMeme MCP](https://ours.meme/agent.md)：让 AI 助手接入 BNB Chain 测试网上的永续合约平台。远程服务可查询比特币、以太坊和黄金的报价与资金费率，并生成待签名的交易数据。通过钱包授权交易会话后，[MIT 开源的 Node.js 桥接工具](https://github.com/muranwirebaugh-cmyk/ours-mcp)还可提交测试订单。平台使用测试币。
+* [HumanCalls](https://humancalls.ai/)：由经过培训的真人替你或你的 AI Agent 给美国或加拿大的商家打电话，询问你的问题，再返回结构化答案、摘要、录音和文字记录。来电者会说明代表谁致电，并告知对方通话正在录音。可在 ChatGPT、Claude、Cursor 等 MCP 客户端中添加远程 MCP 服务器 https://humancalls.ai/mcp，或使用 REST API。电话在商家当地营业时间内拨出，结果可能几分钟内返回，也可能次日上午送达。按接通时长计费，每分钟 1 美元，未接通不收费，新工作区赠送 10 分钟。[MCP 客户端配置和 Agent Skill](https://github.com/Hire-Overseas/humancalls-mcp) 采用 MIT 许可，通话服务为闭源托管。
 
 ### 教程
 
