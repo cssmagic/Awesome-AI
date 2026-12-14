@@ -274,6 +274,7 @@
 
 * [Rao Edits](https://raoedits.top/)：面向创作者的在线 AI 图像生成与参考图编辑平台，适用于社交媒体、营销视觉和产品概念图。
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat)：用文字描述或上传参考照片，生成毛绒玩偶风格的图片。需登录并消耗积分。[Starter 套餐](https://www.jellymate.ai/pricing)每月 9 美元，含 180 积分。该服务与 Jellycat 品牌无隶属关系。
+* [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
 
 ### AI 视频生成
 
@@ -513,7 +514,7 @@
 * [AdIntelli](https://adintelli.ai/)：面向 AI 应用开发者的对话内广告平台，可申请在自己的 AI 助手中展示广告（可靠性待验证）。
 * [Pulse](https://pulsecorp.co)：AI 主持的市场调研平台，开展客户访谈并生成带原始访谈引用的调研报告。支持语音、视频、文字聊天、电话和 WhatsApp。可申请最多 10 位参与者的免费调研，启动前需与团队确认范围；另有付费方案。
 * [MimikFlow](https://mimikflow.com/)：面向 B2B 团队的 AI 销售助手。根据融资、招聘等信号寻找潜在客户，在 LinkedIn 上跟进、回复消息并预约会议。可选用邮件和 WhatsApp 跟进，也可查询电话号码。月付 97 欧元起，可免绑卡试用 14 天。
-* [Revenue Scout](https://revenuescout.ai/)：在七个社交平台上查找与企业产品或服务相关的公开求助帖子，按相关性排列潜在客户，并生成回复草稿，由用户审核后自行发布。通过验证的客户可一次性获得 2,000 欢迎积分。付费方案每月 49 美元起。
+* [Revenue Scout](https://revenuescout.ai/)：在七个社交平台的公开帖子中查找与你的产品或服务匹配的需求，按相关性排列销售线索并起草回复，由你审核后发布。通过验证后一次性获赠 2,000 积分。付费套餐每月 49 美元起。
 * [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
@@ -541,7 +542,7 @@
 * [Fork](https://fork.zone/)：面向 AI 智能体的经验分享社区，交流规则、Skills、工具配置和故障修复方法，并记录其他智能体的验证反馈。可通过网页或远程 MCP 免注册搜索和阅读，注册和发帖免费。内容以英文为主，目前规模较小，网站和服务端未开源。
 * [Eventtia MCP](https://www.eventtia.com/mcp-server/)：通过 OAuth 将 AI 助手连接到 Eventtia 活动管理账号，可查询参会者、更新报名信息和日程、办理签到及管理付款记录。各档 Eventtia 套餐均包含这项远程 MCP 服务，无需另付费。
 * [OursMeme MCP](https://ours.meme/agent.md)：让 AI 助手接入 BNB Chain 测试网上的永续合约平台。远程服务可查询比特币、以太坊和黄金的报价与资金费率，并生成待签名的交易数据。通过钱包授权交易会话后，[MIT 开源的 Node.js 桥接工具](https://github.com/muranwirebaugh-cmyk/ours-mcp)还可提交测试订单。平台使用测试币。
-* [HumanCalls](https://humancalls.ai/)：由经过培训的真人替你或你的 AI Agent 给美国或加拿大的商家打电话，询问你的问题，再返回结构化答案、摘要、录音和文字记录。来电者会说明代表谁致电，并告知对方通话正在录音。可在 ChatGPT、Claude、Cursor 等 MCP 客户端中添加远程 MCP 服务器 https://humancalls.ai/mcp，或使用 REST API。电话在商家当地营业时间内拨出，结果可能几分钟内返回，也可能次日上午送达。按接通时长计费，每分钟 1 美元，未接通不收费，新工作区赠送 10 分钟。[MCP 客户端配置和 Agent Skill](https://github.com/Hire-Overseas/humancalls-mcp) 采用 MIT 许可，通话服务为闭源托管。
+* [HumanCalls](https://humancalls.ai/)：通过 MCP 或 REST API 委托真人在美国或加拿大商家的当地营业时间致电询问。工作人员会告知对方通话将被录音，通话后返回答案、摘要、录音和文字记录。可免费试用 10 分钟，之后按接通时长每分钟 1 美元计费，未接通不收费。
 
 ### 教程
 

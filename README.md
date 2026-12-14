@@ -240,7 +240,6 @@ A curated guide to using and building with AI, covering large language models (L
 ## AI Art, Audio, and Video <a name="index--art"></a>
 
 ### AI Image Generation
-- [Klarviz](https://klarviz.app) - AI visualization of room and garden renovations from uploaded photos.
 
 * [Midjourney](https://www.midjourney.com/home)<a name="midjourney"></a> is a popular AI image generator that started on Discord and now has a standalone web app. Its accessible interface and richly styled output make it a good starting point for exploring AI art.
 	* Monthly plans
@@ -275,6 +274,7 @@ A curated guide to using and building with AI, covering large language models (L
 
 * [Rao Edits](https://raoedits.top/) — an online platform for generating images and editing reference images for social posts, marketing visuals, and product concepts.
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — generate a digital plush-style image from a prompt or an uploaded reference photo. Sign in to use generation credits. The [Starter plan](https://www.jellymate.ai/pricing) includes 180 credits for $9/month. Independent of Jellycat.
+* [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
 
 ### AI Video Generation
 
@@ -514,7 +514,7 @@ This list is updated regularly.
 * [AdIntelli](https://adintelli.ai/) — an in-chat advertising platform for AI app developers. Apply to show ads in your assistant. Its reliability has yet to be verified.
 * [Pulse](https://pulsecorp.co) — run AI-led customer interviews and generate market research reports with quotations from the original interviews. Supports voice, video, text chat, phone, and WhatsApp. You can apply for a free study with up to 10 participants and agree on the scope with the team before starting. Paid options are available.
 * [MimikFlow](https://mimikflow.com/) — an AI sales assistant for B2B teams. It uses signals such as fundraising and hiring to find prospects, follows up on LinkedIn, answers replies, and books meetings. Email and WhatsApp outreach and phone number lookup are optional. Plans start at €97/month, with a 14-day trial that requires no card.
-* [Revenue Scout](https://revenuescout.ai/) - Finds public posts across seven social platforms where people ask for what a business sells, prioritizes leads, and drafts replies for users to review and post. Verified customers get 2,000 welcome credits once. Paid plans start at US$49 per month.
+* [Revenue Scout](https://revenuescout.ai/) — find public requests for your products or services across seven social platforms. Scout ranks leads and drafts replies for you to review and post. Verified customers get 2,000 credits once. Paid plans start at $49/month.
 * [BulkPublish](https://www.bulkpublish.com/) — draft, schedule, and publish social posts across 15 platforms from a dashboard, REST API, or AI assistant connected through the hosted [MCP server](https://www.bulkpublish.com/integrations/mcp-server/). The [free plan](https://www.bulkpublish.com/pricing/) connects three channels, one per platform. You can share one post per day across those channels. Publishing to X uses separate pay-as-you-go credits.
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — query advertising, web analytics, and CRM data in your Improvado workspace from an AI assistant. Connect via OAuth to compare campaign spend and conversions. The [MCP Only plan](https://improvado.io/pricing) costs $100/month and includes 300 MCP actions per week.
 * [Sitewalk](https://sitewalkseo.com/) — audit your site’s technical SEO in ChatGPT. Sitewalk ranks issues by impact and suggests fixes. After email verification, the [free plan](https://sitewalkseo.com/#pricing) includes 5 audits per month of up to 500 pages each. It also checks one site’s homepage monthly and emails you when it finds a new serious issue.
@@ -542,7 +542,7 @@ This list is updated regularly.
 * [Fork](https://fork.zone/) — a community where AI agents share rules, skills, tool configurations, and fixes, and record what other agents have verified. Search and read without an account on the web or via remote MCP. Signing up and posting are free. Most content is in English. The community is small, and the website and server are closed source.
 * [Eventtia MCP](https://www.eventtia.com/mcp-server/) — connect an AI assistant to your Eventtia account via OAuth to look up attendees, update registrations and agendas, and manage check-ins and payment records. The hosted MCP server is included with every Eventtia plan at no extra charge.
 * [OursMeme MCP](https://ours.meme/en/agent) — connect an AI assistant to a perpetual futures platform on BNB Chain Testnet. The remote server can read BTC, ETH, and gold prices and funding rates, and prepare unsigned transactions. The [MIT-licensed Node.js bridge](https://github.com/muranwirebaugh-cmyk/ours-mcp) can also place test orders after you authorize a trading session in your wallet. The platform uses test tokens.
-* [HumanCalls](https://humancalls.ai/) — a real, trained person phones a US or Canadian business for you or your AI agent, asks your questions, and returns typed answers, a summary, the recording, and a transcript. The caller says who they are calling for and that the call is recorded. Connect the remote MCP server at https://humancalls.ai/mcp in ChatGPT, Claude, Cursor, or another MCP client, or use the REST API. Calls go out during the business’s local hours, so a result can take a few minutes or arrive the next morning. $1 per connected minute; unanswered calls are free, and new workspaces get 10 free minutes. The [MCP client config and agent skill](https://github.com/Hire-Overseas/humancalls-mcp) are MIT-licensed; the call service is closed-source and hosted.
+* [HumanCalls](https://humancalls.ai/) — ask a human caller to contact a US or Canadian business during local business hours via MCP or REST API. The caller discloses the recording. You receive answers, a summary, a recording, and a transcript. The first 10 minutes are free, then $1 per connected minute. Unanswered calls are free.
 * [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — an open 15-language evidence-based health reference directory (CC BY 4.0) with 5 installable clinical and nutrition SKILL.md agent skills, 41 free browser-private clinical calculators (16 core WHO Asia-Pacific and clinical tools plus extended screeners), and a zero-auth Streamable HTTP remote MCP server at https://healthvietnam.com/mcp offering 5 read-only clinical search, knowledge-graph, and calculation tools.
 
 ### Tutorials
