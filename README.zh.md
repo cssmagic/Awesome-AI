@@ -462,7 +462,7 @@
 * [Photoroom](https://www.photoroom.com/zh)：在线 AI 图片处理工具。免费用户可使用抠图、擦除、照片优化功能。
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
 * [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
-* [Images Upscale](https://www.images-upscale.com/en/image-upscaler)：通过云端 GPU 将 JPG、PNG 或 WebP 图片（单张上限 25 MB）放大 2 倍或 4 倍，可保留 32 位透明 PNG 的 Alpha 通道，不会把抠好的透明底商品图或贴纸压成纯色底。支持单次最多 50 张批量队列并打包 ZIP 下载。免注册每天有 2 个免费积分，免费导出无水印（2 倍消耗 1 积分，4 倍消耗 2 积分）。站内的无重编码 [300 DPI 印刷元数据转换器](https://www.images-upscale.com/en/increase-image-dpi)等本地小工具在浏览器端免费运行，不消耗积分。一次性积分包 9.99 美元起（含 110 积分），积分不过期，无订阅。
+* [Images Upscale](https://www.images-upscale.com/en/image-upscaler)：可将单张不超过 25 MB 的 JPG、PNG 或 WebP 图片放大 2 倍或 4 倍。免注册每天可用 2 个免费积分，导出无水印。
 * [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
 * [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background)：去除照片背景、修整边缘，可免费导出无水印的透明 PNG。浏览器首次下载约 84 MB 的模型后在本机抠图。当服务端在线时，工具还会发送一份缩小的图片，生成第二个抠图结果供对比。
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：用 6 套布光预设为人像重新打光，可对照原图调整色调和对比度。免注册每天可生成 2 张带水印预览图，并可免费下载 Portra 400 调色预设。高清无水印下载 4 美元起，一次性支付 9 美元可生成 15 张高清图，并下载全部 6 套 `.CUBE` 调色预设。
@@ -511,7 +511,7 @@
 * [MaxKB](https://github.com/1Panel-dev/MaxKB)：基于 LLM 大语言模型的知识库问答系统。开箱即用，支持快速嵌入到第三方业务系统。
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)：开源的 LLM 调试框架，用一张 16 Problem Map 帮你系统排查大模型和 RAG 管线里的常见失效模式，附带实战教程和修复清单，适合开发者做 Debug 和压力测试。
 * [Knovum](https://github.com/madebyzan/knovum)：macOS 和 Windows 上的免费桌面知识库，采用 MIT 许可。按需下载模型后，可在本机转写录音、识别扫描件并检索资料。接入本地或云端模型后，还可生成能跳回原文的答案。使用云端模型时，相关上下文会发给所选服务商。
-* [Enhanciar](https://enhanciar.in)：面向团队的托管式公司知识库。可根据 Slack、Gmail、Google Drive、Notion、Jira、Linear、GitHub、Zendesk 和 Postgres 中的内容回答问题，并附上每条来源的链接。还能起草回复和工单，经人工批准后才会执行。可在网页、Slack 中使用，也可通过远程 [MCP 服务器](https://github.com/enhanciar/enhanciar-mcp)接入。仅提供付费方案，每人每月 35 美元。闭源。
+* [Enhanciar](https://enhanciar.in)：团队知识库，可根据 Slack、Gmail、Google Drive、Notion 和 GitHub 中的资料回答问题并附上来源链接。起草的回复和工单须经人工批准。每人每月 35 美元。
 
 ### 广告 / 营销
 
@@ -548,6 +548,7 @@
 * [OursMeme MCP](https://ours.meme/agent.md)：让 AI 助手接入 BNB Chain 测试网上的永续合约平台。远程服务可查询比特币、以太坊和黄金的报价与资金费率，并生成待签名的交易数据。通过钱包授权交易会话后，[MIT 开源的 Node.js 桥接工具](https://github.com/muranwirebaugh-cmyk/ours-mcp)还可提交测试订单。平台使用测试币。
 * [HumanCalls](https://humancalls.ai/)：通过 MCP 或 REST API 委托真人在美国或加拿大商家的当地营业时间致电询问。工作人员会告知对方通话将被录音，通话后返回答案、摘要、录音和文字记录。可免费试用 10 分钟，之后按接通时长每分钟 1 美元计费，未接通不收费。
 * [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)：健康资料目录，有 8 种语言版本，另提供 7 种语言的参考资料入口。包含 41 款免费临床工具和 5 个智能体技能。可通过只读 MCP 服务检索资料和执行计算，无需 API 密钥。
+* [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/)：免费的浏览器工具，可根据财务团队的 ERP 业务流程和支出限额，生成 AI 智能体的权限矩阵和审批规则提示词。免注册，无需连接 ERP 系统。
 
 ### 教程
 
