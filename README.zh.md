@@ -543,6 +543,7 @@
 * [Eventtia MCP](https://www.eventtia.com/mcp-server/)：通过 OAuth 将 AI 助手连接到 Eventtia 活动管理账号，可查询参会者、更新报名信息和日程、办理签到及管理付款记录。各档 Eventtia 套餐均包含这项远程 MCP 服务，无需另付费。
 * [OursMeme MCP](https://ours.meme/agent.md)：让 AI 助手接入 BNB Chain 测试网上的永续合约平台。远程服务可查询比特币、以太坊和黄金的报价与资金费率，并生成待签名的交易数据。通过钱包授权交易会话后，[MIT 开源的 Node.js 桥接工具](https://github.com/muranwirebaugh-cmyk/ours-mcp)还可提交测试订单。平台使用测试币。
 * [HumanCalls](https://humancalls.ai/)：通过 MCP 或 REST API 委托真人在美国或加拿大商家的当地营业时间致电询问。工作人员会告知对方通话将被录音，通话后返回答案、摘要、录音和文字记录。可免费试用 10 分钟，之后按接通时长每分钟 1 美元计费，未接通不收费。
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)：健康资料目录，有 8 种语言版本，另提供 7 种语言的参考资料入口。包含 41 款免费临床工具和 5 个智能体技能。可通过只读 MCP 服务检索资料和执行计算，无需 API 密钥。
 
 ### 教程
 
