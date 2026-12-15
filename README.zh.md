@@ -519,6 +519,7 @@
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
 * [Adspy](https://www.adspy.sh)：用于广告研究的 MCP 服务器。可在 Claude、ChatGPT、Claude Code 或 Codex 中查询品牌公开的 Meta 和 Google 广告，以及其 TikTok、YouTube 和 Instagram 自然帖子，并给出数量和日期，不显示花费或 ROAS。月付 19 美元起，有 3 天试用，需绑定银行卡。
+* [SeedTopic](https://seedtopic.com/home)：自助式 Reddit 社区营销平台与 [OpenAPI 3.1 客户 REST API](https://seedtopic.com/api-docs)。提供免费实时 Reddit 品牌口碑与提及诊断、Subreddit 版规预检、立即/定时发帖（`scheduled_at`）、楼主原号回复（`reply_as: "op"`）及 48h/7d/14d/30d 四档主帖留存质保（删帖自动退分）。按次积分包 18 美元起，无订阅绑定。
 
 ### 模型推理平台
 
