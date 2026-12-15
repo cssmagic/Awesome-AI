@@ -399,6 +399,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Huiwa](https://www.ihuiwa.com/) — Alibaba’s tool for generating e-commerce product photos that show AI fashion models wearing selected outfits.
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) — an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
+* [Hang a Masterpiece](https://hangamasterpiece.com/your-room) — an AI wall-art assistant. Upload a photo of your room and it detects the furniture, colors, and free wall space, then suggests public-domain paintings, sizes, frames, and gallery-wall layouts drawn to scale, previewed in perspective on your own wall. It also works without a photo. The catalog holds about 135,000 public-domain paintings reproduced from museum open-access images. The AI assistant is free. Framed prints are made to order from $129 (€89) and ship to the US, Canada, the UK, Australia, and eight European countries, not China. The site is in English and French.
 
 This list is updated regularly.
 
