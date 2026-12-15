@@ -508,6 +508,7 @@ This list is updated regularly.
 * [MaxKB](https://github.com/1Panel-dev/MaxKB) — a ready-to-use LLM question-answering system for knowledge bases that you can embed in an existing business application.
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) — an open-source LLM debugging framework with a map of 16 common failure modes in LLMs and RAG pipelines. Includes hands-on tutorials and remediation checklists for debugging and stress testing.
 * [Knovum](https://github.com/madebyzan/knovum) — a free, MIT-licensed knowledge base for macOS and Windows. Search documents, scans, and recordings locally once the OCR, transcription, and search models have downloaded. For answers with links to source passages, connect a local model or a cloud provider. Cloud requests send the relevant context to that provider.
+* [Enhanciar](https://enhanciar.in) — a hosted company brain for teams. It answers questions from Slack, Gmail, Google Drive, Notion, Jira, Linear, GitHub, Zendesk, and Postgres with a link to each source. It can also draft replies and tickets, which wait for a person to approve them. Works on the web, in Slack, and through a remote [MCP server](https://github.com/enhanciar/enhanciar-mcp). Paid only: $35 per person per month. Closed source.
 
 ### Advertising and Marketing
 
