@@ -509,6 +509,7 @@
 * [MaxKB](https://github.com/1Panel-dev/MaxKB)：基于 LLM 大语言模型的知识库问答系统。开箱即用，支持快速嵌入到第三方业务系统。
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)：开源的 LLM 调试框架，用一张 16 Problem Map 帮你系统排查大模型和 RAG 管线里的常见失效模式，附带实战教程和修复清单，适合开发者做 Debug 和压力测试。
 * [Knovum](https://github.com/madebyzan/knovum)：macOS 和 Windows 上的免费桌面知识库，采用 MIT 许可。按需下载模型后，可在本机转写录音、识别扫描件并检索资料。接入本地或云端模型后，还可生成能跳回原文的答案。使用云端模型时，相关上下文会发给所选服务商。
+* [Enhanciar](https://enhanciar.in)：面向团队的托管式公司知识库。可根据 Slack、Gmail、Google Drive、Notion、Jira、Linear、GitHub、Zendesk 和 Postgres 中的内容回答问题，并附上每条来源的链接。还能起草回复和工单，经人工批准后才会执行。可在网页、Slack 中使用，也可通过远程 [MCP 服务器](https://github.com/enhanciar/enhanciar-mcp)接入。仅提供付费方案，每人每月 35 美元。闭源。
 
 ### 广告 / 营销
 
