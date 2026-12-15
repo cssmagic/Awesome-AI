@@ -460,6 +460,7 @@
 * [Photoroom](https://www.photoroom.com/zh)：在线 AI 图片处理工具。免费用户可使用抠图、擦除、照片优化功能。
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
 * [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
+* [Images Upscale](https://www.images-upscale.com/en/image-upscaler)：通过云端 GPU 将 JPG、PNG 或 WebP 图片（单张上限 25 MB）放大 2 倍或 4 倍，可保留 32 位透明 PNG 的 Alpha 通道，不会把抠好的透明底商品图或贴纸压成纯色底。支持单次最多 50 张批量队列并打包 ZIP 下载。免注册每天有 2 个免费积分，免费导出无水印（2 倍消耗 1 积分，4 倍消耗 2 积分）。站内的无重编码 [300 DPI 印刷元数据转换器](https://www.images-upscale.com/en/increase-image-dpi)等本地小工具在浏览器端免费运行，不消耗积分。一次性积分包 9.99 美元起（含 110 积分），积分不过期，无订阅。
 * [Tattoo Stencil Online](https://tattoostencilonline.com/)：把参考照片转成纹身转印线稿，预览上身效果，可导出 PNG 或按实际尺寸打印的单页 PDF。这些功能在浏览器本地运行，免注册、免费。AI 重绘会在同意后上传参考图。AI 重绘、文字生成纹身图案和多页拼接 PDF 均消耗账号积分。
 * [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background)：去除照片背景、修整边缘，可免费导出无水印的透明 PNG。浏览器首次下载约 84 MB 的模型后在本机抠图。当服务端在线时，工具还会发送一份缩小的图片，生成第二个抠图结果供对比。
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：用 6 套布光预设为人像重新打光，可对照原图调整色调和对比度。免注册每天可生成 2 张带水印预览图，并可免费下载 Portra 400 调色预设。高清无水印下载 4 美元起，一次性支付 9 美元可生成 15 张高清图，并下载全部 6 套 `.CUBE` 调色预设。
