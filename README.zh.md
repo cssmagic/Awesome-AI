@@ -399,6 +399,7 @@
 * [绘蛙](https://www.ihuiwa.com/)：面向电商领域的 AI 模特换装生图工具。阿里出品。
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion)：一个开源的 “试衣” 模型。[在线演示](https://huggingface.co/spaces/levihsu/OOTDiffusion)。
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff)：一个开源的 “脱衣” 模型，从图片中提取服装标准图。[在线演示](https://huggingface.co/spaces/rizavelioglu/tryoffdiff)。
+* [Hang a Masterpiece](https://hangamasterpiece.com/your-room)：AI 挂画助手。上传一张房间照片，AI 会识别家具、配色和墙面空白区域，推荐公有领域名画，以及尺寸、画框和按比例绘制的组合挂画方案，并在你自己的墙上以透视效果预览；没有照片也能使用。图库收录约 13.5 万幅公有领域画作，复制自各博物馆开放获取的图像。AI 助手免费使用；装裱画按需印制，起价 129 美元（89 欧元），配送至美国、加拿大、英国、澳大利亚及 8 个欧洲国家，不含中国。网站为英文和法文。
 
 （持续更新中……）
 
