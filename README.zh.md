@@ -328,6 +328,7 @@
 * [objekto.io](https://objekto.io/en)：用文字描述物品即可得到实物的 AI 设计与制造服务（法国）。用几句话、一张照片或一张草图描述，AI 逐个部件设计可直接 3D 打印的多部件模型，检查每个部件是否可打印，并提供爆炸图、零件清单和装配指南；随后由工业 3D 打印工坊制造并配送（上线初期仅配送至法国）。注册一次性赠送 2,500 积分，无需绑卡。法国站按月订阅 29 欧元起（含增值税），实体打印另行收费。
 * [Modelfy 3D](https://modelfy.art/)：在浏览器中用图片或文字生成带纹理的 3D 模型。免费版支持标准精度生成和 GLB 下载，付费版可导出用于 3D 打印的 STL，以及 OBJ、USDZ 等格式。见[套餐限制和模型许可](https://modelfy.art/pricing)。
 * [Mint Modeler](https://mint.gg/)：用文字描述物体，生成内嵌纹理的静态 GLB 模型。可在网页中使用，也可通过远程 MCP 服务器或 REST API 调用。生成模型消耗积分，新账号赠送 5,000 积分。另有可免费下载的 CC0 模型库。
+* [TrueDraft CAD](https://www.truedraftcad.com/)：开源（AGPL-3.0）浏览器端 2D/3D 建筑平面图 CAD 工作室，支持 AI 草图/PDF 墙体描摹、Three.js 多层 3D 剖面实时预览与双向 AutoCAD DXF 导入导出。免注册免费使用绘图、14 套模板、DXF 导入、带水印样张 PDF 及每 24 小时 2 次 AI 描摹；一次性付费（单项目 9 美元 / Pro 终身版 29 美元，无订阅）可解锁无水印按比例蓝图 PDF、DXF、OBJ 及可 3D 打印的封闭 STL 导出。[GitHub](https://github.com/truedraftcad/truedraft-cad)。
 
 ### 数字人 / 语音驱动视频 / TTS
 
