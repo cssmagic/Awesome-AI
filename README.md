@@ -447,6 +447,8 @@ This list is updated regularly.
 * [ChandlerAi](https://chandler.bet/) — a third-party chat and writing assistant with examples such as drafting email. Paid plans include a monthly query allowance. [How credits work](https://chandler.bet/FAQ/how-do-credits-work.html).
 * [AIHuntList](https://aihuntlist.com/) — browse AI tools by category, tag, or use case for free without an account. The site describes its [editorial review process](https://aihuntlist.com/about) for free and sponsored listings.
 
+* [World Models Atlas](https://worldmodelsatlas.site/) — a public catalogue of world-model papers, projects, and datasets with links to their original sources. Free to browse without an account; check each source’s version, benchmark split, and licence before reuse.
+
 ### Image Editing, Graphic Design, and UI Design
 
 * [Vectorizer.AI](https://vectorizer.ai/) — an online tool that uses AI to convert raster images to vectors, such as PNG to SVG. A subscription is now required ($10/month).
