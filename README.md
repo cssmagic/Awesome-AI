@@ -519,6 +519,7 @@ This list is updated regularly.
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) — query advertising, web analytics, and CRM data in your Improvado workspace from an AI assistant. Connect via OAuth to compare campaign spend and conversions. The [MCP Only plan](https://improvado.io/pricing) costs $100/month and includes 300 MCP actions per week.
 * [Sitewalk](https://sitewalkseo.com/) — audit your site’s technical SEO in ChatGPT. Sitewalk ranks issues by impact and suggests fixes. After email verification, the [free plan](https://sitewalkseo.com/#pricing) includes 5 audits per month of up to 500 pages each. It also checks one site’s homepage monthly and emails you when it finds a new serious issue.
 * [Adspy](https://www.adspy.sh) — an MCP server for ad research: Claude, ChatGPT, Claude Code or Codex search brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts, with counts and dates. It does not show spend or ROAS. Plans start at $19/month, with a 3-day trial that requires a card.
+* [SeedTopic](https://seedtopic.com/en/home) — a self-serve Reddit marketing platform and [Customer REST API](https://seedtopic.com/api-docs?lang=en) (OpenAPI 3.1). Run a free real-time Reddit brand mention diagnosis, pre-check subreddit rules, schedule posts (`scheduled_at`), dispatch OP replies (`reply_as: "op"`), and choose 48h/7d/14d/30d post retention tiers with automatic credit return on verified removal. Pay-as-you-go credit packs start at $18 with no subscription.
 
 ### Model Inference Platforms
 
