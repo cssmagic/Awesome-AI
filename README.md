@@ -350,8 +350,8 @@ A curated guide to using and building with AI, covering large language models (L
 * [ReSyncer](https://guanjz20.github.io/projects/ReSyncer/) — a research project that generates natural lip-sync from speech and a video template for applications such as AI avatars. Only the research paper is available, with no public product.
 * [MaskGCT](https://maskgct.github.io/) — an open-source voice cloning model from The Chinese University of Hong Kong, Shenzhen and Guangzhou Quwan Network Technology. Its zero-shot TTS can clone a voice from a one-second sample. [Online demo](https://huggingface.co/spaces/amphion/maskgct).
 * [Ultralight-Digital-Human](https://github.com/anliyuan/Ultralight-Digital-Human) — an open-source, lightweight talking-avatar model that runs in real time on mobile devices.
-* [NanoAvatar](https://github.com/wpydcr/NanoAvatar) — generate high-fidelity talking-avatar videos from audio on an Android phone without a cloud GPU. The code, weights, and APK are public, and you can record audio and try it offline.
 * [clone-voice](https://github.com/jianchang512/clone-voice) — an open-source web interface for creating recordings in your own voice or another reference voice. Supports Windows, macOS, and Linux.
+* [TalkPix](https://www.talkpix.ai/) — turn one photo plus a script or an audio file into a lip-synced talking-photo video. A REST API and a hosted MCP server for Claude are available. No free tier; one-time credit packs start at $5, with no subscription.
 
 ### Online Stable Diffusion Tools
 
