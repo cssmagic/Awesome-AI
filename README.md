@@ -513,6 +513,7 @@ This list is updated regularly.
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) — an open-source LLM debugging framework with a map of 16 common failure modes in LLMs and RAG pipelines. Includes hands-on tutorials and remediation checklists for debugging and stress testing.
 * [Knovum](https://github.com/madebyzan/knovum) — a free, MIT-licensed knowledge base for macOS and Windows. Search documents, scans, and recordings locally once the OCR, transcription, and search models have downloaded. For answers with links to source passages, connect a local model or a cloud provider. Cloud requests send the relevant context to that provider.
 * [Enhanciar](https://enhanciar.in) — a team knowledge base that answers questions with links to sources in Slack, Gmail, Google Drive, Notion, and GitHub. Draft replies and tickets require human approval. $35 per user per month.
+* [Google Scholar API](https://apify.com/johnvc/google-scholar-api) — an unofficial Google Scholar search tool that an AI agent can call as a hosted MCP server or REST API to pull papers, citation formats, and author profiles into a RAG pipeline. Requires an Apify account; there is a free plan, then it is paid per request.
 
 ### Advertising and Marketing
 
