@@ -553,6 +553,7 @@
 * [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/)：免费的浏览器工具，可根据财务团队的 ERP 业务流程和支出限额，生成 AI 智能体的权限矩阵和审批规则提示词。免注册，无需连接 ERP 系统。
 * [QuorumProof](https://quorumproof.com/docs/)：免费的只读 [MCP 服务](https://quorumproof.com/mcp)，可检查 DNS 配置、比较 .NET 和 SQL 的舍入结果、查询数据库版本的支持截止日期。无需 API 密钥，可用[开源工具](https://github.com/Quorum-Proof/quorumproof-verify)离线验证结果的签名。
 * [The Face Report](https://thefacereport.com/tools/face-shape)：免费检测脸型和面部比例，无需注册，照片仅在浏览器本地处理。完整造型报告需一次性付费。另提供只读 [MCP 服务](https://thefacereport.com/plugin)和按 CC BY 4.0 授权的[面部测量统计数据](https://github.com/TaroSchenker/facial-measurement-norms)。
+* [USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)：免 API 密钥的托管 [MCP 服务](https://mcpmails.com/mcp/physical)（19 个工具）、本地 stdio CLI 与 MIT 开源智能体技能，可发送真实美国邮政实体邮件：平信（$2.49）、贴真实 Forever 邮票的无窗手写体信件（$5.99）、带电子回执的 USPS 挂号信（$12.99）、照片明信片（$1.99）、自封折页与 EDDM 投递。地址校验、邮资估算与 300 DPI 校样免费，实际寄送按件通过 Stripe Checkout 或 HTTP x402 Base USDC 结算（另支持预付包与月度会员）。
 
 ### 教程
 
