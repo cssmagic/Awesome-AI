@@ -378,6 +378,7 @@
 * [GVS 硬字幕提取](https://pyvideotrans.com/aiocr)：智能识别视频硬字幕，快速提取，支持中英文。
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
 * [Plainsay](https://plainsay.app/)：Mac 语音输入工具，按下快捷键说话，松开后文字即插入光标所在位置。首次下载模型后，可用 Whisper 或 Parakeet 在本机免费转写，无需账号。[客户端](https://github.com/conrader/plainsay)采用 MIT 许可，支持搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。文字润色可接入自己的模型服务，也可订阅 Plainsay Cloud（月付 4 美元或年付 40 美元）。
+* [Audio Visualizer Online](https://audiovisualizeronline.com/audio-transcriber)：免费用 Whisper 在浏览器本地转写音频文件，无需注册或上传，可导出文本和字幕。可选的实时听写功能可能将麦克风音频发送给浏览器厂商。
 * [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
 * [echo99](https://www.echo99.app/)：免费的 Mac 通话录音工具，支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 15 或更高版本。可分轨录制麦克风和系统声音，首次下载模型后即可离线转写通话并生成摘要，无需注册。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
@@ -558,7 +559,7 @@
 * [通往 AGI 之路 / WayToAGI 的知识库](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e)
 * [AI 编程教程中文版](https://aiworkflowtutorials.com/)：面向中文开发者的 AI 编程教程站，覆盖 OpenAI Codex、Claude Code、Cursor、GitHub Copilot、Gemini CLI 等工具的入门、配置和实战教程。
 * [NanoBanana 商品图提示词与核对表](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos)：六个可复制的商品图提示词，附可下载文本包和离线核对表，用于检查 logo、包装文字、颜色、形状等细节。资料可免登录免费阅读下载；图片需在外部服务生成，账号限制和费用另计。
-* [AI 工程师实战指南](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)：免费免注册的 10 章 AI 工程实战在线专书，涵盖大模型原理、BM25＋向量混合检索 RAG、有限状态机 Agent、MCP 协议、评测与生产部署，附可运行 Python 3.12 代码示例与 Colab 笔记本（支持简中、繁中、英文）。
+* [AI 工程师实战指南](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)：免费在线教程，共 10 章，涵盖大模型原理、混合检索 RAG、MCP 智能体、评测和部署。提供 Python 3.12 示例和 Colab 练习，有简中、繁中和英文版。
 
 （持续更新中……）
 
