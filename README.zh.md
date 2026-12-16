@@ -513,7 +513,7 @@
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)：开源的 LLM 调试框架，用一张 16 Problem Map 帮你系统排查大模型和 RAG 管线里的常见失效模式，附带实战教程和修复清单，适合开发者做 Debug 和压力测试。
 * [Knovum](https://github.com/madebyzan/knovum)：macOS 和 Windows 上的免费桌面知识库，采用 MIT 许可。按需下载模型后，可在本机转写录音、识别扫描件并检索资料。接入本地或云端模型后，还可生成能跳回原文的答案。使用云端模型时，相关上下文会发给所选服务商。
 * [Enhanciar](https://enhanciar.in)：团队知识库，可根据 Slack、Gmail、Google Drive、Notion 和 GitHub 中的资料回答问题并附上来源链接。起草的回复和工单须经人工批准。每人每月 35 美元。
-* [Google Scholar API](https://apify.com/johnvc/google-scholar-api)：非官方的 Google 学术检索工具，可作为托管 MCP 服务器或 REST API 供 AI Agent 调用，获取论文、引用格式和作者资料，接入 RAG 流程。需要 Apify 账号，有免费额度，之后按请求付费。
+* [Google Scholar API](https://apify.com/johnvc/google-scholar-api)：非官方 Google 学术检索工具，可通过 MCP 或 REST API 获取论文元数据、格式化引文和作者资料，用于 RAG 流程。需要 Apify 账号，按用量计费，有免费额度。
 
 ### 广告 / 营销
 
