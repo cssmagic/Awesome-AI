@@ -558,6 +558,7 @@ This list is updated regularly.
 * [WayToAGI knowledge base (in Chinese)](https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e)
 * [AI coding tutorials in Chinese](https://aiworkflowtutorials.com/) — setup guides, introductions, and hands-on tutorials for Chinese-speaking developers using OpenAI Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other tools.
 * [NanoBanana for Photos: product-photo prompt guide](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos) — six copyable prompt templates for product images, a downloadable text pack, and an offline checklist for reviewing logos, packaging text, color, shape, and other details. Free to read and download without an account; image generation uses an external service with its own access limits and fees.
+* [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/) — a free, login-free 10-chapter AI engineering handbook covering LLM fundamentals, hybrid BM25 + vector RAG, FSM agents, MCP, evaluation, and production deployment, with tested Python 3.12 code examples and Colab notebooks (available in English, Simplified Chinese, and Traditional Chinese).
 
 This list is updated regularly.
 
