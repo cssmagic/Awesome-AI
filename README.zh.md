@@ -313,6 +313,7 @@
 	* 基于 HeyGen 开源的 HTML 转视频框架 [HyperFrames](https://github.com/heygen-com/hyperframes)（Apache 2.0 许可）。
 * [Kavel](https://www.kavel.ai/)：用文字或照片生成图片和有声视频。生成首张图片无需注册，每天登录可免费生成图片和一段 4 秒视频。下载无水印版本需付费。另提供在浏览器中运行的免费视频和 GIF 处理工具。
 * [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator)：在浏览器中生成视频、图片、音乐和配音。验证邮箱后可获 0.50 美元试用额度。无需订阅，5 美元起充，充值余额长期有效。视频生成失败不扣费。
+* [Magic Hour](https://magichour.ai/products/image-to-video)：网页端 AI 视频、图片与音频创作和编辑平台，提供图生视频、文生视频、口型同步、视频换脸、照片开口说话以及开发者 API。图生视频免注册可免费生成 3 秒 480p 带音频和水印的 MP4 视频。[付费方案](https://magichour.ai/pricing)每月 19 美元起（美区 Creator，含 12,000 积分）或年付 144 美元，另提供单次购买的积分包和无水印导出。
 
 ### 3D 建模
 
