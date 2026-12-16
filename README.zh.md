@@ -328,7 +328,7 @@
 * [objekto.io](https://objekto.io/en)：用文字描述物品即可得到实物的 AI 设计与制造服务（法国）。用几句话、一张照片或一张草图描述，AI 逐个部件设计可直接 3D 打印的多部件模型，检查每个部件是否可打印，并提供爆炸图、零件清单和装配指南；随后由工业 3D 打印工坊制造并配送（上线初期仅配送至法国）。注册一次性赠送 2,500 积分，无需绑卡。法国站按月订阅 29 欧元起（含增值税），实体打印另行收费。
 * [Modelfy 3D](https://modelfy.art/)：在浏览器中用图片或文字生成带纹理的 3D 模型。免费版支持标准精度生成和 GLB 下载，付费版可导出用于 3D 打印的 STL，以及 OBJ、USDZ 等格式。见[套餐限制和模型许可](https://modelfy.art/pricing)。
 * [Mint Modeler](https://mint.gg/)：用文字描述物体，生成内嵌纹理的静态 GLB 模型。可在网页中使用，也可通过远程 MCP 服务器或 REST API 调用。生成模型消耗积分，新账号赠送 5,000 积分。另有可免费下载的 CC0 模型库。
-* [TrueDraft CAD](https://www.truedraftcad.com/)：开源（AGPL-3.0）浏览器端 2D/3D 建筑平面图 CAD 工作室，支持 AI 草图/PDF 墙体描摹、Three.js 多层 3D 剖面实时预览与双向 AutoCAD DXF 导入导出。免注册免费使用绘图、14 套模板、DXF 导入、带水印样张 PDF 及每 24 小时 2 次 AI 描摹；一次性付费（单项目 9 美元 / Pro 终身版 29 美元，无订阅）可解锁无水印按比例蓝图 PDF、DXF、OBJ 及可 3D 打印的封闭 STL 导出。[GitHub](https://github.com/truedraftcad/truedraft-cad)。
+* [TrueDraft CAD](https://www.truedraftcad.com/)：[开源](https://github.com/truedraftcad/truedraft-cad)的在线平面图绘制工具，支持三维预览。上传草图或 PDF 后，AI 可自动描出墙体。免注册，每 24 小时免费描摹两次。导出无水印 PDF、DXF 文件或三维模型需一次性付费，9 美元起。
 
 ### 数字人 / 语音驱动视频 / TTS
 
@@ -399,7 +399,7 @@
 * [绘蛙](https://www.ihuiwa.com/)：面向电商领域的 AI 模特换装生图工具。阿里出品。
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion)：一个开源的 “试衣” 模型。[在线演示](https://huggingface.co/spaces/levihsu/OOTDiffusion)。
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff)：一个开源的 “脱衣” 模型，从图片中提取服装标准图。[在线演示](https://huggingface.co/spaces/rizavelioglu/tryoffdiff)。
-* [Hang a Masterpiece](https://hangamasterpiece.com/your-room)：AI 挂画助手。上传一张房间照片，AI 会识别家具、配色和墙面空白区域，推荐公有领域名画，以及尺寸、画框和按比例绘制的组合挂画方案，并在你自己的墙上以透视效果预览；没有照片也能使用。图库收录约 13.5 万幅公有领域画作，复制自各博物馆开放获取的图像。AI 助手免费使用；装裱画按需印制，起价 129 美元（89 欧元），配送至美国、加拿大、英国、澳大利亚及 8 个欧洲国家，不含中国。网站为英文和法文。
+* [Hang a Masterpiece](https://hangamasterpiece.com/your-room)：免费的 AI 挂画助手，可根据房间描述推荐公有领域的画作、画框和摆放方案。也可上传房间照片，按实际比例预览上墙效果。装裱画另收费，暂不配送至中国。
 
 （持续更新中……）
 
@@ -549,6 +549,7 @@
 * [HumanCalls](https://humancalls.ai/)：通过 MCP 或 REST API 委托真人在美国或加拿大商家的当地营业时间致电询问。工作人员会告知对方通话将被录音，通话后返回答案、摘要、录音和文字记录。可免费试用 10 分钟，之后按接通时长每分钟 1 美元计费，未接通不收费。
 * [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)：健康资料目录，有 8 种语言版本，另提供 7 种语言的参考资料入口。包含 41 款免费临床工具和 5 个智能体技能。可通过只读 MCP 服务检索资料和执行计算，无需 API 密钥。
 * [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/)：免费的浏览器工具，可根据财务团队的 ERP 业务流程和支出限额，生成 AI 智能体的权限矩阵和审批规则提示词。免注册，无需连接 ERP 系统。
+* [QuorumProof](https://quorumproof.com/docs/)：免费的只读 [MCP 服务](https://quorumproof.com/mcp)，可检查 DNS 配置、比较 .NET 和 SQL 的舍入结果、查询数据库版本的支持截止日期。无需 API 密钥，可用[开源工具](https://github.com/Quorum-Proof/quorumproof-verify)离线验证结果的签名。
 
 ### 教程
 
