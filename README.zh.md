@@ -551,6 +551,7 @@
 * [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)：健康资料目录，有 8 种语言版本，另提供 7 种语言的参考资料入口。包含 41 款免费临床工具和 5 个智能体技能。可通过只读 MCP 服务检索资料和执行计算，无需 API 密钥。
 * [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/)：免费的浏览器工具，可根据财务团队的 ERP 业务流程和支出限额，生成 AI 智能体的权限矩阵和审批规则提示词。免注册，无需连接 ERP 系统。
 * [QuorumProof](https://quorumproof.com/docs/)：免费的只读 [MCP 服务](https://quorumproof.com/mcp)，可检查 DNS 配置、比较 .NET 和 SQL 的舍入结果、查询数据库版本的支持截止日期。无需 API 密钥，可用[开源工具](https://github.com/Quorum-Proof/quorumproof-verify)离线验证结果的签名。
+* [The Face Report](https://thefacereport.com/tools/face-shape)：基于 478 个 MediaPipe 面部关键点的浏览器端脸型与面部比例分析工具。免费工具全部在浏览器本地运行，无需注册，也不上传照片。另提供免认证的只读远程 [MCP 服务](https://thefacereport.com/plugin)（无需上传照片，支持脸型分类、发型与眼镜建议及 200 万+ 样本统计查询），以及 CC BY 4.0 协议的开源[面部测量常模数据集](https://github.com/TaroSchenker/facial-measurement-norms)。完整的个性化 AI 造型报告为一次性付费项目。
 
 ### 教程
 
