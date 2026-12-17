@@ -469,6 +469,7 @@
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：用 6 套布光预设为人像重新打光，可对照原图调整色调和对比度。免注册每天可生成 2 张带水印预览图，并可免费下载 Portra 400 调色预设。高清无水印下载 4 美元起，一次性支付 9 美元可生成 15 张高清图，并下载全部 6 套 `.CUBE` 调色预设。
 * [Reletter](https://aiedittextinimage.com/)：替换截图、菜单和商品图中的文字，支持 PNG、JPEG 和 WebP。标准模式在浏览器本地识别英文和简体中文，免注册即可免费编辑和预览带水印的效果图。遇到复杂纹理时，Pro 模式会上传选区及周边背景进行 AI 重绘。用 Google 账号登录后，可在标准模式下导出无水印 PNG（每张 5 积分），或使用 Pro 重绘（每次 10 积分，含下载）。[积分包](https://aiedittextinimage.com/#pricing) 4.99 美元起，含 100 积分。
 * [FrameSprite](https://cn.framesprite.com/)：从一张 2D 游戏角色图生成行走、奔跑、跳跃等动作，可导出透明 PNG 序列帧、GIF 动图或供游戏引擎使用的精灵图集。新账号获赠 30 积分，无需绑卡，生成费用随分辨率而异。
+* [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)：免费的原生设计编辑器，使用 Rust 编写，画布由 GPU 渲染，支持 macOS、Windows 和 Linux。可在本地磁盘上打开和写入 .fig 文件，并可在 Agents 面板中让你自己的编程 Agent CLI（Claude Code、Codex 或 Gemini CLI）编辑当前打开的文件。附带本地 MCP 服务（designos-mcp）。源码可见（PolyForm Shield 许可，非开源），Studio 本身无需 API 密钥。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
