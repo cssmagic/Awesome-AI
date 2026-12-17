@@ -487,6 +487,7 @@
 * [ProcessOn](https://www.processon.com/)：老牌在线图表绘制工具，支持流程图、泳道图、思维导图、架构图、建筑平面图等等形式。支持 AI 自动生成图表。
 * [GuruTrans](https://gurutrans.app/)：AI 翻译与文本工具网站，支持中英、日英、希腊语等语言互译，也能把英文改写成莎士比亚等历史风格，还能转换摩斯码。注册用户每天有 5 次免费翻译，更多次数需购买一次性积分包。
 * [Unive AI](https://unive.ai/)：面向美国大学申请者的 AI 辅导工具。[文书评阅工具](https://unive.ai/college-essay-grader)可对照申请题目审阅草稿，针对具体句子提出修改建议，免注册可免费评阅一篇。申请工作台还可根据成绩、课外活动和目标匹配院校与奖学金，并跟踪申请截止日期。
+* [Inplain](https://inplain.app/)：把 ChatGPT、Claude、Codex、Cursor 的输出或一句话需求，变成可编辑的演示文稿、报告、表格和仪表盘，并以在线链接分享，修改后立即生效；需要文件时可导出 PPTX、DOCX、XLSX 或 PDF。[CLI 和 MCP server](https://github.com/io-oi-ai/inplain) 开源（MIT），可让 Claude Code、Cursor 直接生成内容。与 plain.com（客服软件）无关。免费版每月 50 积分，Pro 每月 20 美元。
 
 ### 内容分析、识别、提炼
 
