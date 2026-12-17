@@ -531,6 +531,7 @@
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
 * [Adspy](https://www.adspy.sh)：用于广告研究的 MCP 服务器。可在 Claude、ChatGPT、Claude Code 或 Codex 中查询品牌公开的 Meta 和 Google 广告，以及其 TikTok、YouTube 和 Instagram 自然帖子，并给出数量和日期，不显示花费或 ROAS。月付 19 美元起，有 3 天试用，需绑定银行卡。
+* [IntentHound](https://getintenthound.com/)：服务端购买意向线索监控工具，覆盖公开和私密 Facebook 群组、Reddit（含 Google 排名帖）以及 X。使用 Claude 对帖子进行 0-100 购买意向评分，通过 Slack、Telegram、Discord、Microsoft Teams 或邮件推送提醒，按品牌语气起草回复供人工审核（不自动发帖），并提供 27 个工具的托管 [MCP 服务器](https://getintenthound.com/mcp-guide)供 AI 助手调用。不支持 LinkedIn 和 Instagram。付费方案每月 49 美元起，含 7 天免费试用（需绑卡）。
 
 ### 模型推理平台
 
