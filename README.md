@@ -313,6 +313,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* Built on [HyperFrames](https://github.com/heygen-com/hyperframes), HeyGen’s open-source framework for rendering HTML to video (Apache 2.0).
 * [Kavel](https://www.kavel.ai/) — turn a prompt or photo into an image or a video with sound. Generate your first image without an account. Sign in daily for free images and a 4-second clip. Removing watermarks requires a purchase. The site also offers free video and GIF tools that run in your browser.
 * [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator) — create videos, images, music, and voiceovers in a browser. Verify your email for $0.50 in trial credit. No subscription required. Top-ups start at $5 and never expire. Failed video renders cost nothing.
+* [Magic Hour](https://magichour.ai/products/image-to-video) — a browser-based AI video, image, and audio creation and editing platform with image-to-video, text-to-video, lip sync, face swap, talking photos, and a developer API. Try image-to-video without signing up for a free 3-second 480p MP4 clip with audio and a watermark. [Paid plans](https://magichour.ai/pricing) start at $19/month (U.S. Creator, 12,000 credits) or $144/year, with one-time credit packs and watermark-free exports.
 
 ### 3D Modeling
 
