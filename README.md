@@ -485,6 +485,7 @@ This list is updated regularly.
 * [ProcessOn](https://www.processon.com/) — an established online diagramming tool with AI generation for flowcharts, swimlane diagrams, mind maps, architecture diagrams, floor plans, and more.
 * [GuruTrans](https://gurutrans.app/) — a translation and text tool covering language pairs such as Chinese–English and Japanese–English, as well as Greek. Rewrite English in historical styles such as Shakespeare’s, or convert Morse code. Registered users get five free translations per day. Additional uses require a one-time credit pack.
 * [Unive AI](https://unive.ai/) — a US college application coach. Its [essay grader](https://unive.ai/college-essay-grader) reviews a draft against the application prompt and suggests revisions to specific sentences. One essay review is free without an account. The application workspace also matches students with colleges and scholarships based on their grades, activities, and goals, and tracks deadlines.
+* [Inplain](https://inplain.app/) — turn output from ChatGPT, Claude, Codex or Cursor, or a one-sentence request, into an editable deck, report, sheet or dashboard that you share as a live link; edits go out instantly, and you can export to PPTX, DOCX, XLSX or PDF when someone needs a file. An open-source (MIT) [CLI and MCP server](https://github.com/io-oi-ai/inplain) let Claude Code, Cursor and Codex create artifacts from the terminal. Not related to plain.com. The free plan includes 50 credits a month; Pro is $20/month.
 
 ### Content Analysis, Recognition, and Summarization
 
