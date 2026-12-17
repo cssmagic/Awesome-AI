@@ -451,6 +451,7 @@ This list is updated regularly.
 * [AIHuntList](https://aihuntlist.com/) — browse AI tools by category, tag, or use case for free without an account. The site describes its [editorial review process](https://aihuntlist.com/about) for free and sponsored listings.
 
 * [World Models Atlas](https://worldmodelsatlas.site/) — a public catalogue of world-model papers, projects, and datasets with links to their original sources. Free to browse without an account; check each source’s version, benchmark split, and licence before reuse.
+* [SkillHubs](https://skillhubs.cc/) — a curated library of AI Skills: structured Markdown files that teach agents such as Claude Code, Cursor and ChatGPT how to complete a specific task, such as writing a PRD or a weekly report. Browse by 11 roles, 10 scenes or curated collections, drop a downloaded .md file into Claude Code's .claude/skills/ folder, or create and share your own. English and Chinese UI; browsing is free, and Pro ($9.99/month) adds unlimited downloads and Premium Skills.
 
 ### Image Editing, Graphic Design, and UI Design
 

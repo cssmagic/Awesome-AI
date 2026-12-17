@@ -451,6 +451,7 @@
 * [AIHuntList](https://aihuntlist.com/)：按分类、标签或使用场景查找 AI 工具，免费浏览，无需注册。网站公布了免费投稿与赞助条目的[编辑审核流程](https://aihuntlist.com/about)。
 
 * [World Models Atlas](https://worldmodelsatlas.site/)：世界模型论文、项目与数据集的公开资料目录，附原始来源链接。可免费浏览，无需账号；复用前需核对各来源的版本、基准划分和许可。
+* [SkillHubs](https://skillhubs.cc/zh)：精选 AI Skills 集合站。Skill 是一份结构化的 Markdown 文件，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成写 PRD、做数据分析、生成周报等具体任务。可按 11 种角色、10 个场景和精选集浏览，下载 .md 放进 Claude Code 的 .claude/skills/ 目录即可使用，也可以创建和分享自己的 Skill。支持中英文，浏览免费，Pro 版 $9.99/月可无限下载并使用 Premium Skills。
 
 ### 图像处理 / 图形设计 / UI 设计
 
