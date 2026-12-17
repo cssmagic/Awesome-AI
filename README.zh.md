@@ -532,6 +532,7 @@
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
 * [Adspy](https://www.adspy.sh)：用于广告研究的 MCP 服务器。可在 Claude、ChatGPT、Claude Code 或 Codex 中查询品牌公开的 Meta 和 Google 广告，以及其 TikTok、YouTube 和 Instagram 自然帖子，并给出数量和日期，不显示花费或 ROAS。月付 19 美元起，有 3 天试用，需绑定银行卡。
 * [IntentHound](https://getintenthound.com/)：分析 Facebook 群组、Reddit 和 X 上的帖子，按购买意向评分并推送潜在客户线索。AI 助手可通过 [MCP](https://getintenthound.com/mcp-guide) 查询结果。Growth 和 Scale 套餐还可起草回复供人工审核。每月 49 美元起，7 天免费试用需绑卡。
+* [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API)：获取 Google 针对某个搜索词显示的 AI 概览及其引用来源（JSON 格式），用于检查你的网页或品牌是否被引用。可作为托管 MCP 服务器供 AI 助手调用，也可通过 REST API 使用。非官方工具，需要 Apify 账号，有免费额度，之后按查询付费。
 
 ### 模型推理平台
 
