@@ -354,6 +354,7 @@
 * [Ultralight-Digital-Human](https://github.com/anliyuan/Ultralight-Digital-Human)：一个超轻量级、可以在移动端实时运行的数字人模型，已开源。
 * [clone-voice](https://github.com/jianchang512/clone-voice)：一个带 web 界面的声音克隆工具，使用你的音色或任意声音来录制音频。支持 Windows、Mac 和 Linux。已开源。
 * [TalkPix](https://www.talkpix.ai/)：上传一张照片，配上文字脚本或音频，生成口型同步的照片说话视频。提供 REST API 和可在 Claude 中使用的托管 MCP 服务。无免费额度；一次性积分包 5 美元起，无需订阅。
+* [SpokesX](https://www.spokesx.com/)：AI 视频创作与营销工作台，可按品牌空间管理产品资料与可复用的 AI 演员，根据文案生成口播视频或基于提示词生成营销视频，并在下载或发布前核对脚本、字幕与合规声明。无免费额度；付费套餐每月 49 美元起。另提供无需注册的[免费浏览器工具](https://www.spokesx.com/tools)，可测算月度积分消耗与口播脚本时长。
 
 ### 在线 SD 绘画
 

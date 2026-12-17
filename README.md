@@ -354,6 +354,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Ultralight-Digital-Human](https://github.com/anliyuan/Ultralight-Digital-Human) — an open-source, lightweight talking-avatar model that runs in real time on mobile devices.
 * [clone-voice](https://github.com/jianchang512/clone-voice) — an open-source web interface for creating recordings in your own voice or another reference voice. Supports Windows, macOS, and Linux.
 * [TalkPix](https://www.talkpix.ai/) — turn one photo plus a script or an audio file into a lip-synced talking-photo video. A REST API and a hosted MCP server for Claude are available. No free tier; one-time credit packs start at $5, with no subscription.
+* [SpokesX](https://www.spokesx.com/) — an AI video workspace for organizing brand profiles and reusable AI actors, generating scripted spokesperson clips or prompt-based marketing videos, and reviewing scripts, subtitles, and disclosures before local download or social publishing. No free tier; paid plans start at $49/month. [Free browser tools](https://www.spokesx.com/tools) estimate monthly credits and spokesperson script timing without an account.
 
 ### Online Stable Diffusion Tools
 
