@@ -313,7 +313,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* Built on [HyperFrames](https://github.com/heygen-com/hyperframes), HeyGen’s open-source framework for rendering HTML to video (Apache 2.0).
 * [Kavel](https://www.kavel.ai/) — turn a prompt or photo into an image or a video with sound. Generate your first image without an account. Sign in daily for free images and a 4-second clip. Removing watermarks requires a purchase. The site also offers free video and GIF tools that run in your browser.
 * [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator) — create videos, images, music, and voiceovers in a browser. Verify your email for $0.50 in trial credit. No subscription required. Top-ups start at $5 and never expire. Failed video renders cost nothing.
-* [Magic Hour](https://magichour.ai/products/image-to-video) — a browser-based AI video, image, and audio creation and editing platform with image-to-video, text-to-video, lip sync, face swap, talking photos, and a developer API. Try image-to-video without signing up for a free 3-second 480p MP4 clip with audio and a watermark. [Paid plans](https://magichour.ai/pricing) start at $19/month (U.S. Creator, 12,000 credits) or $144/year, with one-time credit packs and watermark-free exports.
+* [Magic Hour](https://magichour.ai/products/image-to-video) — generate videos from images or text and sync lip movements to audio. Try a 3-second 480p clip with sound and a watermark without signing up. [Paid plans](https://magichour.ai/pricing) offer watermark-free exports.
 
 ### 3D Modeling
 
@@ -354,7 +354,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Ultralight-Digital-Human](https://github.com/anliyuan/Ultralight-Digital-Human) — an open-source, lightweight talking-avatar model that runs in real time on mobile devices.
 * [clone-voice](https://github.com/jianchang512/clone-voice) — an open-source web interface for creating recordings in your own voice or another reference voice. Supports Windows, macOS, and Linux.
 * [TalkPix](https://www.talkpix.ai/) — turn one photo plus a script or an audio file into a lip-synced talking-photo video. A REST API and a hosted MCP server for Claude are available. No free tier; one-time credit packs start at $5, with no subscription.
-* [SpokesX](https://www.spokesx.com/) — an AI video workspace for organizing brand profiles and reusable AI actors, generating scripted spokesperson clips or prompt-based marketing videos, and reviewing scripts, subtitles, and disclosures before local download or social publishing. No free tier; paid plans start at $49/month. [Free browser tools](https://www.spokesx.com/tools) estimate monthly credits and spokesperson script timing without an account.
+* [SpokesX](https://www.spokesx.com/) — create marketing videos from scripts using reusable AI presenters. Video generation requires a paid plan. [Free tools](https://www.spokesx.com/tools) estimate script duration and credit usage.
 
 ### Online Stable Diffusion Tools
 
@@ -453,7 +453,7 @@ This list is updated regularly.
 * [AIHuntList](https://aihuntlist.com/) — browse AI tools by category, tag, or use case for free without an account. The site describes its [editorial review process](https://aihuntlist.com/about) for free and sponsored listings.
 
 * [World Models Atlas](https://worldmodelsatlas.site/) — a public catalogue of world-model papers, projects, and datasets with links to their original sources. Free to browse without an account; check each source’s version, benchmark split, and licence before reuse.
-* [SkillHubs](https://skillhubs.cc/) — a curated library of AI Skills: structured Markdown files that teach agents such as Claude Code, Cursor and ChatGPT how to complete a specific task, such as writing a PRD or a weekly report. Browse by 11 roles, 10 scenes or curated collections, drop a downloaded .md file into Claude Code's .claude/skills/ folder, or create and share your own. English and Chinese UI; browsing is free, and Pro ($9.99/month) adds unlimited downloads and Premium Skills.
+* [SkillHubs](https://skillhubs.cc/) — browse agent skills by role or task in English or Chinese. Browsing is free. Pay per download or subscribe to Pro for unlimited downloads.
 
 ### Image Editing, Graphic Design, and UI Design
 
@@ -472,7 +472,7 @@ This list is updated regularly.
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix) — relight a portrait with six presets, compare it with the original, and adjust color and contrast. Two watermarked previews per day and a sample Portra 400 color grading LUT are free without sign-up. Watermark-free HD downloads start at $4. A $9 one-time pack includes 15 HD renders and all six `.CUBE` LUTs.
 * [Reletter](https://aiedittextinimage.com/) — replace text in screenshots, menus, and product photos (PNG, JPEG, or WebP). Standard mode recognizes English and Simplified Chinese locally in your browser. Editing and watermarked previews are free without an account. For textured backgrounds, Pro uploads the selected area and surrounding background for AI redrawing. Sign in with Google to export a watermark-free PNG in Standard mode (5 credits) or use Pro (10 credits per redraw, including download). [Credit packs](https://aiedittextinimage.com/#pricing) start at $4.99 for 100 credits.
 * [FrameSprite](https://www.framesprite.com/) — animate a single 2D game character image with motions such as walking, running, and jumping. Export transparent PNG frames, an animated GIF, or a sprite sheet for a game engine. New accounts receive 30 credits without a card. Generation costs vary by resolution.
-* [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) — a free native design editor for macOS, Windows, and Linux, written in Rust with a GPU canvas. It opens and writes .fig files on your own disk, and your own coding agent CLI (Claude Code, Codex, or Gemini CLI) can edit the open file from an Agents panel. It also ships a local MCP server (designos-mcp). Source-available under PolyForm Shield, not open source; Studio itself needs no API key.
+* [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) — a free desktop editor for local `.fig` files on macOS, Windows, and Linux. Connect your own coding agent via its CLI or the local MCP server. Source available under PolyForm Shield.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
 
 ### Writing and Presentations
@@ -489,7 +489,7 @@ This list is updated regularly.
 * [ProcessOn](https://www.processon.com/) — an established online diagramming tool with AI generation for flowcharts, swimlane diagrams, mind maps, architecture diagrams, floor plans, and more.
 * [GuruTrans](https://gurutrans.app/) — a translation and text tool covering language pairs such as Chinese–English and Japanese–English, as well as Greek. Rewrite English in historical styles such as Shakespeare’s, or convert Morse code. Registered users get five free translations per day. Additional uses require a one-time credit pack.
 * [Unive AI](https://unive.ai/) — a US college application coach. Its [essay grader](https://unive.ai/college-essay-grader) reviews a draft against the application prompt and suggests revisions to specific sentences. One essay review is free without an account. The application workspace also matches students with colleges and scholarships based on their grades, activities, and goals, and tracks deadlines.
-* [Inplain](https://inplain.app/) — turn output from ChatGPT, Claude, Codex or Cursor, or a one-sentence request, into an editable deck, report, sheet or dashboard that you share as a live link; edits go out instantly, and you can export to PPTX, DOCX, XLSX or PDF when someone needs a file. An open-source (MIT) [CLI and MCP server](https://github.com/io-oi-ai/inplain) let Claude Code, Cursor and Codex create artifacts from the terminal. Not related to plain.com. The free plan includes 50 credits a month; Pro is $20/month.
+* [Inplain](https://inplain.app/) — turn AI output into editable slides, reports, spreadsheets, or dashboards and share them via a live link. Includes a [CLI and MCP server](https://github.com/io-oi-ai/inplain). Sign-up includes 200 free credits.
 
 ### Content Analysis, Recognition, and Summarization
 

@@ -313,7 +313,7 @@
 	* 基于 HeyGen 开源的 HTML 转视频框架 [HyperFrames](https://github.com/heygen-com/hyperframes)（Apache 2.0 许可）。
 * [Kavel](https://www.kavel.ai/)：用文字或照片生成图片和有声视频。生成首张图片无需注册，每天登录可免费生成图片和一段 4 秒视频。下载无水印版本需付费。另提供在浏览器中运行的免费视频和 GIF 处理工具。
 * [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator)：在浏览器中生成视频、图片、音乐和配音。验证邮箱后可获 0.50 美元试用额度。无需订阅，5 美元起充，充值余额长期有效。视频生成失败不扣费。
-* [Magic Hour](https://magichour.ai/products/image-to-video)：网页端 AI 视频、图片与音频创作和编辑平台，提供图生视频、文生视频、口型同步、视频换脸、照片开口说话以及开发者 API。图生视频免注册可免费生成 3 秒 480p 带音频和水印的 MP4 视频。[付费方案](https://magichour.ai/pricing)每月 19 美元起（美区 Creator，含 12,000 积分）或年付 144 美元，另提供单次购买的积分包和无水印导出。
+* [Magic Hour](https://magichour.ai/products/image-to-video)：支持图生视频、文生视频和口型同步。免注册可免费生成 3 秒的 480p 有声视频，带水印。[付费方案](https://magichour.ai/pricing)支持无水印导出。
 
 ### 3D 建模
 
@@ -354,7 +354,7 @@
 * [Ultralight-Digital-Human](https://github.com/anliyuan/Ultralight-Digital-Human)：一个超轻量级、可以在移动端实时运行的数字人模型，已开源。
 * [clone-voice](https://github.com/jianchang512/clone-voice)：一个带 web 界面的声音克隆工具，使用你的音色或任意声音来录制音频。支持 Windows、Mac 和 Linux。已开源。
 * [TalkPix](https://www.talkpix.ai/)：上传一张照片，配上文字脚本或音频，生成口型同步的照片说话视频。提供 REST API 和可在 Claude 中使用的托管 MCP 服务。无免费额度；一次性积分包 5 美元起，无需订阅。
-* [SpokesX](https://www.spokesx.com/)：AI 视频创作与营销工作台，可按品牌空间管理产品资料与可复用的 AI 演员，根据文案生成口播视频或基于提示词生成营销视频，并在下载或发布前核对脚本、字幕与合规声明。无免费额度；付费套餐每月 49 美元起。另提供无需注册的[免费浏览器工具](https://www.spokesx.com/tools)，可测算月度积分消耗与口播脚本时长。
+* [SpokesX](https://www.spokesx.com/)：可用脚本和可重复使用的 AI 主播制作营销视频。生成视频需付费，可用[免费工具](https://www.spokesx.com/tools)估算脚本时长和积分用量。
 
 ### 在线 SD 绘画
 
@@ -453,7 +453,7 @@
 * [AIHuntList](https://aihuntlist.com/)：按分类、标签或使用场景查找 AI 工具，免费浏览，无需注册。网站公布了免费投稿与赞助条目的[编辑审核流程](https://aihuntlist.com/about)。
 
 * [World Models Atlas](https://worldmodelsatlas.site/)：世界模型论文、项目与数据集的公开资料目录，附原始来源链接。可免费浏览，无需账号；复用前需核对各来源的版本、基准划分和许可。
-* [SkillHubs](https://skillhubs.cc/zh)：精选 AI Skills 集合站。Skill 是一份结构化的 Markdown 文件，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成写 PRD、做数据分析、生成周报等具体任务。可按 11 种角色、10 个场景和精选集浏览，下载 .md 放进 Claude Code 的 .claude/skills/ 目录即可使用，也可以创建和分享自己的 Skill。支持中英文，浏览免费，Pro 版 $9.99/月可无限下载并使用 Premium Skills。
+* [SkillHubs](https://skillhubs.cc/zh)：中英双语智能体技能目录，可按职业或任务免费浏览。支持按次付费下载，订阅 Pro 后可不限次数下载。
 
 ### 图像处理 / 图形设计 / UI 设计
 
@@ -472,7 +472,7 @@
 * [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix)：用 6 套布光预设为人像重新打光，可对照原图调整色调和对比度。免注册每天可生成 2 张带水印预览图，并可免费下载 Portra 400 调色预设。高清无水印下载 4 美元起，一次性支付 9 美元可生成 15 张高清图，并下载全部 6 套 `.CUBE` 调色预设。
 * [Reletter](https://aiedittextinimage.com/)：替换截图、菜单和商品图中的文字，支持 PNG、JPEG 和 WebP。标准模式在浏览器本地识别英文和简体中文，免注册即可免费编辑和预览带水印的效果图。遇到复杂纹理时，Pro 模式会上传选区及周边背景进行 AI 重绘。用 Google 账号登录后，可在标准模式下导出无水印 PNG（每张 5 积分），或使用 Pro 重绘（每次 10 积分，含下载）。[积分包](https://aiedittextinimage.com/#pricing) 4.99 美元起，含 100 积分。
 * [FrameSprite](https://cn.framesprite.com/)：从一张 2D 游戏角色图生成行走、奔跑、跳跃等动作，可导出透明 PNG 序列帧、GIF 动图或供游戏引擎使用的精灵图集。新账号获赠 30 积分，无需绑卡，生成费用随分辨率而异。
-* [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)：免费的原生设计编辑器，使用 Rust 编写，画布由 GPU 渲染，支持 macOS、Windows 和 Linux。可在本地磁盘上打开和写入 .fig 文件，并可在 Agents 面板中让你自己的编程 Agent CLI（Claude Code、Codex 或 Gemini CLI）编辑当前打开的文件。附带本地 MCP 服务（designos-mcp）。源码可见（PolyForm Shield 许可，非开源），Studio 本身无需 API 密钥。
+* [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)：免费的桌面设计工具，可在 macOS、Windows 和 Linux 上读写本地 `.fig` 文件。可通过命令行或本地 MCP 服务接入自己的编程智能体。源码按 PolyForm Shield 许可公开。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
@@ -489,7 +489,7 @@
 * [ProcessOn](https://www.processon.com/)：老牌在线图表绘制工具，支持流程图、泳道图、思维导图、架构图、建筑平面图等等形式。支持 AI 自动生成图表。
 * [GuruTrans](https://gurutrans.app/)：AI 翻译与文本工具网站，支持中英、日英、希腊语等语言互译，也能把英文改写成莎士比亚等历史风格，还能转换摩斯码。注册用户每天有 5 次免费翻译，更多次数需购买一次性积分包。
 * [Unive AI](https://unive.ai/)：面向美国大学申请者的 AI 辅导工具。[文书评阅工具](https://unive.ai/college-essay-grader)可对照申请题目审阅草稿，针对具体句子提出修改建议，免注册可免费评阅一篇。申请工作台还可根据成绩、课外活动和目标匹配院校与奖学金，并跟踪申请截止日期。
-* [Inplain](https://inplain.app/)：把 ChatGPT、Claude、Codex、Cursor 的输出或一句话需求，变成可编辑的演示文稿、报告、表格和仪表盘，并以在线链接分享，修改后立即生效；需要文件时可导出 PPTX、DOCX、XLSX 或 PDF。[CLI 和 MCP server](https://github.com/io-oi-ai/inplain) 开源（MIT），可让 Claude Code、Cursor 直接生成内容。与 plain.com（客服软件）无关。免费版每月 50 积分，Pro 每月 20 美元。
+* [Inplain](https://inplain.app/)：将 AI 输出转成可编辑的演示文稿、报告、电子表格或仪表盘，可通过链接分享最新版本。提供[命令行工具和 MCP 服务](https://github.com/io-oi-ai/inplain)，注册送 200 积分。
 
 ### 内容分析、识别、提炼
 
