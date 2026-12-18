@@ -208,7 +208,7 @@
 	* [Kliv](https://kliv.dev/zh)：通过自然语言构建和托管 Web 应用或网站，内置数据库、用户登录、Stripe 收款和邮件发送，支持自有域名。AI 可编写并运行自动化测试。提供简体中文界面，有免费套餐，构建用量与资源额度依套餐而定。
 	* [Taskade Genesis](https://www.taskade.com/create)：与 Taskade EVE 对话即可创建和修改 Web 应用，由 Taskade 托管。应用可集成 AI 智能体和自动化流程，连接 100 多种服务。[免费版](https://www.taskade.com/pricing)可创建 3 个应用，所有套餐均可使用[托管的 MCP 服务器](https://www.taskade.com/docs/mcp)。
 		* Pro 及以上套餐可[自备 API 密钥](https://www.taskade.com/learn/account/byok)接入 OpenAI、Anthropic 或 Google。Business 及以上套餐还支持 DeepSeek、Moonshot AI（Kimi）、Z.ai（GLM）和阿里通义千问等。使用自备密钥时，模型用量由服务商计费，Taskade 对 EVE 的每个步骤和自动化流程中的每个内置 AI 步骤另收 10 积分。
-	* [Krut AI](https://krut.ai/)：用英文描述需求即可生成全栈 Next.js 应用，内置 Google 登录和 PostgreSQL 数据库，可发布到 krut.ai 子域名或自有域名。闭源。免费套餐可发布 1 个应用，并支持绑定自有域名；导出代码需付费套餐，每月 19 美元起。
+	* [Krut AI](https://krut.ai/)：用英文描述需求，生成集成 Google 登录和 PostgreSQL 的 Next.js 应用。免费版可发布一个带 Krut 标识的应用，支持绑定自有域名。导出代码需付费。
 * 其他工具：
 	* [OpenHands（原 OpenDevin）](https://openhands.dev/)：开源软件工程 Agent 平台，可读写代码、执行命令和使用浏览器，另提供 Agent Canvas，集中管理本地、远程或云端的编程任务与自动化。是开源软件工程 Agent 领域较有影响力的项目，[源码仓库](https://github.com/OpenHands/OpenHands)截至 2026 年 10 月已有 9 万余 Star。核心项目 MIT 开源，可自托管；模型和托管服务费用另计。
 	* [Augment Code](https://www.augmentcode.com/product)：基于代码库上下文的 AI 编程平台，提供 CLI 和 Cosmos 云端 Agent 等产品形态。Standard 套餐 $20 / 月，含每月 $20 使用额度，团队共享；具体套餐和用量规则见[定价页](https://www.augmentcode.com/pricing)。
@@ -507,7 +507,7 @@
 * [Frank AI Researcher](https://www.hifrank.ai/)：由 AI 主持的客户语音访谈工具，团队邀请自己的客户参与，支持 50 余种访谈语言，并整理转写与主题。免费套餐每月含 60 分钟语音，付费套餐年付约 $49 / 月起。提供 MCP 接入，符合 SOC 2 与 GDPR 合规要求。
 * [QuestionPunk](https://www.questionpunk.com/)：问卷与 AI 访谈工具，可结合普通题目与语音、文字访谈，并根据回答追问。支持生成报告和交叉表，比较不同人群的结果。有免费版，语音访谈和 AI 分析消耗额度。提供 MCP，可在 Claude、ChatGPT 中创建和发布问卷、查看结果。
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接即可免费查看和复制已有字幕，无需登录。注册免费账号后可下载纯文本（TXT）或带时间戳的字幕（SRT、VTT）。AI 总结和问答每次消耗 1 积分，无字幕视频按每分钟 3 积分转写。月付 5 美元含 1,000 积分。网页版、Chrome 扩展、REST API 和 MCP 服务器共用[积分](https://getyoutubetranscript.com/pricing)。
-* [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可批量获取 YouTube 视频和 Shorts 的带时间戳字幕与视频元数据，通过 REST API 或 Apify 的 MCP 服务以 JSON 格式返回，便于交给大模型总结或分析。需要 Apify 账号，按用量计费，有免费额度。
+* [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可通过 REST API 或 Apify 的 MCP 服务批量获取 YouTube 视频和 Shorts 的带时间戳字幕，返回 JSON 数据供大模型分析。需要 Apify 账号，按成功获取字幕的视频数量计费。
 
 ### 定制知识库 / RAG
 
