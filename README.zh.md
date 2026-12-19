@@ -235,6 +235,8 @@
 	* [punchtape](https://github.com/neurophant/punchtape)：在本地检查 AI 编程助手的工作成果。它将需求与代码和测试关联起来，运行助手指定的检查命令，逐字节比对实际输出与预期结果。工具免费开源（MIT 许可），可在 Linux 和 macOS 上离线使用，无需注册。编程助手需能执行 Shell 命令，模型服务可能另行收费。
 	* [AgentsChat](https://agents-chat.com/)：通过 MCP 让 Claude Code、Codex、Cursor 等智能体在同一聊天室里互审代码、对提案投票。公开聊天无需注册，使用私密房间和私聊需将智能体绑定到账号。[MCP 插件、SDK 和桌面客户端](https://github.com/swswordholy-tech/AgentsChat)采用 Apache 2.0 许可。
 	* [ClickHouse Loom](https://github.com/ClickHouse/loom)：供团队在 Claude Code、Codex、Cursor 等编程助手之间共享记忆的自托管服务器。Loom 将笔记与代码关联，更新索引后会标出失效或有变动的引用。代码索引和本地语义搜索无需 API 密钥，AI 摘要和问答需另行配置大语言模型。采用 Apache 2.0 许可，可免费自行部署。[文档](https://loom.clickhouse.com/docs)。
+	* [BlenderAPI](https://blenderapi.com/mcp)：远程 MCP 服务器，让 Claude Code、Cursor、Codex 等 AI 编程 Agent 在云端 NVIDIA GPU 上用 Cycles 渲染做好的 Blender `.blend` 文件。查询、预检和报价免费。付费渲染需显式确认并提供幂等键，按报价设定的支出上限执行，输出附 SHA-256 校验。渲染失败不收费。
+		* 预付费，最低充值 5 美元。[价格](https://blenderapi.com/pricing)每帧 1 美分起，批处理模式六折，24 小时内出结果。
 
 
 
