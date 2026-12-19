@@ -377,8 +377,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Tiangong AI Music (SkyMusic)](https://www.tiangong.cn/music) — create music from a title, lyrics, or reference audio. The AI can also help write lyrics.
 * [Tera Studio](https://terastudio.co/zh-hans/) — clone a singing voice and use it for covers. Train a voice on about one to two minutes of singing, then convert an existing song’s vocals to that voice. New accounts get two free full-song previews on the site, up to four minutes each, without a payment card. Downloads cost extra.
 * [BeatMusic](https://beatmusic.ai/) — generate songs with vocals from a description or lyrics, create instrumentals, extend songs, or make covers. A free trial is available. Continued use is billed in credits.
-
-* [Name in Tune](https://nameintune.com/) — Personalized English song gifts from names and shared memories; review lyrics before paid MP3/WAV recordings and receive a private gift page.
+* [Name in Tune](https://nameintune.com/) — turn a name and shared memories into an English song with AI vocals. Review and edit lyrics for free. A single recording costs $9 and includes MP3 and WAV downloads and a private gift page.
 
 ### Audio and Video Processing
 
