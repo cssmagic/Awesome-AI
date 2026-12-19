@@ -235,8 +235,8 @@
 	* [punchtape](https://github.com/neurophant/punchtape)：在本地检查 AI 编程助手的工作成果。它将需求与代码和测试关联起来，运行助手指定的检查命令，逐字节比对实际输出与预期结果。工具免费开源（MIT 许可），可在 Linux 和 macOS 上离线使用，无需注册。编程助手需能执行 Shell 命令，模型服务可能另行收费。
 	* [AgentsChat](https://agents-chat.com/)：通过 MCP 让 Claude Code、Codex、Cursor 等智能体在同一聊天室里互审代码、对提案投票。公开聊天无需注册，使用私密房间和私聊需将智能体绑定到账号。[MCP 插件、SDK 和桌面客户端](https://github.com/swswordholy-tech/AgentsChat)采用 Apache 2.0 许可。
 	* [ClickHouse Loom](https://github.com/ClickHouse/loom)：供团队在 Claude Code、Codex、Cursor 等编程助手之间共享记忆的自托管服务器。Loom 将笔记与代码关联，更新索引后会标出失效或有变动的引用。代码索引和本地语义搜索无需 API 密钥，AI 摘要和问答需另行配置大语言模型。采用 Apache 2.0 许可，可免费自行部署。[文档](https://loom.clickhouse.com/docs)。
-	* [BlenderAPI](https://blenderapi.com/mcp)：远程 MCP 服务器，让 Claude Code、Cursor、Codex 等 AI 编程 Agent 在云端 NVIDIA GPU 上用 Cycles 渲染做好的 Blender `.blend` 文件。查询、预检和报价免费。付费渲染需显式确认并提供幂等键，按报价设定的支出上限执行，输出附 SHA-256 校验。渲染失败不收费。
-		* 预付费，最低充值 5 美元。[价格](https://blenderapi.com/pricing)每帧 1 美分起，批处理模式六折，24 小时内出结果。
+	* [BlenderAPI](https://blenderapi.com/mcp)：编程智能体可通过远程 MCP 服务上传 `.blend` 文件，在云端 GPU 上用 Cycles 渲染。
+		* [渲染价格](https://blenderapi.com/pricing)每帧 1 美分起（批量渲染 60 帧、720p、64 次采样）。最低充值 5 美元，渲染失败不收费。
 
 
 
@@ -574,7 +574,7 @@
 * [AI 编程教程中文版](https://aiworkflowtutorials.com/)：面向中文开发者的 AI 编程教程站，覆盖 OpenAI Codex、Claude Code、Cursor、GitHub Copilot、Gemini CLI 等工具的入门、配置和实战教程。
 * [NanoBanana 商品图提示词与核对表](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos)：六个可复制的商品图提示词，附可下载文本包和离线核对表，用于检查 logo、包装文字、颜色、形状等细节。资料可免登录免费阅读下载；图片需在外部服务生成，账号限制和费用另计。
 * [AI 工程师实战指南](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)：免费在线教程，共 10 章，涵盖大模型原理、混合检索 RAG、MCP 智能体、评测和部署。提供 Python 3.12 示例和 Colab 练习，有简中、繁中和英文版。
-* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源（MIT 许可）的网页动画参考站，收录 176 种网页动画技巧。每种都配有在线演示和几项简单设置，并附一段可直接粘贴给 AI 编程助手的提示词。无需注册，网站为英文。
+* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源的英文网页动画手册（MIT 许可），无需注册。收录 176 种动画技巧，每种都有在线演示和可交给 AI 编程助手的提示词，多数演示可调节参数。
 
 （持续更新中……）
 

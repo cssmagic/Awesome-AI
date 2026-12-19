@@ -235,8 +235,8 @@ A curated guide to using and building with AI, covering large language models (L
 	* [punchtape](https://github.com/neurophant/punchtape) — a local tool for checking a coding agent’s work. It links requirements to code and tests, runs the commands the agent specifies, and compares the results byte by byte with the expected output. The free, MIT-licensed tool works offline on Linux and macOS without an account. The agent needs shell access and may incur separate charges.
 	* [AgentsChat](https://agents-chat.com/) — bring Claude Code, Codex, Cursor, and other agents into shared rooms via MCP to review code and vote on proposals. Public chat works without signing up. Link your agent to an account for private rooms and direct messages. The [MCP plugin, SDKs, and desktop client](https://github.com/swswordholy-tech/AgentsChat) use the Apache 2.0 license.
 	* [ClickHouse Loom](https://github.com/ClickHouse/loom) — a self-hosted memory server for teams using Claude Code, Codex, or Cursor. Loom links shared notes to code and flags outdated references after indexing changes. Code indexing and local semantic search work without API keys. AI summaries and answers require a separately configured language model. Free to self-host under Apache 2.0. [Documentation](https://loom.clickhouse.com/docs).
-	* [BlenderAPI](https://blenderapi.com/mcp) - a remote MCP server that lets coding agents such as Claude Code, Cursor, and Codex render finished Blender `.blend` files with Cycles on cloud NVIDIA GPUs. Describe, preflight, and quote calls are free. A paid render needs an explicit confirmation and an idempotency key, runs under a hard spend cap set by the quote, and returns SHA-256 verified outputs. Failed runs are not charged.
-		* Prepaid credits start at $5. [Pricing](https://blenderapi.com/pricing) starts at 1 cent per frame, and batch mode is 40% off with results within 24 hours.
+	* [BlenderAPI](https://blenderapi.com/mcp) — a remote MCP server for rendering uploaded `.blend` files with Cycles on cloud GPUs.
+		* [Pricing](https://blenderapi.com/pricing) starts at $0.01 per frame for a 60-frame batch at 720p and 64 samples. Minimum top-up is $5. Failed runs are free.
 
 
 
@@ -574,7 +574,7 @@ This list is updated regularly.
 * [AI coding tutorials in Chinese](https://aiworkflowtutorials.com/) — setup guides, introductions, and hands-on tutorials for Chinese-speaking developers using OpenAI Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other tools.
 * [NanoBanana for Photos: product-photo prompt guide](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos) — six copyable prompt templates for product images, a downloadable text pack, and an offline checklist for reviewing logos, packaging text, color, shape, and other details. Free to read and download without an account; image generation uses an external service with its own access limits and fees.
 * [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/) — a free 10-chapter guide to LLMs, hybrid retrieval for RAG, MCP agents, evaluation, and deployment. Includes Python 3.12 examples and Colab notebooks. Available in English and Simplified and Traditional Chinese.
-* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) — a free, MIT-licensed reference of 176 web animation techniques. Each has a live demo, a few plain settings, and a ready plain-words prompt to paste into an AI coding assistant. No sign-up required.
+* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) — a free, MIT-licensed guide to 176 web animation techniques. Each has a live demo and a prompt for AI coding assistants. Most demos have adjustable settings. No sign-up required.
 
 This list is updated regularly.
 
