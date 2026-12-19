@@ -237,6 +237,8 @@ A curated guide to using and building with AI, covering large language models (L
 	* [ClickHouse Loom](https://github.com/ClickHouse/loom) — a self-hosted memory server for teams using Claude Code, Codex, or Cursor. Loom links shared notes to code and flags outdated references after indexing changes. Code indexing and local semantic search work without API keys. AI summaries and answers require a separately configured language model. Free to self-host under Apache 2.0. [Documentation](https://loom.clickhouse.com/docs).
 	* [BlenderAPI](https://blenderapi.com/mcp) — a remote MCP server for rendering uploaded `.blend` files with Cycles on cloud GPUs.
 		* [Pricing](https://blenderapi.com/pricing) starts at $0.01 per frame for a 60-frame batch at 720p and 64 samples. Minimum top-up is $5. Failed runs are free.
+	* [Agnost AI](https://agnost.ai/) — an evals platform for AI agents in production. It reads OpenTelemetry traces, has an LLM judge check every conversation against patterns written in plain English, and turns failing conversations into eval datasets. Experiments run your agent against a dataset on your own machine or in CI, and its GitHub Action can check every pull request. The hosted [MCP server](https://docs.agnost.ai/agnost-mcp-server) lets Claude, Codex, and Cursor query your conversations and patterns. Closed source.
+		* The [free plan](https://agnost.ai/pricing/) includes 100,000 events and 10,000 eval runs per month. Pro costs $499/month.
 
 
 

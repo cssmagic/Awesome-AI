@@ -237,6 +237,8 @@
 	* [ClickHouse Loom](https://github.com/ClickHouse/loom)：供团队在 Claude Code、Codex、Cursor 等编程助手之间共享记忆的自托管服务器。Loom 将笔记与代码关联，更新索引后会标出失效或有变动的引用。代码索引和本地语义搜索无需 API 密钥，AI 摘要和问答需另行配置大语言模型。采用 Apache 2.0 许可，可免费自行部署。[文档](https://loom.clickhouse.com/docs)。
 	* [BlenderAPI](https://blenderapi.com/mcp)：编程智能体可通过远程 MCP 服务上传 `.blend` 文件，在云端 GPU 上用 Cycles 渲染。
 		* [渲染价格](https://blenderapi.com/pricing)每帧 1 美分起（批量渲染 60 帧、720p、64 次采样）。最低充值 5 美元，渲染失败不收费。
+	* [Agnost AI](https://agnost.ai/)：面向生产环境 AI 智能体的评测平台。它读取 OpenTelemetry 调用链，由 LLM 评审按自然语言写成的规则检查每一段对话，并把出错的对话整理成评测数据集。实验可在本机或 CI 中用数据集运行你的智能体，其 GitHub Action 可在每个拉取请求上执行检查。托管的 [MCP 服务器](https://docs.agnost.ai/agnost-mcp-server)让 Claude、Codex 和 Cursor 可以查询对话和规则。闭源。
+		* [免费版](https://agnost.ai/pricing/)每月含 10 万个事件和 1 万次评测运行。Pro 版每月 499 美元。
 
 
 
