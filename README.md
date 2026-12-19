@@ -574,6 +574,7 @@ This list is updated regularly.
 * [AI coding tutorials in Chinese](https://aiworkflowtutorials.com/) — setup guides, introductions, and hands-on tutorials for Chinese-speaking developers using OpenAI Codex, Claude Code, Cursor, GitHub Copilot, Gemini CLI, and other tools.
 * [NanoBanana for Photos: product-photo prompt guide](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos) — six copyable prompt templates for product images, a downloadable text pack, and an offline checklist for reviewing logos, packaging text, color, shape, and other details. Free to read and download without an account; image generation uses an external service with its own access limits and fees.
 * [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/) — a free 10-chapter guide to LLMs, hybrid retrieval for RAG, MCP agents, evaluation, and deployment. Includes Python 3.12 examples and Colab notebooks. Available in English and Simplified and Traditional Chinese.
+* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) — a free, MIT-licensed reference of 176 web animation techniques. Each has a live demo, a few plain settings, and a ready plain-words prompt to paste into an AI coding assistant. No sign-up required.
 
 This list is updated regularly.
 

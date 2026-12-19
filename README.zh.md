@@ -574,6 +574,7 @@
 * [AI 编程教程中文版](https://aiworkflowtutorials.com/)：面向中文开发者的 AI 编程教程站，覆盖 OpenAI Codex、Claude Code、Cursor、GitHub Copilot、Gemini CLI 等工具的入门、配置和实战教程。
 * [NanoBanana 商品图提示词与核对表](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos)：六个可复制的商品图提示词，附可下载文本包和离线核对表，用于检查 logo、包装文字、颜色、形状等细节。资料可免登录免费阅读下载；图片需在外部服务生成，账号限制和费用另计。
 * [AI 工程师实战指南](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)：免费在线教程，共 10 章，涵盖大模型原理、混合检索 RAG、MCP 智能体、评测和部署。提供 Python 3.12 示例和 Colab 练习，有简中、繁中和英文版。
+* [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源（MIT 许可）的网页动画参考站，收录 176 种网页动画技巧。每种都配有在线演示和几项简单设置，并附一段可直接粘贴给 AI 编程助手的提示词。无需注册，网站为英文。
 
 （持续更新中……）
 
