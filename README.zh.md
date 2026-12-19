@@ -58,6 +58,7 @@
 * 官网：https://www.deepseek.com/
 * API 文档：https://api-docs.deepseek.com/zh-cn/
 	* 图像理解：https://api-docs.deepseek.com/zh-cn/guides/vision/
+	* [应用 API](https://api-docs.deepseek.com/zh-cn/news/news261113/)：Flash 可在服务端联网搜索、读取网页链接，并解析 PDF 和 Office 文档。
 	* 定价：https://api-docs.deepseek.com/zh-cn/quick_start/pricing/
 * Web 产品：https://chat.deepseek.com/
 
@@ -161,7 +162,7 @@
 
 ### Cursor
 
-* 简介：基于 VS Code 的 AI 代码编辑器，提供代码补全、预测下一步操作、代码库问答和多文件修改等功能。另提供云端 Agent，可订阅 PR、Slack 等事件或运行定时任务，持续跟进代码修改与 CI。
+* 简介：基于 VS Code 的 AI 代码编辑器，提供代码补全、预测下一步操作、代码库问答和多文件修改等功能。另提供云端 Agent，可订阅 PR、Slack 等事件或运行定时任务，持续跟进代码修改与 CI。开启[团队协作](https://cursor.com/changelog/multiplayer-slack)后，团队成员可在 Slack、Microsoft Teams 或 GitHub PR 中为同一个 Agent 补充信息、调整任务。
 * 官网：https://cursor.com/
 * 定价：https://cursor.com/pricing
 	* 免费版：有使用额度限制。
@@ -330,6 +331,7 @@
 * [Stable Zero123](https://stability.ai/stable-3d)：单张图片生成高质量 3D 物体。Stability AI 开源模型，可整合到 ComfyUI 工作流。
 * [DreamGaussian](https://dreamgaussian.github.io/)：Generative Gaussian Splatting for Efficient 3D Content Creation。开源项目。
 * [Tripo AI](https://www.tripo3d.ai/)：通过文本或图片生成高质量 3D 模型，可下载。有免费配额。
+* [Runway Agent](https://app.runwayml.com/)：付费用户可用产品照片、草图或文字生成 3D 模型，下载后用于游戏开发或 3D 打印。
 * [Genie](https://lumalabs.ai/genie)：Luma AI 出品的一款通过文本生成 3D 模型的 AI 工具。目前依托 Discord 提供服务。
 * [Luma AI](https://lumalabs.ai/dashboard/captures)：通过视频来重建 3D 场景。你只需要有一台手持拍摄设备，按要求对物体进行 360°旋转拍摄。有网页版和 iOS App。
 * [3D-Agent](https://3d-agent.com/blender-ai)：Blender 桌面 AI Agent，用自然语言在当前场景中建模、制作材质、布置灯光、生成动画和渲染，也可对已有模型做重拓扑。支持 macOS 和 Windows，需 Blender 4.2 或更高版本。付费订阅，无免费试用。
@@ -375,6 +377,7 @@
 ### 音乐歌曲创作
 
 * [Suno](https://suno.com/)：AI 根据你的要求生成歌曲（作词、作曲、演唱）。
+* [Runway](https://app.runwayml.com/)：付费用户可用 ACE Music 1.0 生成音乐，再一键转成和弦谱、乐谱或 MIDI 文件。
 * [天工 AI 音乐](https://www.tiangong.cn/music)：根据歌名、歌词、参考音频创作音乐，可由 AI 帮写歌词。
 * [Tera Studio](https://terastudio.co/zh-hans/)：AI 歌声克隆与翻唱工具，用约 1～2 分钟的歌声样本训练个人音色，再将已有歌曲的人声转换为该音色。新账号可免费获得 2 次站内完整歌曲试听，每首最长 4 分钟，无需绑卡；下载需付费。
 * [BeatMusic](https://beatmusic.ai/)：AI 音乐生成工具，可根据文字描述或歌词生成带人声的歌曲，也支持纯音乐生成、歌曲续写与翻唱。可免费试用，持续使用按积分付费。
@@ -438,6 +441,8 @@
 	* [Manus](https://manus.im/)：通用 AI Agent，可在云端执行研究、数据分析、网站开发和文档制作，也提供桌面、移动端及自动化功能。2025 年 3 月因自主执行复杂任务的演示走红，是推动通用 Agent 出圈的代表产品。[Manus 2.0](https://manus.im/blog/introducing-manus-2-0)进一步整合文档、表格、幻灯片、网站和视频工作区；服务额度与云端资源按套餐计费。
 	* [CareerBoom](https://careerboom.ai/)：按技能匹配职位，针对岗位调整简历和求职信，并跟踪申请进度。可通过托管的 MCP 服务（`https://mcp.careerboom.ai`）接入 AI 助手。免费版每月最多可添加 10 个职位到跟踪列表。付费 [Autopilot 套餐](https://careerboom.ai/en/us/pricing)可按设定的偏好寻找职位并自动投递。
 	* [Genspark](https://www.genspark.ai/)：以通用 Agent 为核心的 AI 工作空间，可进行研究、生成幻灯片与表格，并连接外部工具执行任务。2025 年 Super Agent 以“一句话交办完整任务”和代打电话等演示受到关注，见[产品与应用案例](https://www.genspark.ai/blog/genspark-less-control-more-tools)。另提供 [Genspark Claw](https://www.genspark.ai/genspark-claw)，把常驻云端电脑、记忆和聊天渠道结合为个人助手。
+* 桌面应用：
+	* [Skydive](https://openai.com/index/meet-skydive/)：在 ChatGPT 桌面应用中用语音或文字提问，让它指出屏幕上的按钮，或授权它直接操作。支持 Windows 和 macOS 26 及以上版本，详见[套餐与地区限制](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。
 
 ### 综合平台
 
@@ -487,6 +492,7 @@
 ### 写作 / PPT 幻灯片
 
 * [Notion AI](https://www.notion.com/zh-cn/product/ai)：Notion 中的 AI 写作与工作助手，可起草文档、检索工作区信息，也可先建议修改，再由你逐项确认。AI 写作等核心功能包含在 Business 和 Enterprise 套餐中，Free 和 Plus 套餐提供限量试用；Custom Agents 等功能另行计费，详见[定价页](https://www.notion.com/zh-cn/pricing)。
+	* [Notion 速记员](https://www.notion.com/zh-cn/releases/2026-12-01)：转录会议，整理摘要和待办事项。关联日历后可自动开始记录。
 * [ChatGPT Space](https://chatgpt.com/features/space/)：把项目的页面和文件放在同一空间，团队可在同一份草稿上编辑、评论，也可让 ChatGPT 跟进资料变化来更新页面。适用于 Plus、Pro、Business 和 Enterprise 套餐。
 * [蛙蛙写作](https://www.wawawriter.com/)：国产写作模型，写长篇小说、视频脚本、论文等。免费试用 3000 字。
 * [ImagineYourBook](https://www.imagineyourbook.com/)：AI 写书工具，根据创意规划整本书结构并逐章起草小说、回忆录或非虚构作品，支持系列故事设定（story bible）保持多卷连贯，也能改写已有书稿，可导出 Word、EPUB。第一本 1 万字小书可免费写完，下载时开启 7 天试用（需绑定支付方式）。
@@ -524,6 +530,7 @@
 * [OpenAI File Search](https://developers.openai.com/api/docs/guides/tools-file-search)：Responses API 内置的托管文件检索工具。将文档上传到向量库后，模型可结合关键词和语义检索回答问题，适合给自己的应用接入产品手册或内部资料。
 * [Dify](https://docs.dify.ai/zh/home)：LLM 应用开发平台，支持各种大模型，提供 Prompt 编排、RAG、Agent 框架、工作流编排等功能。
 * [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md)：基于深度文档理解的开源 RAG 引擎，支持文档解析、带引用的检索问答与 Agentic RAG。可将文档或数据集编译成 Wiki、知识图谱、树形索引、思维导图等结构，适合构建知识库与研究助手。
+* [腾讯云 ADP](https://adp.tencent.com/)：腾讯云智能体开发平台。国内站公有云支持[知识库图片问答](https://adp.tencent.com/zh/blog/tencent-cloud-adp-4-2-6-release-notes)。导入文档时启用多模态解析，回答时就能附上相关原图，比如操作手册中的截图。
 * [MaxKB](https://github.com/1Panel-dev/MaxKB)：基于 LLM 大语言模型的知识库问答系统。开箱即用，支持快速嵌入到第三方业务系统。
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md)：开源的 LLM 调试框架，用一张 16 Problem Map 帮你系统排查大模型和 RAG 管线里的常见失效模式，附带实战教程和修复清单，适合开发者做 Debug 和压力测试。
 * [Knovum](https://github.com/madebyzan/knovum)：macOS 和 Windows 上的免费桌面知识库，采用 MIT 许可。按需下载模型后，可在本机转写录音、识别扫描件并检索资料。接入本地或云端模型后，还可生成能跳回原文的答案。使用云端模型时，相关上下文会发给所选服务商。
