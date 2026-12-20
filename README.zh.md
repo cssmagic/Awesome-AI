@@ -551,7 +551,6 @@
 * [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API)：非官方工具，可检查 Google 搜索的 AI 概览引用了哪些网页。通过 REST API 或 Apify 的 MCP 服务获取 JSON 格式的摘要和来源。需要 Apify 账号，每次运行和每条完成的查询都计费，免费套餐也会扣减额度。
 * [Hearl](https://hearl.org/)：自动收集 X、Reddit、Hacker News（以及 YouTube、应用商店评论、GitHub issue 和小红书、微博、知乎、B 站）上提到你产品的帖子，用 AI 判断是否相关、是否需要回复和紧急程度，并为每条对话指定负责人、截止时间和处理结果，不会自动公开发帖。可通过 CLI（`npx hearl`）、MCP server 和 agent skill 在 AI 工具里处理，[代码](https://github.com/io-oi-ai/hearl)以 MIT 协议开源。有免费版，新工作区可免卡试用 14 天 Team 版。
 
-
 ### 模型推理平台
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
