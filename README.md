@@ -525,6 +525,8 @@ This list is updated regularly.
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/) — read and copy existing YouTube captions for free without signing in. With a free account, download plain text (TXT) or timestamped subtitles (SRT or VTT). AI summaries and answers cost 1 credit each. Transcribing videos without captions costs 3 credits per minute. The $5 monthly plan includes 1,000 credits. The website, Chrome extension, REST API, and MCP server share a [credit balance](https://getyoutubetranscript.com/pricing).
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts) — an unofficial tool for fetching timestamped captions from YouTube videos and Shorts in bulk via REST or Apify’s MCP server. Returns JSON for analysis by language models. Requires an Apify account and charges per successful video.
 
+* [TheFaceRatio](https://thefaceratio.com/) — runs 478-point facial landmark geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser using WebAssembly, with zero photo uploads for local measurements and no account required. Supports 6 languages and provides an optional, separate opt-in cloud AI studio render.
+
 ### Custom Knowledge Bases and RAG
 
 > Retrieval-augmented generation (RAG) is a common way to give an LLM access to an external knowledge base.

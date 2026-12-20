@@ -525,6 +525,8 @@
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接即可免费查看和复制已有字幕，无需登录。注册免费账号后可下载纯文本（TXT）或带时间戳的字幕（SRT、VTT）。AI 总结和问答每次消耗 1 积分，无字幕视频按每分钟 3 积分转写。月付 5 美元含 1,000 积分。网页版、Chrome 扩展、REST API 和 MCP 服务器共用[积分](https://getyoutubetranscript.com/pricing)。
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可通过 REST API 或 Apify 的 MCP 服务批量获取 YouTube 视频和 Shorts 的带时间戳字幕，返回 JSON 数据供大模型分析。需要 Apify 账号，按成功获取字幕的视频数量计费。
 
+* [TheFaceRatio](https://thefaceratio.com/)：基于 WebAssembly 在浏览器本地运行 478 点人脸关键点几何、脸型分类、对称镜像与 12 季 OKLab 肤色分析，本地测量零上传照片且无需登录。支持 6 种语言，另提供可选且独立触发的云端 AI 工作室渲染功能。
+
 ### 定制知识库 / RAG
 
 > RAG：Retrieval-Augmented Generation，检索增强生成。是目前基于 LLM 实现 “外挂知识库” 的主流技术方案。
