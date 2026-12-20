@@ -500,6 +500,8 @@ This list is updated regularly.
 * [QuestionPunk](https://www.questionpunk.com/) — combine survey questions with voice or text interviews and ask follow-ups based on each response. Generate reports and cross-tabulations to compare groups. A free plan is available. Voice interviews and AI analysis use your allowance. Its MCP integration lets you create and publish surveys and view results in Claude or ChatGPT.
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/) — read and copy existing YouTube captions for free without signing in. With a free account, download plain text (TXT) or timestamped subtitles (SRT or VTT). AI summaries and answers cost 1 credit each. Transcribing videos without captions costs 3 credits per minute. The $5 monthly plan includes 1,000 credits. The website, Chrome extension, REST API, and MCP server share a [credit balance](https://getyoutubetranscript.com/pricing).
 
+* [TheFaceRatio](https://thefaceratio.com/) — runs 478-point facial landmark geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser using WebAssembly, with zero photo uploads for local measurements and no account required. Supports 6 languages and provides an optional, separate opt-in cloud AI studio render.
+
 ### Custom Knowledge Bases and RAG
 
 > Retrieval-augmented generation (RAG) is a common way to give an LLM access to an external knowledge base.
