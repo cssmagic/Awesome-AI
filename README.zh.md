@@ -443,6 +443,7 @@
 	* [Genspark](https://www.genspark.ai/)：以通用 Agent 为核心的 AI 工作空间，可进行研究、生成幻灯片与表格，并连接外部工具执行任务。2025 年 Super Agent 以“一句话交办完整任务”和代打电话等演示受到关注，见[产品与应用案例](https://www.genspark.ai/blog/genspark-less-control-more-tools)。另提供 [Genspark Claw](https://www.genspark.ai/genspark-claw)，把常驻云端电脑、记忆和聊天渠道结合为个人助手。
 * 桌面应用：
 	* [Skydive](https://openai.com/index/meet-skydive/)：在 ChatGPT 桌面应用中用语音或文字提问，让它指出屏幕上的按钮，或授权它直接操作。支持 Windows 和 macOS 26 及以上版本，详见[套餐与地区限制](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。
+	* [ReMynd](https://remyndai.com/)：记录屏幕内容并转写通话，默认保存在本机。可免费搜索记录，也可通过 MCP 让 Claude、Codex 等助手查询。支持 Windows 11 和运行 macOS 15 或更高版本的 Apple Silicon Mac。
 
 ### 综合平台
 
