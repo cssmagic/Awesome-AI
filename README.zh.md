@@ -283,6 +283,7 @@
 * [Rao Edits](https://raoedits.top/)：面向创作者的在线 AI 图像生成与参考图编辑平台，适用于社交媒体、营销视觉和产品概念图。
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat)：用文字描述或上传参考照片，生成毛绒玩偶风格的图片。需登录并消耗积分。[Starter 套餐](https://www.jellymate.ai/pricing)每月 9 美元，含 180 积分。该服务与 Jellycat 品牌无隶属关系。
 * [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
+* [EditTextImage](https://edittextimage.com/)：直接在成图上修改、替换、去模糊、翻译或消除文字，并匹配原有字体、颜色与光影。另含纯浏览器本地 HTML5 Canvas 工具（模糊、马赛克、加字），零服务器上传且支持离线运行。覆盖网页、Chrome 扩展、iOS 与 Android；Google 登录后首次 AI 改字免费无水印，后续按[积分包方案](https://edittextimage.com/pricing)（14.90 美元起，不过期、不设订阅）按需购买。
 
 ### AI 视频生成
 
