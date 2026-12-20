@@ -113,7 +113,7 @@
 	* [Hume AI](https://www.hume.ai/)：能识别语音情绪的 AI 模型，提供 API。提供了一个 [在线演示](https://demo.hume.ai/)，可以与 AI 机器人语音对话。
 * [Artificial Analysis](https://artificialanalysis.ai/)：大模型性能多维度测评排行榜。
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
-* [LLM Cost](https://llmcost.tech/)：免费的大模型 API 价格计算与对比工具，覆盖 12 家服务商的 100 多个模型。可按 token 用量估算费用并对比模型，每个价格都链接到服务商官方定价页面。无需注册。数据也以 [JSON 文件](https://llmcost.tech/prices.json)形式提供，采用 CC BY 4.0 许可。
+* [LLM Cost](https://llmcost.tech/)：输入每次请求的输入和输出 Token 数以及每天的请求次数，即可估算并比较 100 多个模型的单次和每月 API 费用。免费免注册。[价格数据](https://llmcost.tech/prices.json)以 JSON 格式提供，采用 CC BY 4.0 许可。
 * [Mode VC LLM Inference Cost Calculator](https://modevc.com/tools/llm-inference-calculator)：根据请求量和输入、输出 token 数估算每月模型开支与单用户成本。可调整提示词缓存命中比例，或将部分请求分给低价模型，比较不同方案。毛利率估算仅从收入中扣除模型费用。浏览器端免费使用，无需账号或 API Key。
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
 * [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
