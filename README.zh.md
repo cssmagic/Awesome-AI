@@ -470,6 +470,7 @@
 
 * [World Models Atlas](https://worldmodelsatlas.site/)：世界模型论文、项目与数据集的公开资料目录，附原始来源链接。可免费浏览，无需账号；复用前需核对各来源的版本、基准划分和许可。
 * [SkillHubs](https://skillhubs.cc/zh)：中英双语智能体技能目录，可按职业或任务免费浏览。支持按次付费下载，订阅 Pro 后可不限次数下载。
+* [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)：精选独立开发的 AI 初创产品目录，仅收录自举、种子前及天使轮独立 AI 产品。可免费浏览并通过 GitHub Pull Request 提交收录。
 
 ### 图像处理 / 图形设计 / UI 设计
 
