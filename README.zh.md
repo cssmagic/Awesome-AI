@@ -283,7 +283,6 @@
 * [Rao Edits](https://raoedits.top/)：面向创作者的在线 AI 图像生成与参考图编辑平台，适用于社交媒体、营销视觉和产品概念图。
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat)：用文字描述或上传参考照片，生成毛绒玩偶风格的图片。需登录并消耗积分。[Starter 套餐](https://www.jellymate.ai/pricing)每月 9 美元，含 180 积分。该服务与 Jellycat 品牌无隶属关系。
 * [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
-* [EditTextImage](https://edittextimage.com/)：直接在成图上修改、替换、去模糊、翻译或消除文字，并匹配原有字体、颜色与光影。另含纯浏览器本地 HTML5 Canvas 工具（模糊、马赛克、加字），零服务器上传且支持离线运行。覆盖网页、Chrome 扩展、iOS 与 Android；Google 登录后首次 AI 改字免费无水印，后续按[积分包方案](https://edittextimage.com/pricing)（14.90 美元起，不过期、不设订阅）按需购买。
 
 ### AI 视频生成
 
@@ -479,6 +478,7 @@
 * [CoverNice](https://covernice.com/)：面向亚马逊 KDP 的 AI 封面设计工具，根据书名和简介生成多个可编辑的封面方向，按开本、页数和纸张自动计算书脊宽度，可导出 300 dpi 全包平装封面 PDF（含出血与安全区）与 1600×2560 电子书封面。只做封面，不做内页与 EPUB；书脊计算器免注册。AI 生成消耗积分，未充值账号导出 AI 底图会带水印。
 * [Magnific AI](https://magnific.ai/)：图片放大，增强细节。
 * [igly.ai](https://igly.ai)：在线 AI 图片编辑平台，支持去背景、局部重绘、高清放大、生成式填充等功能，适合快速处理商品图、设计素材和社媒图片。
+* [EditTextImage](https://edittextimage.com/)：替换、翻译或移除图片中的文字，尽量保留原有风格。AI 编辑会将图片上传至第三方服务，模糊和马赛克工具在浏览器本地运行。用 Google 账号登录可获 1 个免费积分，[积分包](https://edittextimage.com/pricing) 14.90 美元起。
 * [Photoroom](https://www.photoroom.com/zh)：在线 AI 图片处理工具。免费用户可使用抠图、擦除、照片优化功能。
 * [Enhance.Place](https://enhance.place/)：AI 图片与视频增强工具。网页版可免费放大单张 JPG、PNG 或 WebP 图片，无需登录，图片会上传到服务器处理。输入不可超过 6 MB 和 800 万像素，支持 2 倍放大；输入在不超过 200 万像素时可选 4 倍放大。另有 Windows 10/11 应用，用本地显卡对照片和视频进行放大、降噪和修复，支持批量处理，导出结果需订阅。
 * [AI Photo Enhancer](https://enhancephoto.org/)：可锐化模糊的人像和商品照片，也可为暗光照片降噪。快速增强在浏览器本地运行，可免费无水印导出。标准 AI 增强每张消耗 2 积分，免注册赠送 2 个初始积分，免费导出带水印。如需放大到 2K 或 4K，可用站内的[图片放大工具](https://enhancephoto.org/image-upscaler)。
