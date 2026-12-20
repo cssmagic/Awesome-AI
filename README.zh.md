@@ -225,6 +225,7 @@
 	* [deed.page](https://deed.page)：面向 AI 编程 Agent 的静态网站托管服务，通过 HTTP API、MCP 或 [Agent Skill](https://github.com/f-o-x11/deed-page-skill) 发布 HTML 页面或静态文件夹，无需注册账号，生成的公开链接默认无到期时间。单次发布请求上限为 4 MB，较大站点需分步上传，详见[文档](https://deed.page/docs)。
 		* 定价：有额度限制的免费套餐及付费订阅。
 	* [BrewPage](https://brewpage.app)：可通过 HTTP API、[MCP](https://brewpage.app/integrations) 或[智能体技能](https://github.com/kochetkov-ma/brewpage-publish-plugins)免费发布临时网页、Markdown 文档或文件。无需注册，可设置页面保留时长，到期自动删除。
+	* [Lidnight](https://lidnight.app/en/?from=sad-c-awcss)：面向 Claude Code、Codex、Gemini CLI 等 AI 编程代理的原生 macOS 菜单栏工具。实时追踪活跃会话、本地 Token 与 5 小时／每周额度，仅在代理运行时保持 Apple Silicon MacBook 合盖不休眠（内置电量与温度保护），并可通过端到端加密通道将权限审批推送至手机。Apple 公证、支持 macOS 13+、无需账号。闭源；开盖监控免费，Pro 为一次性买断（$9.99 单台／$14.99 三台，提供 7 天／5 次合盖免费试用）。
 	* [agent-qa](https://github.com/vostride/agent-qa)：用自然语言测试网页、Android 和 iOS 应用的 QA Agent，保留运行证据，并通过 memidex 记忆引擎保存和复用已验证的测试经验。提供 CLI、可视化面板、MCP 和 Agent Skills。源码可见，采用限制竞争性用途的 FSL-1.1-ALv2；许可允许的用途无需软件费用，模型及外部浏览器／设备服务费用另计。
 	* [npmscan](https://github.com/salemalem/npmscan-mcp-plugin)：npm 依赖安全检查的 MCP 服务器与 Claude Code 插件，让 AI 编程 Agent 在推荐、安装或升级 npm 包之前，先检查恶意包、已知漏洞（OSV、GitHub Security Advisories、NVD）、仿冒包名、维护者变更、安装脚本和发布来源证明，也可审计整个 package.json / lockfile。远程 MCP 地址为 `https://npmscan.com/api/mcp`，只读、免费，无需注册或 API Key，每个 IP 限速 30 次／分钟。插件和 Skills 为 MIT 开源，服务端不开源；查询的包名和依赖清单会发送到 npmscan.com。
 	* [Bello](https://github.com/Makson179/Bello)：命令行 AI 编程 Agent 协作工具，可按需启用运行监督、完成评审和对抗测试，各角色单独配置模型。可选用本地日志精简模型减少工具输出。支持接入 Codex、Claude Code 订阅或模型 API。MIT 开源，软件免费，模型与订阅费用另计。
