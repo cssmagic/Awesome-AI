@@ -551,7 +551,6 @@ This list is updated regularly.
 * [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) — an unofficial tool for checking which pages Google cites in AI Overviews. Retrieve summaries and sources as JSON via REST or Apify’s MCP server. Requires an Apify account. Each run and each completed query count toward usage, even on the free plan.
 * [Hearl](https://hearl.org/) — collects posts about your product from X, Reddit and Hacker News (plus YouTube, app store reviews, GitHub issues and Chinese platforms), uses AI to judge relevance, need for a reply and urgency, and gives each conversation an owner, a due date and an outcome. It never posts publicly. Teams can work the inbox from AI tools through a CLI (`npx hearl`), an MCP server and an agent skill; the [code](https://github.com/io-oi-ai/hearl) is MIT-licensed. Free plan available; new workspaces get a 14-day Team trial without a card.
 
-
 ### Model Inference Platforms
 
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
