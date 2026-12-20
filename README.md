@@ -58,6 +58,7 @@ A curated guide to using and building with AI, covering large language models (L
 * Website: https://www.deepseek.com/
 * API documentation: https://api-docs.deepseek.com/zh-cn/
 	* Vision guide: https://api-docs.deepseek.com/zh-cn/guides/vision/
+	* [Application API](https://api-docs.deepseek.com/zh-cn/news/news261113/) — Flash can search the web, read linked pages, and parse PDF and Office files on the server.
 	* Pricing: https://api-docs.deepseek.com/zh-cn/quick_start/pricing/
 * Web app: https://chat.deepseek.com/
 
@@ -161,7 +162,7 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### Cursor
 
-* An AI code editor built on VS Code, with code completion, next-action prediction, codebase Q&A, and multi-file edits. Its cloud agents can respond to pull request or Slack events and run on a schedule to follow up on code changes and CI.
+* An AI code editor built on VS Code, with code completion, next-action prediction, codebase Q&A, and multi-file edits. Its cloud agents can respond to pull request or Slack events and run on a schedule to follow up on code changes and CI. With [shared follow-ups](https://cursor.com/changelog/multiplayer-slack) enabled, teammates can add context or redirect the same agent from Slack, Microsoft Teams, or a GitHub pull request.
 * Website: https://cursor.com/
 * Pricing: https://cursor.com/pricing
 	* The free plan has usage limits.
@@ -330,6 +331,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Stable Zero123](https://stability.ai/stable-3d) — Stability AI’s open-source model generates high-quality 3D objects from a single image and integrates into ComfyUI workflows.
 * [DreamGaussian](https://dreamgaussian.github.io/) — an open-source project that uses generative Gaussian splatting for efficient 3D content creation.
 * [Tripo AI](https://www.tripo3d.ai/) — generate downloadable, high-quality 3D models from text or images. Includes a free allowance.
+* [Runway Agent](https://app.runwayml.com/) — turn a product photo, sketch, or text prompt into a downloadable 3D model for games or 3D printing. Requires a paid plan.
 * [Genie](https://lumalabs.ai/genie) — Luma AI’s text-to-3D tool, available through Discord.
 * [Luma AI](https://lumalabs.ai/dashboard/captures) — reconstruct a 3D scene from video. Follow the capture instructions and film all the way around an object with a handheld device. Available on the web and iOS.
 * [3D-Agent](https://3d-agent.com/blender-ai) — a desktop agent for Blender that models objects, creates materials, sets up lighting, animates, and renders in the current scene from natural-language instructions. It can also retopologize existing meshes. Requires Blender 4.2 or later on macOS or Windows. Paid subscription with no free trial.
@@ -375,6 +377,7 @@ A curated guide to using and building with AI, covering large language models (L
 ### Music and Songwriting
 
 * [Suno](https://suno.com/) — describe the song you want and Suno writes the lyrics, composes the music, and generates the vocals.
+* [Runway](https://app.runwayml.com/) — generate music with ACE Music 1.0, then transcribe it into chord charts, sheet music, or MIDI files. Requires a paid plan.
 * [Tiangong AI Music (SkyMusic)](https://www.tiangong.cn/music) — create music from a title, lyrics, or reference audio. The AI can also help write lyrics.
 * [Tera Studio](https://terastudio.co/zh-hans/) — clone a singing voice and use it for covers. Train a voice on about one to two minutes of singing, then convert an existing song’s vocals to that voice. New accounts get two free full-song previews on the site, up to four minutes each, without a payment card. Downloads cost extra.
 * [BeatMusic](https://beatmusic.ai/) — generate songs with vocals from a description or lyrics, create instrumentals, extend songs, or make covers. A free trial is available. Continued use is billed in credits.
@@ -438,6 +441,8 @@ This list is updated regularly.
 	* [Manus](https://manus.im/) — a general-purpose cloud agent for research, data analysis, website development, and document creation, with desktop, mobile, and automation features. Its March 2025 demos of an agent carrying out complex tasks on its own brought general-purpose agents to a wider audience. [Manus 2.0](https://manus.im/blog/introducing-manus-2-0) brings documents, spreadsheets, slides, websites, and video into one workspace. Service allowances and cloud resources are billed by plan.
 	* [CareerBoom](https://careerboom.ai/) — match jobs to your skills, tailor resumes and cover letters, and track applications. Its hosted MCP server (`https://mcp.careerboom.ai`) connects these tools to AI assistants. The free plan lets you add up to 10 jobs to the tracker per month. The paid [Autopilot plan](https://careerboom.ai/en/us/pricing) can find and apply to jobs on your behalf using your preferences.
 	* [Genspark](https://www.genspark.ai/) — an AI workspace built around a general-purpose agent for research, slides, spreadsheets, and tasks that use external tools. Its 2025 Super Agent demos attracted attention for completing a task from a single instruction and making calls on the user’s behalf. [Product examples](https://www.genspark.ai/blog/genspark-less-control-more-tools). [Genspark Claw](https://www.genspark.ai/genspark-claw) combines an always-on cloud computer, memory, and chat channels into a personal assistant.
+* Desktop apps
+	* [Skydive](https://openai.com/index/meet-skydive/) — ask by voice or text in the ChatGPT desktop app. Skydive can point out a control on your screen or use it for you with your permission. Available on Windows and macOS 26 or later, subject to [plan and regional restrictions](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows).
 
 ### Platforms and Directories
 
@@ -487,6 +492,7 @@ This list is updated regularly.
 ### Writing and Presentations
 
 * [Notion AI](https://www.notion.com/zh-cn/product/ai) — draft documents, search your workspace, and review proposed edits one at a time in Notion. Business and Enterprise include core features such as AI writing. Free and Plus offer a limited trial. Features such as Custom Agents are billed separately. [Plan details](https://www.notion.com/zh-cn/pricing).
+	* [Notion Notetaker](https://www.notion.com/releases/2026-12-01) — transcribe meetings and generate summaries with action items. Connect your calendar to start taking notes automatically.
 * [ChatGPT Space](https://chatgpt.com/features/space/) — keep project pages and files together. Teammates can edit and comment on the same draft and ask ChatGPT to update pages as sources change. Available on Plus, Pro, Business, and Enterprise.
 * [Wawa Writer](https://www.wawawriter.com/) — a writing model from China for novels, video scripts, academic papers, and more. The free trial includes 3,000 Chinese characters.
 * [ImagineYourBook](https://www.imagineyourbook.com/) — turn an idea into an outline and chapter drafts for a novel, memoir, or nonfiction book. A story bible keeps details consistent across a series. You can also revise an existing manuscript and export to Word or EPUB. Write your first 10,000-word book for free. Downloading starts a seven-day trial and requires a payment method.
@@ -524,6 +530,7 @@ This list is updated regularly.
 * [OpenAI File Search](https://developers.openai.com/api/docs/guides/tools-file-search) — a hosted retrieval tool in the Responses API. Upload documents to a vector store so the model can use keyword and semantic search to answer questions from product manuals or internal materials in your app.
 * [Dify](https://docs.dify.ai/zh/home) — build LLM applications with a range of models, prompt orchestration, RAG, an agent framework, and workflow orchestration.
 * [RAGFlow](https://github.com/infiniflow/ragflow/blob/main/README_zh.md) — an open-source RAG engine for document parsing, retrieval-based Q&A with citations, and agentic RAG. Compile documents or datasets into wikis, knowledge graphs, tree indexes, or mind maps for knowledge bases and research assistants.
+* [Tencent Cloud ADP](https://adp.tencent.com/) — build agents that answer questions using your documents. On the Chinese public cloud, enable [multimodal parsing](https://adp.tencent.com/zh/blog/tencent-cloud-adp-4-2-6-release-notes) during import so answers can include original images, such as screenshots from a manual.
 * [MaxKB](https://github.com/1Panel-dev/MaxKB) — a ready-to-use LLM question-answering system for knowledge bases that you can embed in an existing business application.
 * [WFGY 16 Problem Map](https://github.com/onestardao/WFGY/blob/main/ProblemMap/README.md) — an open-source LLM debugging framework with a map of 16 common failure modes in LLMs and RAG pipelines. Includes hands-on tutorials and remediation checklists for debugging and stress testing.
 * [Knovum](https://github.com/madebyzan/knovum) — a free, MIT-licensed knowledge base for macOS and Windows. Search documents, scans, and recordings locally once the OCR, transcription, and search models have downloaded. For answers with links to source passages, connect a local model or a cloud provider. Cloud requests send the relevant context to that provider.
