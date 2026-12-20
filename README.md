@@ -581,6 +581,7 @@ This list is updated regularly.
 * [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — a free browser tool that turns ERP workflows and spending limits into a permissions matrix and a policy prompt for AI agents. No sign-up or ERP connection required.
 * [QuorumProof](https://quorumproof.com/docs/) — a free, read-only [MCP server](https://quorumproof.com/mcp) for checking DNS settings, comparing rounding in .NET and SQL, and looking up database support dates. No API key required. An [open-source verifier](https://github.com/Quorum-Proof/quorumproof-verify) checks signed results offline.
 * [The Face Report](https://thefacereport.com/tools/face-shape) — check your face shape and proportions for free in your browser. No account required, and the photo stays on your device. A full styling report costs a one-time fee. Also offers a read-only [MCP server](https://thefacereport.com/plugin) and [aggregate facial measurements](https://github.com/TaroSchenker/facial-measurement-norms) under CC BY 4.0.
+* [Points & Stays](https://pointsandstays.com/) — verified fine-print audits for resorts, tourist taxes, airline bag/delay rules, and credit card transfer bonuses, with a free [True-Cost Calculator](https://pointsandstays.com/calculator/), a keyless read-only [MCP server](https://pointsandstays-mcp.team-f86.workers.dev/mcp) ([MIT source](https://github.com/DPWonder/pointsandstays-mcp)), and [open travel datasets](https://pointsandstays.com/data/) under CC BY 4.0.
 
 ### Tutorials
 

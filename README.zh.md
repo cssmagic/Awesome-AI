@@ -581,6 +581,7 @@
 * [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/)：免费的浏览器工具，可根据财务团队的 ERP 业务流程和支出限额，生成 AI 智能体的权限矩阵和审批规则提示词。免注册，无需连接 ERP 系统。
 * [QuorumProof](https://quorumproof.com/docs/)：免费的只读 [MCP 服务](https://quorumproof.com/mcp)，可检查 DNS 配置、比较 .NET 和 SQL 的舍入结果、查询数据库版本的支持截止日期。无需 API 密钥，可用[开源工具](https://github.com/Quorum-Proof/quorumproof-verify)离线验证结果的签名。
 * [The Face Report](https://thefacereport.com/tools/face-shape)：免费检测脸型和面部比例，无需注册，照片仅在浏览器本地处理。完整造型报告需一次性付费。另提供只读 [MCP 服务](https://thefacereport.com/plugin)和按 CC BY 4.0 授权的[面部测量统计数据](https://github.com/TaroSchenker/facial-measurement-norms)。
+* [Points & Stays](https://pointsandstays.com/)：核验度假村隐性费用、旅游税、航司行李与延误规则及信用卡积分转点奖励的细则审计站，提供免费的[真实总价计算器](https://pointsandstays.com/calculator/)、免鉴权只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)（[MIT 源码](https://github.com/DPWonder/pointsandstays-mcp)）以及按 CC BY 4.0 开放的[旅行数据集](https://pointsandstays.com/data/)。
 
 ### 教程
 
