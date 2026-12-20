@@ -524,6 +524,7 @@ This list is updated regularly.
 * [QuestionPunk](https://www.questionpunk.com/) — combine survey questions with voice or text interviews and ask follow-ups based on each response. Generate reports and cross-tabulations to compare groups. A free plan is available. Voice interviews and AI analysis use your allowance. Its MCP integration lets you create and publish surveys and view results in Claude or ChatGPT.
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/) — read and copy existing YouTube captions for free without signing in. With a free account, download plain text (TXT) or timestamped subtitles (SRT or VTT). AI summaries and answers cost 1 credit each. Transcribing videos without captions costs 3 credits per minute. The $5 monthly plan includes 1,000 credits. The website, Chrome extension, REST API, and MCP server share a [credit balance](https://getyoutubetranscript.com/pricing).
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts) — an unofficial tool for fetching timestamped captions from YouTube videos and Shorts in bulk via REST or Apify’s MCP server. Returns JSON for analysis by language models. Requires an Apify account and charges per successful video.
+* [TranscriptFetch](https://transcriptfetch.com/) - get transcripts of YouTube, TikTok, and Instagram videos with timestamps through an API or a hosted MCP server. Videos without captions are transcribed from the audio. New accounts get 50 free credits, and failed requests cost nothing.
 
 ### Custom Knowledge Bases and RAG
 
