@@ -443,6 +443,7 @@ This list is updated regularly.
 	* [Genspark](https://www.genspark.ai/) — an AI workspace built around a general-purpose agent for research, slides, spreadsheets, and tasks that use external tools. Its 2025 Super Agent demos attracted attention for completing a task from a single instruction and making calls on the user’s behalf. [Product examples](https://www.genspark.ai/blog/genspark-less-control-more-tools). [Genspark Claw](https://www.genspark.ai/genspark-claw) combines an always-on cloud computer, memory, and chat channels into a personal assistant.
 * Desktop apps
 	* [Skydive](https://openai.com/index/meet-skydive/) — ask by voice or text in the ChatGPT desktop app. Skydive can point out a control on your screen or use it for you with your permission. Available on Windows and macOS 26 or later, subject to [plan and regional restrictions](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows).
+	* [ReMynd](https://remyndai.com) — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### Platforms and Directories
 
