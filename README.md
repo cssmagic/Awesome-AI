@@ -283,6 +283,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Rao Edits](https://raoedits.top/) — an online platform for generating images and editing reference images for social posts, marketing visuals, and product concepts.
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — generate a digital plush-style image from a prompt or an uploaded reference photo. Sign in to use generation credits. The [Starter plan](https://www.jellymate.ai/pricing) includes 180 credits for $9/month. Independent of Jellycat.
 * [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
+* [EditTextImage](https://edittextimage.com/) — edit, replace, unblur, translate, or remove text inside existing images while matching the original font, color, and lighting. Browser-local HTML5 Canvas utilities (blur, pixelate, and add text) run offline with zero server uploads. Available on Web, Chrome extension, iOS, and Android; first AI edit is free after Google sign-in, followed by non-expiring [credit packs](https://edittextimage.com/pricing) starting at $14.90.
 
 ### AI Video Generation
 
