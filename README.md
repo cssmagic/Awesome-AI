@@ -525,8 +525,6 @@ This list is updated regularly.
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/) — read and copy existing YouTube captions for free without signing in. With a free account, download plain text (TXT) or timestamped subtitles (SRT or VTT). AI summaries and answers cost 1 credit each. Transcribing videos without captions costs 3 credits per minute. The $5 monthly plan includes 1,000 credits. The website, Chrome extension, REST API, and MCP server share a [credit balance](https://getyoutubetranscript.com/pricing).
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts) — an unofficial tool for fetching timestamped captions from YouTube videos and Shorts in bulk via REST or Apify’s MCP server. Returns JSON for analysis by language models. Requires an Apify account and charges per successful video.
 
-* [TheFaceRatio](https://thefaceratio.com/) — runs 478-point facial landmark geometry, face-shape classification, symmetry mirror, and 12-season OKLab color analysis locally in the browser using WebAssembly, with zero photo uploads for local measurements and no account required. Supports 6 languages and provides an optional, separate opt-in cloud AI studio render.
-
 ### Custom Knowledge Bases and RAG
 
 > Retrieval-augmented generation (RAG) is a common way to give an LLM access to an external knowledge base.
@@ -583,7 +581,8 @@ This list is updated regularly.
 * [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — a free browser tool that turns ERP workflows and spending limits into a permissions matrix and a policy prompt for AI agents. No sign-up or ERP connection required.
 * [QuorumProof](https://quorumproof.com/docs/) — a free, read-only [MCP server](https://quorumproof.com/mcp) for checking DNS settings, comparing rounding in .NET and SQL, and looking up database support dates. No API key required. An [open-source verifier](https://github.com/Quorum-Proof/quorumproof-verify) checks signed results offline.
 * [The Face Report](https://thefacereport.com/tools/face-shape) — check your face shape and proportions for free in your browser. No account required, and the photo stays on your device. A full styling report costs a one-time fee. Also offers a read-only [MCP server](https://thefacereport.com/plugin) and [aggregate facial measurements](https://github.com/TaroSchenker/facial-measurement-norms) under CC BY 4.0.
-* [Points & Stays](https://pointsandstays.com/) — verified fine-print audits for resorts, tourist taxes, airline bag/delay rules, and credit card transfer bonuses, with a free [True-Cost Calculator](https://pointsandstays.com/calculator/), a keyless read-only [MCP server](https://pointsandstays-mcp.team-f86.workers.dev/mcp) ([MIT source](https://github.com/DPWonder/pointsandstays-mcp)), and [open travel datasets](https://pointsandstays.com/data/) under CC BY 4.0.
+* [TheFaceRatio](https://thefaceratio.com/) — measure facial proportions using 478 landmarks and find your seasonal color palette for free in your browser. Your photo stays on your device during analysis. Optional AI rendering runs in the cloud.
+* [Points & Stays](https://pointsandstays.com/) — a read-only [MCP server](https://pointsandstays-mcp.team-f86.workers.dev/mcp) lets AI assistants look up resort fees, tourist taxes, airline baggage fees and points transfer bonuses without an API key. Estimate the total cost of a resort stay with the [calculator](https://pointsandstays.com/calculator/). [Source code](https://github.com/DPWonder/pointsandstays-mcp) (MIT) and [travel datasets](https://pointsandstays.com/data/) (CC BY 4.0).
 
 ### Tutorials
 
