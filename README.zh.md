@@ -496,7 +496,7 @@
 * [FrameSprite](https://cn.framesprite.com/)：从一张 2D 游戏角色图生成行走、奔跑、跳跃等动作，可导出透明 PNG 序列帧、GIF 动图或供游戏引擎使用的精灵图集。新账号获赠 30 积分，无需绑卡，生成费用随分辨率而异。
 * [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)：免费的桌面设计工具，可在 macOS、Windows 和 Linux 上读写本地 `.fig` 文件。可通过命令行或本地 MCP 服务接入自己的编程智能体。源码按 PolyForm Shield 许可公开。
 * [Unblur Image](https://unblurimage.io/zh)：上传模糊照片，用 AI 提高清晰度。无需注册，每天可免费导出 1 张无水印的 1K 图片。[积分包](https://unblurimage.io/zh/pricing) 4.99 美元起，支持导出 2K 和 4K 图片，单次最多批量处理 10 张。另有[非 AI 锐化工具](https://unblurimage.io/zh/unblur-image-without-ai)，在浏览器本地运行，无需上传照片。
-* [Offline GIF Editor](https://offlinegifeditor.com/)：纯浏览器本地 GIF 编辑器，免注册、零上传即可裁剪、压缩（`gifsicle-wasm`）与导出 MP4/WebP/APNG，并提供本地边缘连通去背景与端侧神经网络抠图（U²-Net / ONNX），所有帧均在设备内处理。
+* [Offline GIF Editor](https://offlinegifeditor.com/)：免费在浏览器中裁剪、压缩 GIF 动图，无需注册或上传文件。可选用 AI 人像抠图，首次使用时下载 U²-Net 模型，在本地运行。支持导出 MP4、WebP 和 APNG。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
@@ -563,7 +563,7 @@
 * [IntentHound](https://getintenthound.com/)：分析 Facebook 群组、Reddit 和 X 上的帖子，按购买意向评分并推送潜在客户线索。AI 助手可通过 [MCP](https://getintenthound.com/mcp-guide) 查询结果。Growth 和 Scale 套餐还可起草回复供人工审核。每月 49 美元起，7 天免费试用需绑卡。
 * [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API)：非官方工具，可检查 Google 搜索的 AI 概览引用了哪些网页。通过 REST API 或 Apify 的 MCP 服务获取 JSON 格式的摘要和来源。需要 Apify 账号，每次运行和每条完成的查询都计费，免费套餐也会扣减额度。
 * [Hearl](https://hearl.org/)：追踪 X、Reddit 和 Hacker News 上提及产品的讨论，用 AI 判断是否需要回复并按紧急程度排序。团队可通过[开源命令行工具和 MCP 服务](https://github.com/io-oi-ai/hearl)分配跟进任务。新工作区可免绑卡[试用 Team 版 14 天](https://hearl.org/pricing)，含 3 个席位。
-* [ASOAPI](https://asoapi.dev/)：App Store 与 Google Play 市场情报服务，提供 REST API、[远程 MCP 服务器](https://asoapi.dev/mcp)及[开源 CLI](https://github.com/Weld00/open-aso)，用于发现新上线黑马应用、聚类 1–2 星差评痛点及评估 20 个商店区域的 ASO 关键词。注册赠送 100 免费额度（远程 MCP 免密钥每小时可预览 5 次），付费积分包 12 美元起（2,000 永久有效额度）。
+* [ASOAPI](https://asoapi.dev/)：发现排名上升的新应用，按问题归纳一星和二星差评，评估 App Store 优化关键词。可通过 REST API、[MCP](https://asoapi.dev/mcp) 或[开源命令行工具](https://github.com/Weld00/open-aso)查询 App Store 和 Google Play 数据。免密钥试用 MCP 时，每个 IP 地址每小时可调用 5 次。注册赠送 100 积分，积分包 12 美元起，含 2,000 积分，永久有效。
 
 ### 模型推理平台
 
