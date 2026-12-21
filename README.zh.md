@@ -491,6 +491,7 @@
 * [Reletter](https://aiedittextinimage.com/)：替换截图、菜单和商品图中的文字，支持 PNG、JPEG 和 WebP。标准模式在浏览器本地识别英文和简体中文，免注册即可免费编辑和预览带水印的效果图。遇到复杂纹理时，Pro 模式会上传选区及周边背景进行 AI 重绘。用 Google 账号登录后，可在标准模式下导出无水印 PNG（每张 5 积分），或使用 Pro 重绘（每次 10 积分，含下载）。[积分包](https://aiedittextinimage.com/#pricing) 4.99 美元起，含 100 积分。
 * [FrameSprite](https://cn.framesprite.com/)：从一张 2D 游戏角色图生成行走、奔跑、跳跃等动作，可导出透明 PNG 序列帧、GIF 动图或供游戏引擎使用的精灵图集。新账号获赠 30 积分，无需绑卡，生成费用随分辨率而异。
 * [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)：免费的桌面设计工具，可在 macOS、Windows 和 Linux 上读写本地 `.fig` 文件。可通过命令行或本地 MCP 服务接入自己的编程智能体。源码按 PolyForm Shield 许可公开。
+* [Unblur Image](https://unblurimage.io/zh)：修复手抖拖影或跑焦模糊照片并保留原片色彩。免注册每天可免费导出 1 张无水印 1K（约 150 万像素）AI 修复图（需上传至服务器处理），另提供纯浏览器本地运行、零上传的[非 AI 锐化工具](https://unblurimage.io/zh/unblur-image-without-ai)。[积分包](https://unblurimage.io/zh/pricing) 4.99 美元起，可解锁 2K/4K 超清（约 800 万像素）、最高 4096 像素保真模式及单次最多 10 张批量处理。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
