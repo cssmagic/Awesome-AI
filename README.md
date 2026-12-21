@@ -333,6 +333,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Stable Zero123](https://stability.ai/stable-3d) — Stability AI’s open-source model generates high-quality 3D objects from a single image and integrates into ComfyUI workflows.
 * [DreamGaussian](https://dreamgaussian.github.io/) — an open-source project that uses generative Gaussian splatting for efficient 3D content creation.
 * [Tripo AI](https://www.tripo3d.ai/) — generate downloadable, high-quality 3D models from text or images. Includes a free allowance.
+* [Seele AI](https://www.seeles.ai/3d-generator) — turn text or a reference image into a 3D game asset. Set a polygon budget and edit materials before export.
 * [Runway Agent](https://app.runwayml.com/) — turn a product photo, sketch, or text prompt into a downloadable 3D model for games or 3D printing. Requires a paid plan.
 * [Genie](https://lumalabs.ai/genie) — Luma AI’s text-to-3D tool, available through Discord.
 * [Luma AI](https://lumalabs.ai/dashboard/captures) — reconstruct a 3D scene from video. Follow the capture instructions and film all the way around an object with a handheld device. Available on the web and iOS.
