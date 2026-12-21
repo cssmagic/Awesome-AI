@@ -472,7 +472,7 @@ This list is updated regularly.
 * [World Models Atlas](https://worldmodelsatlas.site/) — a public catalogue of world-model papers, projects, and datasets with links to their original sources. Free to browse without an account; check each source’s version, benchmark split, and licence before reuse.
 * [SkillHubs](https://skillhubs.cc/) — browse agent skills by role or task in English or Chinese. Browsing is free. Pay per download or subscribe to Pro for unlimited downloads.
 * [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — browse AI products from independent founders who fund their own startups or have raised pre-seed or angel funding. Submit a product via a GitHub pull request.
-* [WarpNav](https://warpnav.com/) — a curated directory of AI and developer tools, with practical guides on local model setup, hardware requirements, and everyday software.
+* [WarpNav](https://warpnav.com/) — a Chinese-language directory of AI tools, open-source projects and utilities. Guides cover running models locally, estimating GPU memory needs and troubleshooting.
 
 ### Image Editing, Graphic Design, and UI Design
 
