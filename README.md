@@ -470,7 +470,7 @@ This list is updated regularly.
 
 * [World Models Atlas](https://worldmodelsatlas.site/) — a public catalogue of world-model papers, projects, and datasets with links to their original sources. Free to browse without an account; check each source’s version, benchmark split, and licence before reuse.
 * [SkillHubs](https://skillhubs.cc/) — browse agent skills by role or task in English or Chinese. Browsing is free. Pay per download or subscribe to Pro for unlimited downloads.
-* [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — a curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products only). Free to browse and submit via pull request.
+* [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — browse AI products from independent founders who fund their own startups or have raised pre-seed or angel funding. Submit a product via a GitHub pull request.
 
 ### Image Editing, Graphic Design, and UI Design
 
@@ -509,7 +509,8 @@ This list is updated regularly.
 * [GuruTrans](https://gurutrans.app/) — a translation and text tool covering language pairs such as Chinese–English and Japanese–English, as well as Greek. Rewrite English in historical styles such as Shakespeare’s, or convert Morse code. Registered users get five free translations per day. Additional uses require a one-time credit pack.
 * [Unive AI](https://unive.ai/) — a US college application coach. Its [essay grader](https://unive.ai/college-essay-grader) reviews a draft against the application prompt and suggests revisions to specific sentences. One essay review is free without an account. The application workspace also matches students with colleges and scholarships based on their grades, activities, and goals, and tracks deadlines.
 * [Inplain](https://inplain.app/) — turn AI output into editable slides, reports, spreadsheets, or dashboards and share them via a live link. Includes a [CLI and MCP server](https://github.com/io-oi-ai/inplain). Sign-up includes 200 free credits.
-- [AwkwardReply AI](https://awkwardreply.io) — a web tool for drafting polite, professional, or boundary-setting replies to awkward workplace, client, and personal texts. Paste a message or upload a screenshot to generate three reply lengths across five tones, with follow-up drafts and 41 copy-ready scenario guides. Free to use without an account, with 5 generations per day resetting at midnight UTC.
+* [AwkwardReply AI](https://awkwardreply.io) — paste a message or upload a screenshot to draft a reply to a colleague, client or friend. Choose from five tones and draft follow-ups. Get five free generations a day without signing up. The limit resets at midnight UTC.
+
 ### Content Analysis, Recognition, and Summarization
 
 * [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) — estimates whether English text is AI-generated. It requires at least 50 words and returns an overall score, with suspected passages highlighted for texts of 120 words or more. The score is a probability estimate and cannot establish AI authorship. During beta, the web tool offers three free checks per day without login, up to 3,000 words each. API and remote MCP calls use account credits.

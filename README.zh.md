@@ -470,7 +470,7 @@
 
 * [World Models Atlas](https://worldmodelsatlas.site/)：世界模型论文、项目与数据集的公开资料目录，附原始来源链接。可免费浏览，无需账号；复用前需核对各来源的版本、基准划分和许可。
 * [SkillHubs](https://skillhubs.cc/zh)：中英双语智能体技能目录，可按职业或任务免费浏览。支持按次付费下载，订阅 Pro 后可不限次数下载。
-* [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)：精选独立开发的 AI 初创产品目录，仅收录自举、种子前及天使轮独立 AI 产品。可免费浏览并通过 GitHub Pull Request 提交收录。
+* [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)：收录独立创业者开发的 AI 产品，限自筹资金、种子轮前融资或天使轮融资的项目。可通过 GitHub PR 投稿。
 
 ### 图像处理 / 图形设计 / UI 设计
 
@@ -509,6 +509,7 @@
 * [GuruTrans](https://gurutrans.app/)：AI 翻译与文本工具网站，支持中英、日英、希腊语等语言互译，也能把英文改写成莎士比亚等历史风格，还能转换摩斯码。注册用户每天有 5 次免费翻译，更多次数需购买一次性积分包。
 * [Unive AI](https://unive.ai/)：面向美国大学申请者的 AI 辅导工具。[文书评阅工具](https://unive.ai/college-essay-grader)可对照申请题目审阅草稿，针对具体句子提出修改建议，免注册可免费评阅一篇。申请工作台还可根据成绩、课外活动和目标匹配院校与奖学金，并跟踪申请截止日期。
 * [Inplain](https://inplain.app/)：将 AI 输出转成可编辑的演示文稿、报告、电子表格或仪表盘，可通过链接分享最新版本。提供[命令行工具和 MCP 服务](https://github.com/io-oi-ai/inplain)，注册送 200 积分。
+* [AwkwardReply AI](https://awkwardreply.io)：粘贴消息或上传截图，起草给同事、客户或朋友的回复。可选 5 种语气，也能继续起草后续回复。无需注册，每天可免费生成 5 次，额度在 UTC 零点重置。
 
 ### 内容分析、识别、提炼
 
