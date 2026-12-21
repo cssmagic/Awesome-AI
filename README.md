@@ -470,6 +470,7 @@ This list is updated regularly.
 
 * [World Models Atlas](https://worldmodelsatlas.site/) — a public catalogue of world-model papers, projects, and datasets with links to their original sources. Free to browse without an account; check each source’s version, benchmark split, and licence before reuse.
 * [SkillHubs](https://skillhubs.cc/) — browse agent skills by role or task in English or Chinese. Browsing is free. Pay per download or subscribe to Pro for unlimited downloads.
+* [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — a curated GitHub directory of indie-built AI startups (bootstrapped, pre-seed, and angel-funded products only). Free to browse and submit via pull request.
 
 ### Image Editing, Graphic Design, and UI Design
 
