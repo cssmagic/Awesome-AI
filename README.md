@@ -445,6 +445,7 @@ This list is updated regularly.
 	* [Genspark](https://www.genspark.ai/) — an AI workspace built around a general-purpose agent for research, slides, spreadsheets, and tasks that use external tools. Its 2025 Super Agent demos attracted attention for completing a task from a single instruction and making calls on the user’s behalf. [Product examples](https://www.genspark.ai/blog/genspark-less-control-more-tools). [Genspark Claw](https://www.genspark.ai/genspark-claw) combines an always-on cloud computer, memory, and chat channels into a personal assistant.
 * Desktop apps
 	* [Skydive](https://openai.com/index/meet-skydive/) — ask by voice or text in the ChatGPT desktop app. Skydive can point out a control on your screen or use it for you with your permission. Available on Windows and macOS 26 or later, subject to [plan and regional restrictions](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows).
+	* [Kalino](https://github.com/anycua/kalino) — an open-source alternative to OpenAI Skydive. Ask it to open yesterday’s PDF, then say “the invoice” while it’s still looking. Works on Apple silicon Macs and Linux X11.
 	* [ReMynd](https://remyndai.com/) — records screen activity and transcribes calls, storing the results locally by default. Search your history for free or let Claude and Codex query it via MCP. Supports Windows 11 and Apple Silicon Macs running macOS 15 or later.
 
 ### Platforms and Directories
