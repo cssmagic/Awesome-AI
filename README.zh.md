@@ -285,6 +285,8 @@
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat)：用文字描述或上传参考照片，生成毛绒玩偶风格的图片。需登录并消耗积分。[Starter 套餐](https://www.jellymate.ai/pricing)每月 9 美元，含 180 积分。该服务与 Jellycat 品牌无隶属关系。
 * [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
 
+* [Veida AI](https://veida.ai/)：在线免费 AI 图像生成与修图工具，使用 Google 登录后可在 Veida AI Image v1 上不限次数生成图片和编辑照片（无需绑卡），并集成 [GPT Image 2](https://veida.ai/image/gpt-image-2) 等前沿图像模型工作流与托管 Streamable HTTP MCP 接口（`https://veida.ai/api/mcp`）。
+
 ### AI 视频生成
 
 * [Seedance](https://seed.bytedance.com/en/seedance2_5)：字节跳动 Seed 团队的视频生成模型系列，支持结合文本、图片、音频和视频参考素材生成有声视频。2.0 在 2026 年 2 月因电影感短片广泛传播，也引发影视业的版权争议。后续 2.5 支持单次生成最长 30 秒视频及更精细的参考控制、视频编辑。
