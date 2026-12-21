@@ -284,6 +284,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Rao Edits](https://raoedits.top/) — an online platform for generating images and editing reference images for social posts, marketing visuals, and product concepts.
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — generate a digital plush-style image from a prompt or an uploaded reference photo. Sign in to use generation credits. The [Starter plan](https://www.jellymate.ai/pricing) includes 180 credits for $9/month. Independent of Jellycat.
 * [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
+* [Veida AI](https://veida.ai/) — Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card. Also offers [GPT Image 2](https://veida.ai/image/gpt-image-2) workflows and a hosted Streamable HTTP MCP server (`https://veida.ai/api/mcp`).
 
 ### AI Video Generation
 
