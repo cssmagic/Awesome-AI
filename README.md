@@ -284,7 +284,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Rao Edits](https://raoedits.top/) — an online platform for generating images and editing reference images for social posts, marketing visuals, and product concepts.
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — generate a digital plush-style image from a prompt or an uploaded reference photo. Sign in to use generation credits. The [Starter plan](https://www.jellymate.ai/pricing) includes 180 credits for $9/month. Independent of Jellycat.
 * [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
-* [Veida AI](https://veida.ai/) — Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card. Also offers [GPT Image 2](https://veida.ai/image/gpt-image-2) workflows and a hosted Streamable HTTP MCP server (`https://veida.ai/api/mcp`).
+* [Veida AI](https://veida.ai/) — generate images and edit photos online. Try the first image without an account. Sign in with Google for unlimited free use of Veida AI Image v1. [GPT Image 2](https://veida.ai/image/gpt-image-2) costs 50 credits per image on the credit plan. Also available via MCP.
 
 ### AI Video Generation
 
@@ -446,7 +446,7 @@ This list is updated regularly.
 	* [Genspark](https://www.genspark.ai/) — an AI workspace built around a general-purpose agent for research, slides, spreadsheets, and tasks that use external tools. Its 2025 Super Agent demos attracted attention for completing a task from a single instruction and making calls on the user’s behalf. [Product examples](https://www.genspark.ai/blog/genspark-less-control-more-tools). [Genspark Claw](https://www.genspark.ai/genspark-claw) combines an always-on cloud computer, memory, and chat channels into a personal assistant.
 * Desktop apps
 	* [Skydive](https://openai.com/index/meet-skydive/) — ask by voice or text in the ChatGPT desktop app. Skydive can point out a control on your screen or use it for you with your permission. Available on Windows and macOS 26 or later, subject to [plan and regional restrictions](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows).
-	* [Kalino](https://github.com/anycua/kalino) — an open-source alternative to OpenAI Skydive. Ask it to open yesterday’s PDF, then say “the invoice” while it’s still looking. Works on Apple silicon Macs and Linux X11.
+	* [Kalino](https://github.com/anycua/kalino) — an open-source voice assistant that clicks, types and opens files on your computer. You can refine instructions mid-task. Requires macOS 15 or later on Apple silicon, or Linux with X11. Use a ChatGPT subscription, an API key or your own model server.
 	* [ReMynd](https://remyndai.com/) — records screen activity and transcribes calls, storing the results locally by default. Search your history for free or let Claude and Codex query it via MCP. Supports Windows 11 and Apple Silicon Macs running macOS 15 or later.
 
 ### Platforms and Directories

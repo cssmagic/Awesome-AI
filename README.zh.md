@@ -284,8 +284,7 @@
 * [Rao Edits](https://raoedits.top/)：面向创作者的在线 AI 图像生成与参考图编辑平台，适用于社交媒体、营销视觉和产品概念图。
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat)：用文字描述或上传参考照片，生成毛绒玩偶风格的图片。需登录并消耗积分。[Starter 套餐](https://www.jellymate.ai/pricing)每月 9 美元，含 180 积分。该服务与 Jellycat 品牌无隶属关系。
 * [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
-
-* [Veida AI](https://veida.ai/)：在线免费 AI 图像生成与修图工具，使用 Google 登录后可在 Veida AI Image v1 上不限次数生成图片和编辑照片（无需绑卡），并集成 [GPT Image 2](https://veida.ai/image/gpt-image-2) 等前沿图像模型工作流与托管 Streamable HTTP MCP 接口（`https://veida.ai/api/mcp`）。
+* [Veida AI](https://veida.ai/)：在线生成图片和编辑照片，首张图无需注册。用 Google 账号登录后可免费不限次使用 Veida AI Image v1。按积分计费时，[GPT Image 2](https://veida.ai/image/gpt-image-2) 每张图消耗 50 积分。也支持通过 MCP 接入。
 
 ### AI 视频生成
 
@@ -447,7 +446,7 @@
 	* [Genspark](https://www.genspark.ai/)：以通用 Agent 为核心的 AI 工作空间，可进行研究、生成幻灯片与表格，并连接外部工具执行任务。2025 年 Super Agent 以“一句话交办完整任务”和代打电话等演示受到关注，见[产品与应用案例](https://www.genspark.ai/blog/genspark-less-control-more-tools)。另提供 [Genspark Claw](https://www.genspark.ai/genspark-claw)，把常驻云端电脑、记忆和聊天渠道结合为个人助手。
 * 桌面应用：
 	* [Skydive](https://openai.com/index/meet-skydive/)：在 ChatGPT 桌面应用中用语音或文字提问，让它指出屏幕上的按钮，或授权它直接操作。支持 Windows 和 macOS 26 及以上版本，详见[套餐与地区限制](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。
-	* [Kalino](https://github.com/anycua/kalino)：OpenAI Skydive 的开源替代品。可以先说“打开昨天的 PDF”，在它找文件时再补一句“是那张发票”。支持 Apple 芯片的 Mac 和 Linux X11。
+	* [Kalino](https://github.com/anycua/kalino)：开源桌面语音助手，可代你点击、输入文字和打开文件，执行中可随时补充指令。支持搭载 Apple 芯片且运行 macOS 15 或更高版本的 Mac，以及使用 X11 的 Linux。可使用 ChatGPT 订阅、API 密钥或自建模型服务。
 	* [ReMynd](https://remyndai.com/)：记录屏幕内容并转写通话，默认保存在本机。可免费搜索记录，也可通过 MCP 让 Claude、Codex 等助手查询。支持 Windows 11 和运行 macOS 15 或更高版本的 Apple Silicon Mac。
 
 ### 综合平台
