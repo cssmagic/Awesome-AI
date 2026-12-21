@@ -496,6 +496,7 @@ This list is updated regularly.
 * [FrameSprite](https://www.framesprite.com/) — animate a single 2D game character image with motions such as walking, running, and jumping. Export transparent PNG frames, an animated GIF, or a sprite sheet for a game engine. New accounts receive 30 credits without a card. Generation costs vary by resolution.
 * [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) — a free desktop editor for local `.fig` files on macOS, Windows, and Linux. Connect your own coding agent via its CLI or the local MCP server. Source available under PolyForm Shield.
 * [Unblur Image](https://unblurimage.io/) — upload a blurry photo for AI sharpening. Without signing up, you can export one watermark-free 1K image per day for free. [Credit packs](https://unblurimage.io/pricing) start at $4.99 and unlock 2K and 4K exports and batches of up to 10 photos. A separate [non-AI sharpener](https://unblurimage.io/unblur-image-without-ai) runs in your browser without uploading photos.
+* [Offline GIF Editor](https://offlinegifeditor.com/) — edit, crop, compress, and remove backgrounds from animated GIFs locally in your browser without uploading files or signing up. Combines edge-connected flood-fill with optional on-device neural matting (U²-Net / ONNX), `gifsicle-wasm` compression, and WebCodecs MP4/WebP/APNG export.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
 
 ### Writing and Presentations

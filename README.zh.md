@@ -496,6 +496,7 @@
 * [FrameSprite](https://cn.framesprite.com/)：从一张 2D 游戏角色图生成行走、奔跑、跳跃等动作，可导出透明 PNG 序列帧、GIF 动图或供游戏引擎使用的精灵图集。新账号获赠 30 积分，无需绑卡，生成费用随分辨率而异。
 * [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)：免费的桌面设计工具，可在 macOS、Windows 和 Linux 上读写本地 `.fig` 文件。可通过命令行或本地 MCP 服务接入自己的编程智能体。源码按 PolyForm Shield 许可公开。
 * [Unblur Image](https://unblurimage.io/zh)：上传模糊照片，用 AI 提高清晰度。无需注册，每天可免费导出 1 张无水印的 1K 图片。[积分包](https://unblurimage.io/zh/pricing) 4.99 美元起，支持导出 2K 和 4K 图片，单次最多批量处理 10 张。另有[非 AI 锐化工具](https://unblurimage.io/zh/unblur-image-without-ai)，在浏览器本地运行，无需上传照片。
+* [Offline GIF Editor](https://offlinegifeditor.com/)：纯浏览器本地 GIF 编辑器，免注册、零上传即可裁剪、压缩（`gifsicle-wasm`）与导出 MP4/WebP/APNG，并提供本地边缘连通去背景与端侧神经网络抠图（U²-Net / ONNX），所有帧均在设备内处理。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
