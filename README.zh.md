@@ -563,6 +563,7 @@
 * [IntentHound](https://getintenthound.com/)：分析 Facebook 群组、Reddit 和 X 上的帖子，按购买意向评分并推送潜在客户线索。AI 助手可通过 [MCP](https://getintenthound.com/mcp-guide) 查询结果。Growth 和 Scale 套餐还可起草回复供人工审核。每月 49 美元起，7 天免费试用需绑卡。
 * [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API)：非官方工具，可检查 Google 搜索的 AI 概览引用了哪些网页。通过 REST API 或 Apify 的 MCP 服务获取 JSON 格式的摘要和来源。需要 Apify 账号，每次运行和每条完成的查询都计费，免费套餐也会扣减额度。
 * [Hearl](https://hearl.org/)：追踪 X、Reddit 和 Hacker News 上提及产品的讨论，用 AI 判断是否需要回复并按紧急程度排序。团队可通过[开源命令行工具和 MCP 服务](https://github.com/io-oi-ai/hearl)分配跟进任务。新工作区可免绑卡[试用 Team 版 14 天](https://hearl.org/pricing)，含 3 个席位。
+* [ASOAPI](https://asoapi.dev/)：App Store 与 Google Play 市场情报服务，提供 REST API、[远程 MCP 服务器](https://asoapi.dev/mcp)及[开源 CLI](https://github.com/Weld00/open-aso)，用于发现新上线黑马应用、聚类 1–2 星差评痛点及评估 20 个商店区域的 ASO 关键词。注册赠送 100 免费额度（远程 MCP 免密钥每小时可预览 5 次），付费积分包 12 美元起（2,000 永久有效额度）。
 
 ### 模型推理平台
 
