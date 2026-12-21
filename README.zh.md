@@ -401,7 +401,7 @@
 * [ClipReap](https://freeaiclipper.com/)：从 YouTube 视频或 Twitch 录播中挑选片段，生成带字幕的竖屏短视频，可保留横屏画面中的幻灯片或游戏界面。免注册每天可处理一个视频中的最多 15 分钟，排名第一的片段可免费保存为带水印的 720p 视频。新账号一次性赠送的 15 分钟会扣除已用的访客时长。[付费时长包](https://freeaiclipper.com/pricing) 4.99 美元起，含 30 分钟和 1080p 无水印下载。配套 [FFmpeg 脚本](https://github.com/xxrenzhe/ai-video-clipper-benchmark)采用 MIT 许可。
 * [Vidmoat](https://www.vidmoat.com/)：上传素材后，通过对话提出剪辑要求，再在浏览器的多轨时间线上调整剪辑点和字幕。[免费版](https://www.vidmoat.com/pricing)支持 MCP，每月可导出 8 次，最高 720p，带水印和 2 秒片尾。付费版支持导出无水印的 4K 视频。
 * [Marly Studio](https://marly.studio/)：上传视频或粘贴 Twitch、Kick、TikTok 链接，AI 会挑选精彩片段并生成带字幕的 9:16 竖屏短视频。免注册，同一网络下的访客每周共享 4 小时免费额度。免费导出带水印，付费可去除。
-* [WipeText](https://wipetext.com/)：网页端视频文字与硬字幕擦除工具，支持去除 MP4、MOV、WebM、MKV 视频中的硬字幕、日期戳和画面文字，并重建背景、保留原音频；另提供视频人脸与车牌隐私打码工具。支持免费预览最长 10 秒，[按量积分包](https://wipetext.com/pricing) 4.99 美元起（含 100 积分、永不过期），另提供可选月度订阅。
+* [WipeText](https://wipetext.com/)：上传视频后可去除硬字幕、时间戳等画面文字，保留原声，也可给人脸和车牌打码。用 Google 账号登录后可免费预览最多 10 秒。处理完整视频需付费，[积分包](https://wipetext.com/pricing) 4.99 美元起，含 100 积分，按标准费率最多可处理 10 分钟。
 
 ### 其他创作工具
 
