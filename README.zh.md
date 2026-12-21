@@ -333,7 +333,7 @@
 * [Stable Zero123](https://stability.ai/stable-3d)：单张图片生成高质量 3D 物体。Stability AI 开源模型，可整合到 ComfyUI 工作流。
 * [DreamGaussian](https://dreamgaussian.github.io/)：Generative Gaussian Splatting for Efficient 3D Content Creation。开源项目。
 * [Tripo AI](https://www.tripo3d.ai/)：通过文本或图片生成高质量 3D 模型，可下载。有免费配额。
-* [Seele AI](https://www.seeles.ai/3d-generator)：用文字或参考图生成 3D 游戏资产，可设置模型面数，导出前还能调整材质。
+* [Seele AI](https://www.seeles.ai/3d-generator)：用文字或参考图生成 3D 游戏模型，可设置面数、调整材质。登录赠送 360 Koins，下载模型需[付费订阅](https://www.seeles.ai/pricing)。
 * [Runway Agent](https://app.runwayml.com/)：付费用户可用产品照片、草图或文字生成 3D 模型，下载后用于游戏开发或 3D 打印。
 * [Genie](https://lumalabs.ai/genie)：Luma AI 出品的一款通过文本生成 3D 模型的 AI 工具。目前依托 Discord 提供服务。
 * [Luma AI](https://lumalabs.ai/dashboard/captures)：通过视频来重建 3D 场景。你只需要有一台手持拍摄设备，按要求对物体进行 360°旋转拍摄。有网页版和 iOS App。
@@ -565,7 +565,7 @@
 * [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API)：非官方工具，可检查 Google 搜索的 AI 概览引用了哪些网页。通过 REST API 或 Apify 的 MCP 服务获取 JSON 格式的摘要和来源。需要 Apify 账号，每次运行和每条完成的查询都计费，免费套餐也会扣减额度。
 * [Hearl](https://hearl.org/)：追踪 X、Reddit 和 Hacker News 上提及产品的讨论，用 AI 判断是否需要回复并按紧急程度排序。团队可通过[开源命令行工具和 MCP 服务](https://github.com/io-oi-ai/hearl)分配跟进任务。新工作区可免绑卡[试用 Team 版 14 天](https://hearl.org/pricing)，含 3 个席位。
 * [ASOAPI](https://asoapi.dev/)：发现排名上升的新应用，按问题归纳一星和二星差评，评估 App Store 优化关键词。可通过 REST API、[MCP](https://asoapi.dev/mcp) 或[开源命令行工具](https://github.com/Weld00/open-aso)查询 App Store 和 Google Play 数据。免密钥试用 MCP 时，每个 IP 地址每小时可调用 5 次。注册赠送 100 积分，积分包 12 美元起，含 2,000 积分，永久有效。
-* [traxy](https://traxy.ai/)：面向 B2B 团队的 AI GTM 引擎，基于 LinkedIn 互动信号发现高意向 B2B 潜在客户，按 ICP 自动筛选并执行 LinkedIn 与邮件外联。支持通过托管 OAuth [MCP 服务](https://docs.traxy.ai/integrations/ai-clients)与[开源插件](https://github.com/traxy-ai/traxy-plugin)接入 AI 助手。
+* [traxy](https://traxy.ai/)：根据 LinkedIn 互动发现潜在企业客户，按目标客户画像评估匹配度，通过 LinkedIn 或邮件联系。可通过 OAuth 授权的 [MCP 服务](https://docs.traxy.ai/integrations/ai-clients)或[开源插件](https://github.com/traxy-ai/traxy-plugin)接入 AI 助手。[月付方案](https://traxy.ai/pricing) 149 美元起。
 
 ### 模型推理平台
 
@@ -596,7 +596,7 @@
 * [The Face Report](https://thefacereport.com/tools/face-shape)：免费检测脸型和面部比例，无需注册，照片仅在浏览器本地处理。完整造型报告需一次性付费。另提供只读 [MCP 服务](https://thefacereport.com/plugin)和按 CC BY 4.0 授权的[面部测量统计数据](https://github.com/TaroSchenker/facial-measurement-norms)。
 * [TheFaceRatio](https://thefaceratio.com/)：在浏览器中免费分析人像照片，通过 478 个面部关键点测量五官比例，还可分析适合你的季节色彩。本地分析无需上传照片，可另选云端 AI 渲染。
 * [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。
-* [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)：一款 Microsoft Edge 扩展，可将单条 ChatGPT 或 Claude 对话导出为 Markdown、Word（.docx）或适合打印的 HTML/PDF。全部在浏览器本地运行：无账号、无服务器、无统计。免费版每天可导出 3 次，一次性付费 Pro 可解除上限。
+* [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)：Microsoft Edge 扩展，可将单个 ChatGPT、Claude 或 Gemini 对话导出为 Markdown、Word 或适合打印的 HTML/PDF。据作者介绍，导出在浏览器本地完成，每天免费 3 次，一次性购买 Pro 后不限次数。
 
 ### 教程
 
