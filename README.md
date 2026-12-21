@@ -324,6 +324,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Kavel](https://www.kavel.ai/) — turn a prompt or photo into an image or a video with sound. Generate your first image without an account. Sign in daily for free images and a 4-second clip. Removing watermarks requires a purchase. The site also offers free video and GIF tools that run in your browser.
 * [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator) — create videos, images, music, and voiceovers in a browser. Verify your email for $0.50 in trial credit. No subscription required. Top-ups start at $5 and never expire. Failed video renders cost nothing.
 * [Magic Hour](https://magichour.ai/products/image-to-video) — generate videos from images or text and sync lip movements to audio. Try a 3-second 480p clip with sound and a watermark without signing up. [Paid plans](https://magichour.ai/pricing) offer watermark-free exports.
+* [Everygen](https://everygen.ai/) — generate videos and images with Seedance, Kling, Gemini Omni, MiniMax, Grok Imagine, Wan, Nano Banana, GPT Image, and Seedream in one account, or from Claude and ChatGPT over [MCP](https://everygen.ai/ai-video-mcp). Paid plans only.
 
 ### 3D Modeling
 
