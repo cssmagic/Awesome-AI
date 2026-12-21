@@ -276,6 +276,7 @@
 * [Qwen-Image / 通义千问图像模型](https://github.com/QwenLM/Qwen-Image)：阿里的图像生成与编辑模型系列，以中文文字、多行排版和精确改图见长。开放权重版本已形成包含 ComfyUI、Diffusers 和推理加速项目的社区生态，适合希望本地部署和定制工作流的用户。可在 [Qwen Chat](https://chat.qwen.ai/) 体验；开放权重范围与许可需按具体版本确认。
 
 * [Seedream](https://seed.bytedance.com/en/seedream5_0_pro)：字节跳动 Seed 团队的图像生成与编辑模型系列。文字密集的信息图、多语言海报、参考图编辑是主要看点；5.0 Pro 还支持根据框选、草图等标注修改图片和分离图层。可通过[即梦 AI](https://jimeng.jianying.com/ai-tool/home)创作，开发者可通过火山方舟等官方平台接入。
+	* [Ace Data Cloud 的 Seedream MCP](https://github.com/AceDataCloud/SeedreamMCP)：社区接入工具，可用 Seedream 5.5 把扁平图拆成带位置的图层，并识别文字样式。图像处理通过按量计费的 API 完成。
 
 * [Recraft](https://www.recraft.ai/)：面向设计师的 AI 图像生成与编辑平台，可生成插画、品牌素材，也能直接生成可编辑的 SVG 矢量图。2024 年 V3 曾以 “red_panda” 代号登上 Artificial Analysis 图像竞技场榜首，见[当时的发布介绍](https://blog.fal.ai/announcing-red_panda-by-recraft/)。提供网页版和 API，适合需要继续编辑、缩放的图形素材。
 
