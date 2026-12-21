@@ -472,6 +472,7 @@
 * [World Models Atlas](https://worldmodelsatlas.site/)：世界模型论文、项目与数据集的公开资料目录，附原始来源链接。可免费浏览，无需账号；复用前需核对各来源的版本、基准划分和许可。
 * [SkillHubs](https://skillhubs.cc/zh)：中英双语智能体技能目录，可按职业或任务免费浏览。支持按次付费下载，订阅 Pro 后可不限次数下载。
 * [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)：收录独立创业者开发的 AI 产品，限自筹资金、种子轮前融资或天使轮融资的项目。可通过 GitHub PR 投稿。
+* [WarpNav 曲速导航](https://warpnav.com/)：精选 AI 工具、开源项目与实用软件的导航站，提供本地部署、硬件选型和工具使用指南。
 
 ### 图像处理 / 图形设计 / UI 设计
 
