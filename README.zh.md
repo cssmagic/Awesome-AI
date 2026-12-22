@@ -324,9 +324,9 @@
 * [Kavel](https://www.kavel.ai/)：用文字或照片生成图片和有声视频。生成首张图片无需注册，每天登录可免费生成图片和一段 4 秒视频。下载无水印版本需付费。另提供在浏览器中运行的免费视频和 GIF 处理工具。
 * [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator)：在浏览器中生成视频、图片、音乐和配音。验证邮箱后可获 0.50 美元试用额度。无需订阅，5 美元起充，充值余额长期有效。视频生成失败不扣费。
 * [Magic Hour](https://magichour.ai/products/image-to-video)：支持图生视频、文生视频和口型同步。免注册可免费生成 3 秒的 480p 有声视频，带水印。[付费方案](https://magichour.ai/pricing)支持无水印导出。
-* [Everygen](https://everygen.ai/)：一个账号内使用 Seedance、Kling、Gemini Omni、MiniMax、Grok Imagine、Wan、Nano Banana、GPT Image 和 Seedream 生成视频与图片，也可以通过 [MCP](https://everygen.ai/ai-video-mcp) 在 Claude 和 ChatGPT 中使用。仅提供付费方案。
-* [Bonega.ai](https://bonega.ai/en)：用文本、照片或首帧生成 16:9 或 9:16 短视频，支持 720p 和 2K。可多次续写以延长视频，也可续写自己上传的片段。生成需付费，[一次性积分包](https://bonega.ai/en/pricing) 10 美元起（美国价格），含 130 积分，积分永久有效。
-* [Grok Video Generator](https://grokvideo.app/)：网页端文生视频与图生视频工作室，支持同步音画与 16:9 / 9:16 比例导出。免登录免绑卡即可在浏览器免费预览；无水印商用成片支持 9.90 美元起的一次性不过期积分包（也提供可选月付方案）。
+* [Everygen](https://everygen.ai/)：用 Seedance、Kling、Seedream 等模型生成视频和图片，可在网页端使用，也可通过 [MCP](https://everygen.ai/ai-video-mcp) 接入 Claude 和 ChatGPT。生成内容消耗[付费套餐](https://everygen.ai/pricing)中的积分。
+* [Bonega.ai](https://bonega.ai/en)：用文字或照片生成短视频，也可上传已有片段继续生成。美国区[一次性积分包](https://bonega.ai/en/pricing)售价 10 美元，含 130 积分，永久有效，按标准分辨率可生成 6 段 5 秒视频。
+* [Grok Video Generator](https://grokvideo.app/)：第三方文生视频和图生视频工具。无需登录，每天可免费预览 1 段 3 秒的 360p 视频。生成无水印视频需[付费](https://grokvideo.app/pricing)，积分包 9.90 美元起，含 180 积分，永久有效。
 
 ### 3D 建模
 
