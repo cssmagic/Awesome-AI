@@ -570,6 +570,7 @@
 * [Hearl](https://hearl.org/)：追踪 X、Reddit 和 Hacker News 上提及产品的讨论，用 AI 判断是否需要回复并按紧急程度排序。团队可通过[开源命令行工具和 MCP 服务](https://github.com/io-oi-ai/hearl)分配跟进任务。新工作区可免绑卡[试用 Team 版 14 天](https://hearl.org/pricing)，含 3 个席位。
 * [ASOAPI](https://asoapi.dev/)：发现排名上升的新应用，按问题归纳一星和二星差评，评估 App Store 优化关键词。可通过 REST API、[MCP](https://asoapi.dev/mcp) 或[开源命令行工具](https://github.com/Weld00/open-aso)查询 App Store 和 Google Play 数据。免密钥试用 MCP 时，每个 IP 地址每小时可调用 5 次。注册赠送 100 积分，积分包 12 美元起，含 2,000 积分，永久有效。
 * [traxy](https://traxy.ai/)：根据 LinkedIn 互动发现潜在企业客户，按目标客户画像评估匹配度，通过 LinkedIn 或邮件联系。可通过 OAuth 授权的 [MCP 服务](https://docs.traxy.ai/integrations/ai-clients)或[开源插件](https://github.com/traxy-ai/traxy-plugin)接入 AI 助手。[月付方案](https://traxy.ai/pricing) 149 美元起。
+* [FirstSales](https://firstsales.io/)：面向冷邮件开发的 AI 销售助手。邮箱预热期为 21 天，每小时检查一次邮箱健康状况。所有套餐均不限邮箱、团队成员和工作区数量。提供 REST API 和[命令行工具](https://github.com/firstsalesio/firstsales-cli)。无免费版；每月 29 美元起，可花 1 美元试用 3 天。
 
 ### 模型推理平台
 
