@@ -537,6 +537,7 @@
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接即可免费查看和复制已有字幕，无需登录。注册免费账号后可下载纯文本（TXT）或带时间戳的字幕（SRT、VTT）。AI 总结和问答每次消耗 1 积分，无字幕视频按每分钟 3 积分转写。月付 5 美元含 1,000 积分。网页版、Chrome 扩展、REST API 和 MCP 服务器共用[积分](https://getyoutubetranscript.com/pricing)。
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可通过 REST API 或 Apify 的 MCP 服务批量获取 YouTube 视频和 Shorts 的带时间戳字幕，返回 JSON 数据供大模型分析。需要 Apify 账号，按成功获取字幕的视频数量计费。
 * [TranscriptFetch](https://transcriptfetch.com/)：通过 API 或托管的 MCP 服务获取 YouTube、TikTok 和 Instagram 视频的带时间戳逐字稿。新账号一次性获赠 50 积分。提取已有字幕每条视频消耗 1 积分。无字幕时默认用 AI 转写音频，每 5 分钟消耗 1 积分，不足 5 分钟按 5 分钟计。请求失败不扣积分。
+* [Lansy Notetaker](https://lansy.ai/desk)：适用于 macOS 和 Windows 的桌面应用，直接在电脑上录制 Zoom、Google Meet、Teams 等任意通话，无需机器人入会。通话结束几分钟后生成报告，列出决定、任务负责人、截止时间和变动的数字。可在 Claude 或 ChatGPT 中就会议内容提问，并得到原话及对应时刻。前 100 场会议免费。
 
 ### 定制知识库 / RAG
 
