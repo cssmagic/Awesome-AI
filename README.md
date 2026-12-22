@@ -370,6 +370,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [clone-voice](https://github.com/jianchang512/clone-voice) — an open-source web interface for creating recordings in your own voice or another reference voice. Supports Windows, macOS, and Linux.
 * [TalkPix](https://www.talkpix.ai/) — turn one photo plus a script or an audio file into a lip-synced talking-photo video. A REST API and a hosted MCP server for Claude are available. No free tier; one-time credit packs start at $5, with no subscription.
 * [SpokesX](https://www.spokesx.com/) — create marketing videos from scripts using reusable AI presenters. Video generation requires a paid plan. [Free tools](https://www.spokesx.com/tools) estimate script duration and credit usage.
+* [60db](https://60db.ai/) — a voice API for text-to-speech in 30 languages, speech-to-text in 40+ languages with speaker labels, and voice cloning. Also offers voice agents, phone numbers, and a hosted [MCP server](https://60db.ai/mcp) that requires sign-in. The [free plan](https://60db.ai/pricing) includes 3,000 credits per month; paid plans start at $6/month.
 
 ### Online Stable Diffusion Tools
 
