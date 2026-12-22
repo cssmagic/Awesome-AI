@@ -600,6 +600,7 @@
 * [TheFaceRatio](https://thefaceratio.com/)：在浏览器中免费分析人像照片，通过 478 个面部关键点测量五官比例，还可分析适合你的季节色彩。本地分析无需上传照片，可另选云端 AI 渲染。
 * [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。
 * [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)：Microsoft Edge 扩展，可将单个 ChatGPT、Claude 或 Gemini 对话导出为 Markdown、Word 或适合打印的 HTML/PDF。据作者介绍，导出在浏览器本地完成，每天免费 3 次，一次性购买 Pro 后不限次数。
+* [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/)：免注册、免 API 密钥的只读 [MCP 服务](https://payment-monitor.zerolog.ch/api-docs)与公开支付网络状态追踪站，每 5 分钟轮询瑞士、欧洲及全球支付清算通道与主流支付服务商（TWINT、SIC、SIC Instant、PostFinance、SEPA、T2、TIPS 等）的官方状态源，并将清算状态与网站可达性严格区分，详见[方法说明](https://payment-monitor.zerolog.ch/methodology)。后端托管服务闭源。
 
 ### 教程
 
