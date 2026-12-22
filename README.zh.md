@@ -245,6 +245,9 @@
 	* [Agnost AI](https://agnost.ai/)：根据 OpenTelemetry 调用链，按自然语言规则评测 AI 智能体。可把未通过评测的对话转为测试用例，并通过 [MCP](https://docs.agnost.ai/agnost-mcp-server) 查询结果。
 		* [免费版](https://agnost.ai/pricing/)支持 3 条规则，每月包含 10 万个事件和 1 万次评测。
 	* [Superagent](https://github.com/pungme/superagent-desktop)：免费的开源 Mac 应用，Windows 版测试中。可将任务分给 Claude Code、Codex 和 Antigravity，在独立的 Git 工作树中并行处理，并在内置浏览器中检查结果。需自备对应的智能体账号。
+	* [Trodden](https://github.com/pzzaworks/trodden)：读取编程智能体的会话日志，找出智能体找过却不存在的文件，并写下指向真实文件的路标。免费开源的命令行工具（MIT 许可）。
+	* [Byheart](https://github.com/pzzaworks/byheart)：区分编程智能体查阅过的代码与凭记忆写出的代码，并对照已安装的包检查凭记忆写出的导入。免费开源的命令行工具（MIT 许可）。
+	* [Unsaid](https://github.com/pzzaworks/unsaid)：把同一个提示词交给多个编程智能体，或多次交给同一个智能体，并列出提示词没有说明的决定。免费开源的命令行工具（MIT 许可）。
 
 
 
