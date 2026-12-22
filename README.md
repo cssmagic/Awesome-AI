@@ -501,6 +501,7 @@ This list is updated regularly.
 * [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) — a free desktop editor for local `.fig` files on macOS, Windows, and Linux. Connect your own coding agent via its CLI or the local MCP server. Source available under PolyForm Shield.
 * [Unblur Image](https://unblurimage.io/) — upload a blurry photo for AI sharpening. Without signing up, you can export one watermark-free 1K image per day for free. [Credit packs](https://unblurimage.io/pricing) start at $4.99 and unlock 2K and 4K exports and batches of up to 10 photos. A separate [non-AI sharpener](https://unblurimage.io/unblur-image-without-ai) runs in your browser without uploading photos.
 * [Offline GIF Editor](https://offlinegifeditor.com/) — crop and compress animated GIFs for free in your browser without signing up or uploading files. The optional AI portrait cutout tool downloads the U²-Net model on first use and runs it locally. Export to MP4, WebP or APNG.
+* [PixGT](https://www.pixgt.cn) — an AI visual engine for e-commerce and cross-border sellers. Turns product photos into commercial scenes, virtual clothing try-on, model swaps, accessory try-on, and short showcase videos.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
 
 ### Writing and Presentations
