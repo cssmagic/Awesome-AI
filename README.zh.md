@@ -324,6 +324,7 @@
 * [Kavel](https://www.kavel.ai/)：用文字或照片生成图片和有声视频。生成首张图片无需注册，每天登录可免费生成图片和一段 4 秒视频。下载无水印版本需付费。另提供在浏览器中运行的免费视频和 GIF 处理工具。
 * [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator)：在浏览器中生成视频、图片、音乐和配音。验证邮箱后可获 0.50 美元试用额度。无需订阅，5 美元起充，充值余额长期有效。视频生成失败不扣费。
 * [Magic Hour](https://magichour.ai/products/image-to-video)：支持图生视频、文生视频和口型同步。免注册可免费生成 3 秒的 480p 有声视频，带水印。[付费方案](https://magichour.ai/pricing)支持无水印导出。
+* [Grok Video Generator](https://grokvideo.app/)：网页端文生视频与图生视频工作室，支持同步音画与 16:9 / 9:16 比例导出。免登录免绑卡即可在浏览器免费预览；无水印商用成片支持 9.90 美元起的一次性不过期积分包（也提供可选月付方案）。
 
 ### 3D 建模
 
