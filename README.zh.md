@@ -326,6 +326,7 @@
 * [Magic Hour](https://magichour.ai/products/image-to-video)：支持图生视频、文生视频和口型同步。免注册可免费生成 3 秒的 480p 有声视频，带水印。[付费方案](https://magichour.ai/pricing)支持无水印导出。
 * [Everygen](https://everygen.ai/)：一个账号内使用 Seedance、Kling、Gemini Omni、MiniMax、Grok Imagine、Wan、Nano Banana、GPT Image 和 Seedream 生成视频与图片，也可以通过 [MCP](https://everygen.ai/ai-video-mcp) 在 Claude 和 ChatGPT 中使用。仅提供付费方案。
 * [Bonega.ai](https://bonega.ai/en)：用文本、照片或首帧生成 16:9 或 9:16 短视频，支持 720p 和 2K。可多次续写以延长视频，也可续写自己上传的片段。生成需付费，[一次性积分包](https://bonega.ai/en/pricing) 10 美元起（美国价格），含 130 积分，积分永久有效。
+* [Grok Video Generator](https://grokvideo.app/)：网页端文生视频与图生视频工作室，支持同步音画与 16:9 / 9:16 比例导出。免登录免绑卡即可在浏览器免费预览；无水印商用成片支持 9.90 美元起的一次性不过期积分包（也提供可选月付方案）。
 
 ### 3D 建模
 

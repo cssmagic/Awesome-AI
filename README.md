@@ -326,6 +326,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Magic Hour](https://magichour.ai/products/image-to-video) — generate videos from images or text and sync lip movements to audio. Try a 3-second 480p clip with sound and a watermark without signing up. [Paid plans](https://magichour.ai/pricing) offer watermark-free exports.
 * [Everygen](https://everygen.ai/) — generate videos and images with Seedance, Kling, Gemini Omni, MiniMax, Grok Imagine, Wan, Nano Banana, GPT Image, and Seedream in one account, or from Claude and ChatGPT over [MCP](https://everygen.ai/ai-video-mcp). Paid plans only.
 * [Bonega.ai](https://bonega.ai/en) - generate short 16:9 or 9:16 videos from text, a photo, or a starting frame, at 720p or 2K. Chain extensions for longer clips, or continue a clip you upload. Generation requires payment; one-time [packs](https://bonega.ai/en/pricing) start at $10 (US price) for 130 credits that never expire.
+* [Grok Video Generator](https://grokvideo.app/) — browser-based text-to-video and image-to-video studio with synchronized audio and 16:9 / 9:16 exports. Free browser previews require no login or credit card; commercial watermark-free renders use one-time non-expiring credit packs starting at $9.90 (optional monthly plan available).
 
 ### 3D Modeling
 
