@@ -580,6 +580,7 @@
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/)：兼容 OpenAI 接口的模型推理服务，提供 Qwen4 35B 和 Hemmingway 写作模型。Qwen4 35B 支持 1M token 上下文，每百万 token 的输入、缓存输入、输出费用分别为 0.30、0.06、1 美元。写作模型支持 256K 上下文，按[各自费率](https://cloud.hemmingway.io/models/pricing.json)计费。登录后可免费试用 3 次对话提问。
+* [NanoGPT](https://nano-gpt.com/)：按量付费的模型平台，通过一个兼容 OpenAI 的 API（`https://nano-gpt.com/api/v1`）和网页端使用数百个文本、图像、视频和音频模型。余额以美元计，可用银行卡或加密货币充值，包括 Nano (XNO)、比特币和门罗币，最低 0.10 美元，无需身份证明或注册账号（[支付说明](https://nano-gpt.com/faq)）。
 
 ### 其他工具 / 开源项目
 
