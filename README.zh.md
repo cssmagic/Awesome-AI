@@ -243,6 +243,7 @@
 		* [渲染价格](https://blenderapi.com/pricing)每帧 1 美分起（批量渲染 60 帧、720p、64 次采样）。最低充值 5 美元，渲染失败不收费。
 	* [Agnost AI](https://agnost.ai/)：根据 OpenTelemetry 调用链，按自然语言规则评测 AI 智能体。可把未通过评测的对话转为测试用例，并通过 [MCP](https://docs.agnost.ai/agnost-mcp-server) 查询结果。
 		* [免费版](https://agnost.ai/pricing/)支持 3 条规则，每月包含 10 万个事件和 1 万次评测。
+	* [Superagent](https://github.com/pungme/superagent-desktop)：免费的 macOS 桌面应用（MIT 开源，Windows 版测试中）。用一个对话把任务拆分给 Claude Code、Codex 和 Antigravity 智能体，每个智能体在独立的 Git 工作树中运行，可在内置浏览器中检查结果；也可用 iPhone 或 iPad 应用通过端到端加密中继回答它们的问题。
 
 
 
