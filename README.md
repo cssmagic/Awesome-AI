@@ -243,6 +243,7 @@ A curated guide to using and building with AI, covering large language models (L
 		* [Pricing](https://blenderapi.com/pricing) starts at $0.01 per frame for a 60-frame batch at 720p and 64 samples. Minimum top-up is $5. Failed runs are free.
 	* [Agnost AI](https://agnost.ai/) — evaluate AI agents against rules written in plain language using OpenTelemetry traces. Turn failed conversations into test cases and query results via [MCP](https://docs.agnost.ai/agnost-mcp-server).
 		* The [free plan](https://agnost.ai/pricing/) supports 3 rules and includes 100,000 events and 10,000 evaluation runs per month.
+	* [Superagent](https://github.com/pungme/superagent-desktop) — a free, MIT-licensed desktop app for macOS, with a Windows beta. One chat splits work across Claude Code, Codex, and Antigravity agents, each in its own Git worktree. Agents can check results in a built-in browser, and an iPhone or iPad app lets you answer their questions over an end-to-end encrypted relay.
 
 
 
