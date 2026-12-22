@@ -318,7 +318,7 @@
 * [Kleo](https://kleooai.com/)：通过对话生成视频、图片、配音和音乐。制作旁白短片时，可先审阅分镜和积分报价，确认后再生成最长 5 分钟的 4K 影片。支持通过 MCP 接入 Claude 和 ChatGPT。多数国家的新账号可获 5 个免费积分，[一次性积分包](https://kleooai.com/pricing/) 5 欧元起，含 10 积分。
 * [iArt](https://www.iart.ai/)：用提示词生成 Logo 动画、文字动画和讲解视频，再通过对话调整动效。新账号获赠 1 美元试用额度，可预览视频并分享链接。导出视频需订阅[付费套餐](https://www.iart.ai/pricing)，每月 20 美元起。
 * [Santa Says](https://personalizedsantavideo.io/)：生成个性化的 AI 圣诞祝福视频，让圣诞老人叫出孩子的名字，聊聊孩子今年做过的一件事。支持英语、法语、德语、意大利语和西班牙语。可免费编辑台词，无需注册或上传照片。视频按条付费，约 30 秒的短片售价 19.99 美元，约 45 秒的售价 29.99 美元，税费另计。另提供免费的圣诞老人来信和证书，均可打印。
-* [HyperFrames Studio](https://hyperframes.studio/)：用提示词生成视频，或通过编辑文字稿剪辑已有素材。可添加动态字幕，去除停顿和语气词。网页版和[桌面版](https://hyperframes.studio/download)（macOS、Windows、Linux）均需用 HeyGen 账号登录。
+* [HyperFrames Studio](https://hyperframes.studio/)：AI 视频编辑器，和它内置的 AI Agent 对话，就能剪辑自己的素材或制作新视频；支持动态字幕、按文字稿剪辑，以及去除停顿和语气词。提供网页版和[桌面版](https://hyperframes.studio/download)（macOS、Windows、Linux）。
 	* [免费版](https://hyperframes.studio/pricing)初始赠送 5,000 积分，每月可生成 3 段 AI 视频，可用桌面版在本地无限次导出。Pro 版每月 25 美元，含 25,000 积分，云端导出不限次数。
 	* 基于 HeyGen 开源的 HTML 转视频框架 [HyperFrames](https://github.com/heygen-com/hyperframes)（Apache 2.0 许可）。
 * [Kavel](https://www.kavel.ai/)：用文字或照片生成图片和有声视频。生成首张图片无需注册，每天登录可免费生成图片和一段 4 秒视频。下载无水印版本需付费。另提供在浏览器中运行的免费视频和 GIF 处理工具。
