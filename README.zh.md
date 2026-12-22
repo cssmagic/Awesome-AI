@@ -227,6 +227,7 @@
 	* [deed.page](https://deed.page)：面向 AI 编程 Agent 的静态网站托管服务，通过 HTTP API、MCP 或 [Agent Skill](https://github.com/f-o-x11/deed-page-skill) 发布 HTML 页面或静态文件夹，无需注册账号，生成的公开链接默认无到期时间。单次发布请求上限为 4 MB，较大站点需分步上传，详见[文档](https://deed.page/docs)。
 		* 定价：有额度限制的免费套餐及付费订阅。
 	* [BrewPage](https://brewpage.app)：可通过 HTTP API、[MCP](https://brewpage.app/integrations) 或[智能体技能](https://github.com/kochetkov-ma/brewpage-publish-plugins)免费发布临时网页、Markdown 文档或文件。无需注册，可设置页面保留时长，到期自动删除。
+	* [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)：在本地压缩提示词和上下文的 Rust 命令行工具，可去除重复日志、压缩 JSON、总结聊天记录并估算 token 数量。无需 API 密钥。
 	* [Lidnight](https://lidnight.app/en/)：在 Mac 菜单栏免费查看 Claude Code、Codex 和 Gemini CLI 的会话状态与 Token 用量。需 Apple Silicon 芯片和 macOS 13 或更高版本。Pro 支持手机审批和 MacBook 合盖运行智能体任务，买断价 9.99 美元起，可试用 7 天，最多合盖运行 5 次。
 	* [agent-qa](https://github.com/vostride/agent-qa)：用自然语言测试网页、Android 和 iOS 应用的 QA Agent，保留运行证据，并通过 memidex 记忆引擎保存和复用已验证的测试经验。提供 CLI、可视化面板、MCP 和 Agent Skills。源码可见，采用限制竞争性用途的 FSL-1.1-ALv2；许可允许的用途无需软件费用，模型及外部浏览器／设备服务费用另计。
 	* [npmscan](https://github.com/salemalem/npmscan-mcp-plugin)：npm 依赖安全检查的 MCP 服务器与 Claude Code 插件，让 AI 编程 Agent 在推荐、安装或升级 npm 包之前，先检查恶意包、已知漏洞（OSV、GitHub Security Advisories、NVD）、仿冒包名、维护者变更、安装脚本和发布来源证明，也可审计整个 package.json / lockfile。远程 MCP 地址为 `https://npmscan.com/api/mcp`，只读、免费，无需注册或 API Key，每个 IP 限速 30 次／分钟。插件和 Skills 为 MIT 开源，服务端不开源；查询的包名和依赖清单会发送到 npmscan.com。
@@ -243,7 +244,7 @@
 		* [渲染价格](https://blenderapi.com/pricing)每帧 1 美分起（批量渲染 60 帧、720p、64 次采样）。最低充值 5 美元，渲染失败不收费。
 	* [Agnost AI](https://agnost.ai/)：根据 OpenTelemetry 调用链，按自然语言规则评测 AI 智能体。可把未通过评测的对话转为测试用例，并通过 [MCP](https://docs.agnost.ai/agnost-mcp-server) 查询结果。
 		* [免费版](https://agnost.ai/pricing/)支持 3 条规则，每月包含 10 万个事件和 1 万次评测。
-	* [Superagent](https://github.com/pungme/superagent-desktop)：免费的 macOS 桌面应用（MIT 开源，Windows 版测试中）。用一个对话把任务拆分给 Claude Code、Codex 和 Antigravity 智能体，每个智能体在独立的 Git 工作树中运行，可在内置浏览器中检查结果；也可用 iPhone 或 iPad 应用通过端到端加密中继回答它们的问题。
+	* [Superagent](https://github.com/pungme/superagent-desktop)：免费的开源 Mac 应用，Windows 版测试中。可将任务分给 Claude Code、Codex 和 Antigravity，在独立的 Git 工作树中并行处理，并在内置浏览器中检查结果。需自备对应的智能体账号。
 
 
 
@@ -503,7 +504,7 @@
 * [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/)：免费的桌面设计工具，可在 macOS、Windows 和 Linux 上读写本地 `.fig` 文件。可通过命令行或本地 MCP 服务接入自己的编程智能体。源码按 PolyForm Shield 许可公开。
 * [Unblur Image](https://unblurimage.io/zh)：上传模糊照片，用 AI 提高清晰度。无需注册，每天可免费导出 1 张无水印的 1K 图片。[积分包](https://unblurimage.io/zh/pricing) 4.99 美元起，支持导出 2K 和 4K 图片，单次最多批量处理 10 张。另有[非 AI 锐化工具](https://unblurimage.io/zh/unblur-image-without-ai)，在浏览器本地运行，无需上传照片。
 * [Offline GIF Editor](https://offlinegifeditor.com/)：免费在浏览器中裁剪、压缩 GIF 动图，无需注册或上传文件。可选用 AI 人像抠图，首次使用时下载 U²-Net 模型，在本地运行。支持导出 MP4、WebP 和 APNG。
-* [PixGT](https://www.pixgt.cn)：面向电商与跨境卖家的 AI 商拍与视觉引擎，可将商品白底图生成商业场景图，并支持服装模特试穿、模特替换、配饰穿戴、姿势裂变及带货短视频生成。
+* [PixGT](https://www.pixgt.cn)：上传商品照片，生成场景图和展示短视频。支持服装试穿、配饰试戴、更换模特和调整姿势。注册后可免费试用。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
@@ -540,7 +541,7 @@
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接即可免费查看和复制已有字幕，无需登录。注册免费账号后可下载纯文本（TXT）或带时间戳的字幕（SRT、VTT）。AI 总结和问答每次消耗 1 积分，无字幕视频按每分钟 3 积分转写。月付 5 美元含 1,000 积分。网页版、Chrome 扩展、REST API 和 MCP 服务器共用[积分](https://getyoutubetranscript.com/pricing)。
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可通过 REST API 或 Apify 的 MCP 服务批量获取 YouTube 视频和 Shorts 的带时间戳字幕，返回 JSON 数据供大模型分析。需要 Apify 账号，按成功获取字幕的视频数量计费。
 * [TranscriptFetch](https://transcriptfetch.com/)：通过 API 或托管的 MCP 服务获取 YouTube、TikTok 和 Instagram 视频的带时间戳逐字稿。新账号一次性获赠 50 积分。提取已有字幕每条视频消耗 1 积分。无字幕时默认用 AI 转写音频，每 5 分钟消耗 1 积分，不足 5 分钟按 5 分钟计。请求失败不扣积分。
-* [Lansy Notetaker](https://lansy.ai/desk)：适用于 macOS 和 Windows 的桌面应用，直接在电脑上录制 Zoom、Google Meet、Teams 等任意通话，无需机器人入会。通话结束几分钟后生成报告，列出决定、任务负责人、截止时间和变动的数字。可在 Claude 或 ChatGPT 中就会议内容提问，并得到原话及对应时刻。前 100 场会议免费。
+* [Lansy Notetaker](https://lansy.ai/desk)：在 macOS 或 Windows 上录制通话，无需机器人入会。自动整理决策、任务负责人和截止时间，也可通过 Claude 或 ChatGPT 查询带时间戳的原话。初始免费额度为 50 场，完成应用内任务最多再获 50 场。
 
 ### 定制知识库 / RAG
 
@@ -605,7 +606,7 @@
 * [TheFaceRatio](https://thefaceratio.com/)：在浏览器中免费分析人像照片，通过 478 个面部关键点测量五官比例，还可分析适合你的季节色彩。本地分析无需上传照片，可另选云端 AI 渲染。
 * [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。
 * [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)：Microsoft Edge 扩展，可将单个 ChatGPT、Claude 或 Gemini 对话导出为 Markdown、Word 或适合打印的 HTML/PDF。据作者介绍，导出在浏览器本地完成，每天免费 3 次，一次性购买 Pro 后不限次数。
-* [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/)：免注册、免 API 密钥的只读 [MCP 服务](https://payment-monitor.zerolog.ch/api-docs)与公开支付网络状态追踪站，每 5 分钟轮询瑞士、欧洲及全球支付清算通道与主流支付服务商（TWINT、SIC、SIC Instant、PostFinance、SEPA、T2、TIPS 等）的官方状态源，并将清算状态与网站可达性严格区分，详见[方法说明](https://payment-monitor.zerolog.ch/methodology)。后端托管服务闭源。
+* [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/)：通过免费只读的 [MCP 服务](https://payment-monitor.zerolog.ch/api-docs)查询支付网络状态。每 5 分钟检查一次官方信息，[分别报告清算状态和网站可用性](https://payment-monitor.zerolog.ch/methodology)。无需 API 密钥，每个 IP 地址每分钟最多请求 180 次。
 
 ### 教程
 
