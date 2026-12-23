@@ -580,6 +580,7 @@
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 * [B2B Influencers](https://b2binfluencer.marketing/for-agents/)：通过 AI 助手按主题查找电子通讯和播客，查看往期内容的赞助商。远程 MCP 服务免费、只读，无需 API 密钥。
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
+* [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/)：通过 MCP 连接 AI 助手，按品牌、关键词或广告形式搜索 LinkedIn 和 Meta 上的广告。搜索免费，无需注册。保存广告和跟踪品牌需要个人密钥。
 * [Adspy](https://www.adspy.sh)：用于广告研究的 MCP 服务器。可在 Claude、ChatGPT、Claude Code 或 Codex 中查询品牌公开的 Meta 和 Google 广告，以及其 TikTok、YouTube 和 Instagram 自然帖子，并给出数量和日期，不显示花费或 ROAS。月付 19 美元起，有 3 天试用，需绑定银行卡。
 * [IntentHound](https://getintenthound.com/)：分析 Facebook 群组、Reddit 和 X 上的帖子，按购买意向评分并推送潜在客户线索。AI 助手可通过 [MCP](https://getintenthound.com/mcp-guide) 查询结果。Growth 和 Scale 套餐还可起草回复供人工审核。每月 49 美元起，7 天免费试用需绑卡。
 * [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API)：非官方工具，可检查 Google 搜索的 AI 概览引用了哪些网页。通过 REST API 或 Apify 的 MCP 服务获取 JSON 格式的摘要和来源。需要 Apify 账号，每次运行和每条完成的查询都计费，免费套餐也会扣减额度。
