@@ -531,7 +531,7 @@
 * [Inplain](https://inplain.app/)：将 AI 输出转成可编辑的演示文稿、报告、电子表格或仪表盘，可通过链接分享最新版本。提供[命令行工具和 MCP 服务](https://github.com/io-oi-ai/inplain)，注册送 200 积分。
 * [AwkwardReply AI](https://awkwardreply.io)：粘贴消息或上传截图，起草给同事、客户或朋友的回复。可选 5 种语气，也能继续起草后续回复。无需注册，每天可免费生成 5 次，额度在 UTC 零点重置。
 * [Pagora](https://trypagora.com/)：用报告、电子表格或会议纪要生成演示文稿，可在线放映或导出可编辑的 PowerPoint 文件。注册即送试用积分，无需绑卡。免费版发布的页面带有“Made with Pagora”标识。[Pro 版](https://trypagora.com/pricing)月付 20 美元，每月含 7,000 积分，当月有效。
-* [Cue Office](https://cueoffice.ai/)：面向 Windows（EV 代码签名）与 macOS 的原生桌面 Office 与 PDF 套件，本地兼容 Word（`.docx`）、Excel（`.xlsx`）、PowerPoint（`.pptx`）与 PDF 文档。文档浏览免费；编辑、导出、进阶 PDF 功能与 AI 辅助写作/排版需订阅 Premium 方案（详见[服务条款](https://cueoffice.ai/terms)）。团队同时开源了 [MIT 许可的 PDF 黑框涂黑漏字与 OOXML 兼容性基准](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)。
+* [Cue Office](https://cueoffice.ai/)：可在 Windows 和 macOS 上免费查看 Word、Excel、PowerPoint 和 PDF 文件。编辑、导出、高级 PDF 工具及 AI 辅助写作和排版可能需要[付费](https://cueoffice.ai/terms)。
 
 ### 内容分析、识别、提炼
 

@@ -531,7 +531,7 @@ This list is updated regularly.
 * [Inplain](https://inplain.app/) — turn AI output into editable slides, reports, spreadsheets, or dashboards and share them via a live link. Includes a [CLI and MCP server](https://github.com/io-oi-ai/inplain). Sign-up includes 200 free credits.
 * [AwkwardReply AI](https://awkwardreply.io) — paste a message or upload a screenshot to draft a reply to a colleague, client or friend. Choose from five tones and draft follow-ups. Get five free generations a day without signing up. The limit resets at midnight UTC.
 * [Pagora](https://trypagora.com/) — turn reports, spreadsheets or meeting notes into slides. Present online or export an editable PowerPoint file. Sign up for trial credits without a credit card. Pages published on the free plan show “Made with Pagora”. [Pro](https://trypagora.com/pricing) costs $20 a month for 7,000 credits that expire at the end of each month.
-* [Cue Office](https://cueoffice.ai/) — native desktop Office and PDF suite for Windows (EV-signed) and macOS supporting Word (`.docx`), Excel (`.xlsx`), PowerPoint (`.pptx`), and PDF documents locally. Viewing documents is free; editing, export, advanced PDF tools, and AI writing/formatting workflows require a paid Premium plan ([terms](https://cueoffice.ai/terms)). Maintained alongside an [MIT-licensed PDF redaction leak & OOXML fidelity benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark).
+* [Cue Office](https://cueoffice.ai/) — view Word, Excel, PowerPoint and PDF files for free on Windows and macOS. Editing, exporting, advanced PDF tools and AI writing or formatting may require a [paid plan](https://cueoffice.ai/terms).
 
 ### Content Analysis, Recognition, and Summarization
 
