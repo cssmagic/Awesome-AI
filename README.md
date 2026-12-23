@@ -547,6 +547,7 @@ This list is updated regularly.
 * [TranscriptFetch](https://transcriptfetch.com/) — get timestamped transcripts of YouTube, TikTok and Instagram videos via the API or hosted MCP server. New accounts get 50 free credits once. Fetching existing captions costs 1 credit per video. For videos without captions, AI transcription runs by default and costs 1 credit per 5 minutes of audio, rounded up. Failed requests are free.
 * [Lansy Notetaker](https://lansy.ai/desk) — record calls on macOS or Windows without a bot joining. Review decisions, task owners and deadlines, or ask Claude or ChatGPT for timestamped quotes. Get 50 meetings free and earn up to 50 more by completing in-app tasks.
 * [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr) — a third-party Apify tool that extracts text from images, screenshots and scanned PDFs using Google Lens. It returns bounding boxes for words, lines and paragraphs and can translate the text. Use the REST API or Apify’s MCP server with an Apify account. Billed per image processed.
+* [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown) — a hosted Apify tool that converts web pages, PDFs, Word, PowerPoint, and Excel files into Markdown without menus or footers. Send up to 1,000 URLs per run through the REST API or Apify’s MCP server. It does not read pages behind a login or bot check. Requires an Apify account and charges per converted page.
 
 ### Custom Knowledge Bases and RAG
 
