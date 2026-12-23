@@ -581,6 +581,7 @@ This list is updated regularly.
 
 ### Model Inference Platforms
 
+* [MartLLM](https://martllm.com/) — a paid market of image, video, music, and speech models behind one OpenAI-compatible API and a hosted MCP server. A quote call returns the hard maximum cost of the next request and the generation runs inside that ceiling, so an agent can produce media without its spend running away. Prepaid from $5 with no free tier; only chat is `/chat/completions`, the media models are MCP tools.
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/) — an OpenAI-compatible inference API for Qwen4 35B and specialized Hemmingway writing models. Qwen4 35B supports a 1M-token context and costs $0.30 per million input tokens, $0.06 for cached input, and $1 for output. The writing models support a 256K context and have [separate rates](https://cloud.hemmingway.io/models/pricing.json). Sign in for three free chat prompts.
 
