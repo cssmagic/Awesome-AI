@@ -527,7 +527,7 @@
 * [Unive AI](https://unive.ai/)：面向美国大学申请者的 AI 辅导工具。[文书评阅工具](https://unive.ai/college-essay-grader)可对照申请题目审阅草稿，针对具体句子提出修改建议，免注册可免费评阅一篇。申请工作台还可根据成绩、课外活动和目标匹配院校与奖学金，并跟踪申请截止日期。
 * [Inplain](https://inplain.app/)：将 AI 输出转成可编辑的演示文稿、报告、电子表格或仪表盘，可通过链接分享最新版本。提供[命令行工具和 MCP 服务](https://github.com/io-oi-ai/inplain)，注册送 200 积分。
 * [AwkwardReply AI](https://awkwardreply.io)：粘贴消息或上传截图，起草给同事、客户或朋友的回复。可选 5 种语气，也能继续起草后续回复。无需注册，每天可免费生成 5 次，额度在 UTC 零点重置。
-* [Pagora](https://trypagora.com/)：将 PDF、Word 文档、汇总型电子表格（.xlsx/.csv/.tsv）、会议纪要或粗版 PPTX 草稿转化为演示文稿，支持生成前可选先审大纲。可在 pagora.page 在线放映（含演讲者视图），也可导出含原生表格、图表与内嵌字体的可编辑 PowerPoint（.pptx）文件。首个工作区含 4,000 一次性欢迎积分且免绑卡，付费方案 $20/月（年付 $180/年）起。
+* [Pagora](https://trypagora.com/)：用报告、电子表格或会议纪要生成演示文稿，可在线放映或导出可编辑的 PowerPoint 文件。注册即送试用积分，无需绑卡。免费版发布的页面带有“Made with Pagora”标识。[Pro 版](https://trypagora.com/pricing)月付 20 美元，每月含 7,000 积分，当月有效。
 
 ### 内容分析、识别、提炼
 
