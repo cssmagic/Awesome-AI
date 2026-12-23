@@ -545,7 +545,7 @@
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可通过 REST API 或 Apify 的 MCP 服务批量获取 YouTube 视频和 Shorts 的带时间戳字幕，返回 JSON 数据供大模型分析。需要 Apify 账号，按成功获取字幕的视频数量计费。
 * [TranscriptFetch](https://transcriptfetch.com/)：通过 API 或托管的 MCP 服务获取 YouTube、TikTok 和 Instagram 视频的带时间戳逐字稿。新账号一次性获赠 50 积分。提取已有字幕每条视频消耗 1 积分。无字幕时默认用 AI 转写音频，每 5 分钟消耗 1 积分，不足 5 分钟按 5 分钟计。请求失败不扣积分。
 * [Lansy Notetaker](https://lansy.ai/desk)：在 macOS 或 Windows 上录制通话，无需机器人入会。自动整理决策、任务负责人和截止时间，也可通过 Claude 或 ChatGPT 查询带时间戳的原话。初始免费额度为 50 场，完成应用内任务最多再获 50 场。
-* [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr)：可从图片、截图和扫描版 PDF 中提取文字，返回字词、行和段落的位置框，并支持可选翻译。可通过 REST API 或 Apify 的 MCP 服务调用，方便 AI 助手读取图片。需要 Apify 账号。
+* [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr)：第三方开发的 Apify 工具，借助 Google Lens 提取图片、截图和扫描版 PDF 中的文字，返回字词、行和段落的边界框，也可翻译文字。需用 Apify 账号通过 REST API 或 Apify 的 MCP 服务调用，按处理的图片数量计费。
 
 ### 定制知识库 / RAG
 
