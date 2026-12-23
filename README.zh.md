@@ -534,6 +534,7 @@
 * [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector)：英文 AI 文本检测工具，至少需 50 词，输出整体评分和疑似 AI 生成的片段，少于 120 词时仅给整体评分。检测结果为概率估计，不能作为 AI 代写的证明。网页端测试期免费，免登录每天可检测 3 次，每次最多 3,000 词。API 和远程 MCP 调用消耗账户积分。
 * [通义听悟](https://tingwu.aliyun.com/)：语音文件识别为文本，拆分章节，提炼关键信息，识别多人发言，适合处理录音采访、播客、会议记录等内容。
 * [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md)：文档解析工具，支持 PDF、扫描图片、Office 文档、网页和电子书，可提取文本、表格与公式并导出 Markdown 等格式。支持本地运行，提供 CLI、SDK 和 API。[在线体验](https://mineru.net/OpenSourceTools/Extractor)。源码采用附加条款的 Apache-2.0 许可，商用门槛与在线服务标识要求见[许可文件](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md)。
+* [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)：文档解析工具，可将 PDF、扫描件、照片和 Office 文档转为 Markdown 与表格，或按自定义字段抽取数据，并为每个值标注所在页码和位置。提供 Python 库、MCP 服务和 HTTP API。默认使用 Claude 读取页面，需要自备 API key，也支持 OpenAI 和本地视觉模型。采用 Apache-2.0 许可。
 * [Gemini Notebook（原 NotebookLM）](https://notebook.google/)：Google 的资料研究助手，可导入 PDF、网页、音频与公开视频等资料，进行基于来源的问答、摘要和交叉对照，并提供引用，也可将资料生成播客式音频摘要。适合阅读论文、整理课程或分析访谈。
 * [ChatGPT 深度研究 / Deep research](https://chatgpt.com/features/deep-research/)：围绕一个问题查阅多个来源，可指定网站、上传文件或接入资料库，最后得到带引用的报告。适合做产品调研或追溯某个结论的原始出处。
 * [Elicit](https://elicit.com/)：以超人速度分析论文。自动化耗时的研究任务，如总结论文、提取数据和汇总结论。
