@@ -534,7 +534,7 @@
 * [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector)：英文 AI 文本检测工具，至少需 50 词，输出整体评分和疑似 AI 生成的片段，少于 120 词时仅给整体评分。检测结果为概率估计，不能作为 AI 代写的证明。网页端测试期免费，免登录每天可检测 3 次，每次最多 3,000 词。API 和远程 MCP 调用消耗账户积分。
 * [通义听悟](https://tingwu.aliyun.com/)：语音文件识别为文本，拆分章节，提炼关键信息，识别多人发言，适合处理录音采访、播客、会议记录等内容。
 * [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md)：文档解析工具，支持 PDF、扫描图片、Office 文档、网页和电子书，可提取文本、表格与公式并导出 Markdown 等格式。支持本地运行，提供 CLI、SDK 和 API。[在线体验](https://mineru.net/OpenSourceTools/Extractor)。源码采用附加条款的 Apache-2.0 许可，商用门槛与在线服务标识要求见[许可文件](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md)。
-* [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)：文档解析工具，可将 PDF、扫描件、照片和 Office 文档转为 Markdown 与表格，或按自定义字段抽取数据，并为每个值标注所在页码和位置。提供 Python 库、MCP 服务和 HTTP API。默认使用 Claude 读取页面，需要自备 API key，也支持 OpenAI 和本地视觉模型。采用 Apache-2.0 许可。
+* [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)：将 PDF、扫描件、照片和 Office 文档转为 Markdown 或表格，也可提取自定义字段并标注页码和坐标。默认将页面发送给 Claude，需自备 API 密钥。也可使用 OpenAI 或本地视觉模型。提供 Python 库、MCP 服务和 HTTP API，采用 Apache 2.0 许可。
 * [Gemini Notebook（原 NotebookLM）](https://notebook.google/)：Google 的资料研究助手，可导入 PDF、网页、音频与公开视频等资料，进行基于来源的问答、摘要和交叉对照，并提供引用，也可将资料生成播客式音频摘要。适合阅读论文、整理课程或分析访谈。
 * [ChatGPT 深度研究 / Deep research](https://chatgpt.com/features/deep-research/)：围绕一个问题查阅多个来源，可指定网站、上传文件或接入资料库，最后得到带引用的报告。适合做产品调研或追溯某个结论的原始出处。
 * [Elicit](https://elicit.com/)：以超人速度分析论文。自动化耗时的研究任务，如总结论文、提取数据和汇总结论。
@@ -548,7 +548,7 @@
 * [TranscriptFetch](https://transcriptfetch.com/)：通过 API 或托管的 MCP 服务获取 YouTube、TikTok 和 Instagram 视频的带时间戳逐字稿。新账号一次性获赠 50 积分。提取已有字幕每条视频消耗 1 积分。无字幕时默认用 AI 转写音频，每 5 分钟消耗 1 积分，不足 5 分钟按 5 分钟计。请求失败不扣积分。
 * [Lansy Notetaker](https://lansy.ai/desk)：在 macOS 或 Windows 上录制通话，无需机器人入会。自动整理决策、任务负责人和截止时间，也可通过 Claude 或 ChatGPT 查询带时间戳的原话。初始免费额度为 50 场，完成应用内任务最多再获 50 场。
 * [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr)：第三方开发的 Apify 工具，借助 Google Lens 提取图片、截图和扫描版 PDF 中的文字，返回字词、行和段落的边界框，也可翻译文字。需用 Apify 账号通过 REST API 或 Apify 的 MCP 服务调用，按处理的图片数量计费。
-* [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown)：托管在 Apify 上的工具，可将网页、PDF、Word、PowerPoint 和 Excel 文件转换为 Markdown，并去除菜单和页脚。可通过 REST API 或 Apify 的 MCP 服务调用，每次最多处理 1,000 个链接。不读取需要登录或有机器人验证的页面。需要 Apify 账号，按转换的页面数量计费。
+* [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown)：将公开网页、PDF、Word 文档、PowerPoint 演示文稿和 Excel 表格转为 Markdown。通过 REST API 或 Apify 的 MCP 服务每次最多提交 1,000 个链接。需注册 Apify 账号，按成功转换的页面数量计费。跳过需要登录、付费或人机验证的页面。
 
 ### 定制知识库 / RAG
 
