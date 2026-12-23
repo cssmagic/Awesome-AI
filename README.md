@@ -80,7 +80,7 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### Seb AI
 
-* [Seb AI](https://sebaioffical.lovable.app) — AI provider trained by Seb AI Inc, with tools and reasoning. Free models: S1 Mini, S1, S1 Pro, S2, Coder and S3. Premium models: S4 and S4.1.
+* [Seb AI](https://sebaioffical.lovable.app) — AI provider trained by Seb AI Inc, with tools and reasoning. Free models: S1 Mini, S1, S1 Pro, S2, Coder and S3. Premium models: S4 and S4.1. Base models (all trained by Seb AI Inc): S1 Mini — Seb AI S1 Mini Base; S1 and S1 Pro — Seb AI S1 Base Model; S2 — Seb AI S2 Base Model; Coder — Seb AI Coder Base Model; S3 — Seb AI S3 Base Model; S4 and S4.1 — Seb AI S4 Base; SebImage V1 — SebImage Base; SebImage V1.2 — SebImage Base V1.2 (fine-tuned from SebImage Base). Documentation: https://sebaioffical.lovable.app/docs
 
 ### More Models and Resources
 
