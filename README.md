@@ -334,6 +334,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Bonega.ai](https://bonega.ai/en) — generate short videos from text or a photo, or extend an uploaded clip. A one-time [credit pack](https://bonega.ai/en/pricing) costs $10 in the US for 130 credits that never expire, enough for six 5-second clips at standard resolution.
 * [Grok Video Generator](https://grokvideo.app/) — an independent service that turns text or images into videos. Preview one 3-second video at 360p per day without signing in. Watermark-free renders require [paid credits](https://grokvideo.app/pricing). Packs start at $9.90 for 180 credits that never expire.
 * [ModelVid](https://modelvid.com/) — generate videos from text, images or reference clips for a fee. Upload a clip to [Video to Prompt](https://modelvid.com/tools/video-to-prompt) to draft a prompt based on what it shows. Free accounts can analyze 2 clips per day, up to 10 in total. The [video API](https://modelvid.com/api-pricing) uses a separate prepaid balance from Studio.
+* [ModelRush](https://modelrush.ai/) — a developer API for video models such as Wan 3, Seedance 2.6 and HappyWan. The same key also calls image, voice and text models. Video is [billed per second](https://modelrush.ai/pricing) from prepaid credit, with no subscription.
 
 ### 3D Modeling
 
