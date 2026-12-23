@@ -483,6 +483,7 @@ This list is updated regularly.
 * [Tool Use Cases](https://tools.lalipublications.com/) — a free directory organized around 30 tasks, including vibe coding, coding agents, debugging, and audio and video production. Each entry includes a short description and official pricing information.
 * [ChandlerAi](https://chandler.bet/) — a third-party chat and writing assistant with examples such as drafting email. Paid plans include a monthly query allowance. [How credits work](https://chandler.bet/FAQ/how-do-credits-work.html).
 * [AIHuntList](https://aihuntlist.com/) — browse AI tools by category, tag, or use case for free without an account. The site describes its [editorial review process](https://aihuntlist.com/about) for free and sponsored listings.
+* [ALL AI FORMS](https://allaiforms.com/) — catalog of blank government and court forms, contract templates, and workflow guides that you fill in yourself, with a search MCP endpoint at https://allaiforms.com/mcp. Most items are a one-time $4.99. It is an independent private company, not a government agency.
 
 * [World Models Atlas](https://worldmodelsatlas.site/) — a public catalogue of world-model papers, projects, and datasets with links to their original sources. Free to browse without an account; check each source’s version, benchmark split, and licence before reuse.
 * [SkillHubs](https://skillhubs.cc/) — browse agent skills by role or task in English or Chinese. Browsing is free. Pay per download or subscribe to Pro for unlimited downloads.

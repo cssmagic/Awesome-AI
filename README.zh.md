@@ -483,6 +483,7 @@
 * [Tool Use Cases](https://tools.lalipublications.com/)：按具体任务（Vibe Coding、AI 编程智能体、代码调试、音视频等 30 个场景）分类的 AI 工具导航目录，可免费浏览。每款工具附一句话简介与官方定价说明。
 * [ChandlerAi](https://chandler.bet/)：第三方 AI 对话与写作助手，提供邮件起草等用法示例。付费套餐按月分配查询额度，见[积分说明](https://chandler.bet/FAQ/how-do-credits-work.html)。
 * [AIHuntList](https://aihuntlist.com/)：按分类、标签或使用场景查找 AI 工具，免费浏览，无需注册。网站公布了免费投稿与赞助条目的[编辑审核流程](https://aihuntlist.com/about)。
+* [ALL AI FORMS](https://allaiforms.com/)：提供空白政府与法院表格、合同模板和流程指南的目录，由用户自行填写，并提供搜索用 MCP 端点 https://allaiforms.com/mcp。多数项目为一次性 4.99 美元。该网站为独立私营公司，并非政府机构。
 
 * [World Models Atlas](https://worldmodelsatlas.site/)：世界模型论文、项目与数据集的公开资料目录，附原始来源链接。可免费浏览，无需账号；复用前需核对各来源的版本、基准划分和许可。
 * [SkillHubs](https://skillhubs.cc/zh)：中英双语智能体技能目录，可按职业或任务免费浏览。支持按次付费下载，订阅 Pro 后可不限次数下载。
