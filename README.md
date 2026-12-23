@@ -545,6 +545,7 @@ This list is updated regularly.
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts) — an unofficial tool for fetching timestamped captions from YouTube videos and Shorts in bulk via REST or Apify’s MCP server. Returns JSON for analysis by language models. Requires an Apify account and charges per successful video.
 * [TranscriptFetch](https://transcriptfetch.com/) — get timestamped transcripts of YouTube, TikTok and Instagram videos via the API or hosted MCP server. New accounts get 50 free credits once. Fetching existing captions costs 1 credit per video. For videos without captions, AI transcription runs by default and costs 1 credit per 5 minutes of audio, rounded up. Failed requests are free.
 * [Lansy Notetaker](https://lansy.ai/desk) — record calls on macOS or Windows without a bot joining. Review decisions, task owners and deadlines, or ask Claude or ChatGPT for timestamped quotes. Get 50 meetings free and earn up to 50 more by completing in-app tasks.
+* [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr) — extracts text from images, screenshots and scanned PDFs, with word, line and paragraph boxes and optional translation. It runs as a REST API or through Apify's MCP server, so an AI assistant can read images. Requires an Apify account.
 
 ### Custom Knowledge Bases and RAG
 
