@@ -538,6 +538,7 @@
 * [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md)：文档解析工具，支持 PDF、扫描图片、Office 文档、网页和电子书，可提取文本、表格与公式并导出 Markdown 等格式。支持本地运行，提供 CLI、SDK 和 API。[在线体验](https://mineru.net/OpenSourceTools/Extractor)。源码采用附加条款的 Apache-2.0 许可，商用门槛与在线服务标识要求见[许可文件](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md)。
 * [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)：将 PDF、扫描件、照片和 Office 文档转为 Markdown 或表格，也可提取自定义字段并标注页码和坐标。默认将页面发送给 Claude，需自备 API 密钥。也可使用 OpenAI 或本地视觉模型。提供 Python 库、MCP 服务和 HTTP API，采用 Apache 2.0 许可。
 * [Gemini Notebook（原 NotebookLM）](https://notebook.google/)：Google 的资料研究助手，可导入 PDF、网页、音频与公开视频等资料，进行基于来源的问答、摘要和交叉对照，并提供引用，也可将资料生成播客式音频摘要。适合阅读论文、整理课程或分析访谈。
+* [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai)：面向 [iOS](https://apps.apple.com/us/app/id6581489325) 与 [Android](https://play.google.com/store/apps/details?id=chatpdf.pro)（Google Play 下载量超 100 万）的移动端文档学习应用，可将 PDF、论文与长文档转化为 AI 音频播客、结构化笔记、闪卡与可视化摘要。采用免费增值模式，提供可选应用内订阅。
 * [ChatGPT 深度研究 / Deep research](https://chatgpt.com/features/deep-research/)：围绕一个问题查阅多个来源，可指定网站、上传文件或接入资料库，最后得到带引用的报告。适合做产品调研或追溯某个结论的原始出处。
 * [Elicit](https://elicit.com/)：以超人速度分析论文。自动化耗时的研究任务，如总结论文、提取数据和汇总结论。
 * [Monica](https://monica.im/)：多功能 AI 工具箱，有浏览器插件、桌面应用和移动 App。最为人熟知的功能是基于网页内容的总结和问答。
