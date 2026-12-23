@@ -334,6 +334,7 @@
 * [Bonega.ai](https://bonega.ai/en)：用文字或照片生成短视频，也可上传已有片段继续生成。美国区[一次性积分包](https://bonega.ai/en/pricing)售价 10 美元，含 130 积分，永久有效，按标准分辨率可生成 6 段 5 秒视频。
 * [Grok Video Generator](https://grokvideo.app/)：第三方文生视频和图生视频工具。无需登录，每天可免费预览 1 段 3 秒的 360p 视频。生成无水印视频需[付费](https://grokvideo.app/pricing)，积分包 9.90 美元起，含 180 积分，永久有效。
 * [ModelVid](https://modelvid.com/)：用文字、图片或参考视频付费生成视频。上传片段到 [Video to Prompt](https://modelvid.com/tools/video-to-prompt)，可根据画面生成提示词草稿。免费账号每天可分析 2 段视频，累计最多 10 段。[视频 API](https://modelvid.com/api-pricing) 需单独充值，与工作室的余额不互通。
+* [ModelRush](https://modelrush.ai/)：面向开发者的视频模型 API，可调用 Wan 3、Seedance 2.6 和 HappyWan 等模型，同一密钥也可调用图像、语音和文本模型。视频[按秒计费](https://modelrush.ai/pricing)，使用预付余额，无需订阅。
 
 ### 3D 建模
 
