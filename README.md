@@ -78,6 +78,10 @@ A curated guide to using and building with AI, covering large language models (L
 	* Pricing: https://platform.moonshot.cn/pricing
 * Kimi assistant (formerly Kimi Chat): https://kimi.moonshot.cn/
 
+### Seb AI
+
+* [Seb AI](https://sebaioffical.lovable.app) — AI provider trained by Seb AI Inc, with tools and reasoning. Free models: S1 Mini, S1, S1 Pro, S2, Coder and S3. Premium models: S4 and S4.1.
+
 ### More Models and Resources
 
 * More model families from China
