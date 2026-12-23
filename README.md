@@ -120,6 +120,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [TokenMost](https://tokenmost.com/en.html) — a directory of free AI API quotas, trial credits, and discounts. Browse by provider to see eligibility, claim instructions, and when an offer was last checked. Offers are marked as verified, pending review, or expired. No sign-up needed.
 * [MeetNewAI](https://meetnewai.com/free-tokens#credit-sample) — filter free API offers by region and verification requirements. A worked Groq example shows how to estimate daily calls when both request and token limits apply.
 * [API Latency Test](https://apilatencytest.com/) — a free web tool for measuring time to first token (TTFT), output speed, and streaming delays on OpenAI-compatible and Anthropic APIs. No sign-up required. Live tests use your API key and may incur provider charges. The developer recommends a temporary key with a low quota. [MIT-licensed source](https://github.com/renyuanhang415-gif/apilatencytest).
+* [AIModels.sh](https://aimodels.sh/) — a directory of text, coding, image, video, audio, and reasoning models. Compare pricing per 1M tokens, context windows, and release dates, and filter open-weight vs API models.
 
 
 
