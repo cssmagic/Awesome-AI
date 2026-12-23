@@ -332,6 +332,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Everygen](https://everygen.ai/) — generate videos and images with models such as Seedance, Kling and Seedream on the web or in Claude and ChatGPT via [MCP](https://everygen.ai/ai-video-mcp). Generation uses credits from a [paid plan](https://everygen.ai/pricing).
 * [Bonega.ai](https://bonega.ai/en) — generate short videos from text or a photo, or extend an uploaded clip. A one-time [credit pack](https://bonega.ai/en/pricing) costs $10 in the US for 130 credits that never expire, enough for six 5-second clips at standard resolution.
 * [Grok Video Generator](https://grokvideo.app/) — an independent service that turns text or images into videos. Preview one 3-second video at 360p per day without signing in. Watermark-free renders require [paid credits](https://grokvideo.app/pricing). Packs start at $9.90 for 180 credits that never expire.
+* [ModelVid](https://modelvid.com/) — a paid video and image studio with a unified paid video API. Compare per-clip prices by model, resolution, and duration. Signed-in free accounts can use Video-to-Prompt twice a day, up to ten times in total.
 
 ### 3D Modeling
 

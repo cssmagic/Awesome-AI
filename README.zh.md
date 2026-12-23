@@ -332,6 +332,7 @@
 * [Everygen](https://everygen.ai/)：用 Seedance、Kling、Seedream 等模型生成视频和图片，可在网页端使用，也可通过 [MCP](https://everygen.ai/ai-video-mcp) 接入 Claude 和 ChatGPT。生成内容消耗[付费套餐](https://everygen.ai/pricing)中的积分。
 * [Bonega.ai](https://bonega.ai/en)：用文字或照片生成短视频，也可上传已有片段继续生成。美国区[一次性积分包](https://bonega.ai/en/pricing)售价 10 美元，含 130 积分，永久有效，按标准分辨率可生成 6 段 5 秒视频。
 * [Grok Video Generator](https://grokvideo.app/)：第三方文生视频和图生视频工具。无需登录，每天可免费预览 1 段 3 秒的 360p 视频。生成无水印视频需[付费](https://grokvideo.app/pricing)，积分包 9.90 美元起，含 180 积分，永久有效。
+* [ModelVid](https://modelvid.com/)：提供付费的视频与图像生成工作室，以及统一的付费视频 API。可按模型、分辨率和时长查询单条视频价格。登录后可用视频反推提示词，免费账号每天限 2 次，累计限 10 次。
 
 ### 3D 建模
 
