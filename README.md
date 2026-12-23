@@ -527,6 +527,7 @@ This list is updated regularly.
 * [Unive AI](https://unive.ai/) — a US college application coach. Its [essay grader](https://unive.ai/college-essay-grader) reviews a draft against the application prompt and suggests revisions to specific sentences. One essay review is free without an account. The application workspace also matches students with colleges and scholarships based on their grades, activities, and goals, and tracks deadlines.
 * [Inplain](https://inplain.app/) — turn AI output into editable slides, reports, spreadsheets, or dashboards and share them via a live link. Includes a [CLI and MCP server](https://github.com/io-oi-ai/inplain). Sign-up includes 200 free credits.
 * [AwkwardReply AI](https://awkwardreply.io) — paste a message or upload a screenshot to draft a reply to a colleague, client or friend. Choose from five tones and draft follow-ups. Get five free generations a day without signing up. The limit resets at midnight UTC.
+* [Pagora](https://trypagora.com/) — turn PDFs, Word documents, summary spreadsheets (.xlsx/.csv/.tsv), meeting notes, or rough PPTX drafts into slide decks, with optional outline review before generation. Present online on pagora.page or export editable PowerPoint (.pptx) files with native tables, charts, and embedded fonts. Your first workspace includes 4,000 one-time welcome credits with no card required; paid plans start at $20/month ($180/year).
 
 ### Content Analysis, Recognition, and Summarization
 
