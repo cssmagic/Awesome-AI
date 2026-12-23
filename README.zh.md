@@ -245,9 +245,9 @@
 	* [Agnost AI](https://agnost.ai/)：根据 OpenTelemetry 调用链，按自然语言规则评测 AI 智能体。可把未通过评测的对话转为测试用例，并通过 [MCP](https://docs.agnost.ai/agnost-mcp-server) 查询结果。
 		* [免费版](https://agnost.ai/pricing/)支持 3 条规则，每月包含 10 万个事件和 1 万次评测。
 	* [Superagent](https://github.com/pungme/superagent-desktop)：免费的开源 Mac 应用，Windows 版测试中。可将任务分给 Claude Code、Codex 和 Antigravity，在独立的 Git 工作树中并行处理，并在内置浏览器中检查结果。需自备对应的智能体账号。
-	* [Trodden](https://github.com/pzzaworks/trodden)：读取编程智能体的会话日志，找出智能体找过却不存在的文件，并写下指向真实文件的路标。免费开源的命令行工具（MIT 许可）。
-	* [Byheart](https://github.com/pzzaworks/byheart)：区分编程智能体查阅过的代码与凭记忆写出的代码，并对照已安装的包检查凭记忆写出的导入。免费开源的命令行工具（MIT 许可）。
-	* [Unsaid](https://github.com/pzzaworks/unsaid)：把同一个提示词交给多个编程智能体，或多次交给同一个智能体，并列出提示词没有说明的决定。免费开源的命令行工具（MIT 许可）。
+	* [Trodden](https://github.com/pzzaworks/trodden)：从编程智能体的会话日志中找出查找失败的文件路径，记录正确路径供后续会话使用。用 Rust 编写的命令行工具，采用 MIT 许可。
+	* [Byheart](https://github.com/pzzaworks/byheart)：找出编程智能体未经查证就写入的导入语句，对照已安装的软件包检查是否有效。用 Rust 编写的命令行工具，采用 MIT 许可。
+	* [Unsaid](https://github.com/pzzaworks/unsaid)：比较多个编程智能体或同一智能体多次执行相同提示词的结果，找出提示词中未明确的要求。用 Rust 编写的命令行工具，采用 MIT 许可。
 
 
 
@@ -605,7 +605,7 @@
 * [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)：健康资料目录，有 8 种语言版本，另提供 7 种语言的参考资料入口。包含 41 款免费临床工具和 5 个智能体技能。可通过只读 MCP 服务检索资料和执行计算，无需 API 密钥。
 * [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/)：免费的浏览器工具，可根据财务团队的 ERP 业务流程和支出限额，生成 AI 智能体的权限矩阵和审批规则提示词。免注册，无需连接 ERP 系统。
 * [QuorumProof](https://quorumproof.com/docs/)：免费的只读 [MCP 服务](https://quorumproof.com/mcp)，可检查 DNS 配置、比较 .NET 和 SQL 的舍入结果、查询数据库版本的支持截止日期。无需 API 密钥，可用[开源工具](https://github.com/Quorum-Proof/quorumproof-verify)离线验证结果的签名。
-* [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/)：免费的只读 MCP 服务器，可校验澳大利亚商业号码（ABN）的校验位及发票中的商品及服务税（GST）金额。无需 API 密钥。
+* [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/)：免费的只读 MCP 服务，可校验澳大利亚商业号码（ABN）的校验位，并核对发票上的商品及服务税（GST）金额。无需 API 密钥。
 * [The Face Report](https://thefacereport.com/tools/face-shape)：免费检测脸型和面部比例，无需注册，照片仅在浏览器本地处理。完整造型报告需一次性付费。另提供只读 [MCP 服务](https://thefacereport.com/plugin)和按 CC BY 4.0 授权的[面部测量统计数据](https://github.com/TaroSchenker/facial-measurement-norms)。
 * [TheFaceRatio](https://thefaceratio.com/)：在浏览器中免费分析人像照片，通过 478 个面部关键点测量五官比例，还可分析适合你的季节色彩。本地分析无需上传照片，可另选云端 AI 渲染。
 * [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。
