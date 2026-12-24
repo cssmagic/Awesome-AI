@@ -559,7 +559,7 @@
 * [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr)：第三方开发的 Apify 工具，借助 Google Lens 提取图片、截图和扫描版 PDF 中的文字，返回字词、行和段落的边界框，也可翻译文字。需用 Apify 账号通过 REST API 或 Apify 的 MCP 服务调用，按处理的图片数量计费。
 * [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown)：将公开网页、PDF、Word 文档、PowerPoint 演示文稿和 Excel 表格转为 Markdown。通过 REST API 或 Apify 的 MCP 服务每次最多提交 1,000 个链接。需注册 Apify 账号，按成功转换的页面数量计费。跳过需要登录、付费或人机验证的页面。
 * [Web2MD](https://web2md.org/)：Chrome 和 Firefox 扩展，可去除网页广告和导航栏，把正文转成 Markdown，供 AI 助手或 Obsidian 使用。访客和免费账号通过 Web2MD 服务器转换，免费账号每天可转换 3 次。Pro 和 Team 在本地转换。通过 [MCP 服务器](https://github.com/io-oi-ai/web2md) 转换网址无需注册。
-* [FeedMCP](https://feedmcp.com/zh/)：通过托管的 MCP 服务或 REST API 查询 21 个社交平台的公开帖子、评论、创作者资料、热榜和视频逐字稿，包括小红书、抖音、微信公众号、B 站、TikTok 和 YouTube。预付费，按次扣费，多数接口每次 0.003 至 0.06 美元，请求失败不扣费。新账号一次性获赠 0.10 美元。
+* [FeedMCP](https://feedmcp.com/zh/)：通过托管的 MCP 服务或 REST API 查询小红书、抖音、微信公众号、B 站、TikTok、YouTube 等 21 个平台的公开帖子、评论、创作者资料和热榜。不同接口按数据条数或调用次数计费，每条 0.0005 美元起或每次 0.003 美元起。请求失败不扣费。新用户注册即获 0.10 美元试用额度，无需绑卡。
 
 ### 定制知识库 / RAG
 
