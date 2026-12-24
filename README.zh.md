@@ -120,6 +120,7 @@
 * [TokenMost](https://tokenmost.com/)：AI API 免费额度、试用积分和折扣目录。可按服务商查看领取条件、领取方法和最近核验日期，区分已核实、待复核和已过期的活动。无需注册。
 * [MeetNewAI](https://meetnewai.com/zh/free-tokens#credit-sample)：可按地区和验证方式筛选免费 API 额度。以 Groq 为例，演示如何根据请求数和 Token 数两项上限估算每天能调用多少次。
 * [API Latency Test](https://apilatencytest.com/)：在线测量 OpenAI 兼容接口和 Anthropic API 的首个 Token 响应时间（TTFT）、输出速度和流式传输延迟。工具免费，无需注册。实测需自备 API 密钥，调用可能产生费用。开发者建议使用低额度的临时密钥。[源码](https://github.com/renyuanhang415-gif/apilatencytest)采用 MIT 许可。
+* [AIModels.sh](https://aimodels.sh/)：收录文本、编程、推理、图像、视频和音频模型，可比较 Token 价格、上下文窗口、开放权重许可和发布日期。
 
 
 
@@ -570,7 +571,7 @@
 * [Knovum](https://github.com/madebyzan/knovum)：macOS 和 Windows 上的免费桌面知识库，采用 MIT 许可。按需下载模型后，可在本机转写录音、识别扫描件并检索资料。接入本地或云端模型后，还可生成能跳回原文的答案。使用云端模型时，相关上下文会发给所选服务商。
 * [Enhanciar](https://enhanciar.in)：团队知识库，可根据 Slack、Gmail、Google Drive、Notion 和 GitHub 中的资料回答问题并附上来源链接。起草的回复和工单须经人工批准。每人每月 35 美元。
 * [Google Scholar API](https://apify.com/johnvc/google-scholar-api)：非官方 Google 学术检索工具，可通过 MCP 或 REST API 获取论文元数据、格式化引文和作者资料，用于 RAG 流程。需要 Apify 账号，按用量计费，有免费额度。
-* [Mirabase](https://github.com/mirabase/mirabase/blob/main/README.zh-CN.md)：开源（Apache-2.0）的 AI 智能体上下文系统，把带版本历史的文件、可搜索的知识库和长期记忆放在一起，并按任务返回带引用、不超出 token 预算的上下文包。可通过 MCP、REST API 或 TypeScript、Python、Go SDK 接入。可用 Docker 自托管，也可使用托管服务。自托管时，提取记忆需要接入自己的语言模型。
+* [Mirabase](https://github.com/mirabase/mirabase/blob/main/README.zh-CN.md)：开源（Apache-2.0）的 AI 智能体上下文系统，把带版本历史的文件、可搜索的知识库和长期记忆放在一起，并按任务返回带引用、不超出 token 预算的上下文包。可通过 MCP、REST API 或 TypeScript、Python、Go SDK 接入。可用 Docker 自托管，也可使用托管服务。自托管时，提取记忆需提供模型服务商的 API 密钥或通过 Ollama 接入本地模型。
 
 ### 广告 / 营销
 

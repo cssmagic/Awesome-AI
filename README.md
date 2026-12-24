@@ -120,7 +120,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [TokenMost](https://tokenmost.com/en.html) — a directory of free AI API quotas, trial credits, and discounts. Browse by provider to see eligibility, claim instructions, and when an offer was last checked. Offers are marked as verified, pending review, or expired. No sign-up needed.
 * [MeetNewAI](https://meetnewai.com/free-tokens#credit-sample) — filter free API offers by region and verification requirements. A worked Groq example shows how to estimate daily calls when both request and token limits apply.
 * [API Latency Test](https://apilatencytest.com/) — a free web tool for measuring time to first token (TTFT), output speed, and streaming delays on OpenAI-compatible and Anthropic APIs. No sign-up required. Live tests use your API key and may incur provider charges. The developer recommends a temporary key with a low quota. [MIT-licensed source](https://github.com/renyuanhang415-gif/apilatencytest).
-* [AIModels.sh](https://aimodels.sh/) — a directory of text, coding, image, video, audio, and reasoning models. Compare pricing per 1M tokens, context windows, and release dates, and filter open-weight vs API models.
+* [AIModels.sh](https://aimodels.sh/) — a directory of text, coding, image, video, audio, and reasoning models. Compare token prices, context windows, open-weight licenses, and release dates.
 
 
 
@@ -571,7 +571,7 @@ This list is updated regularly.
 * [Knovum](https://github.com/madebyzan/knovum) — a free, MIT-licensed knowledge base for macOS and Windows. Search documents, scans, and recordings locally once the OCR, transcription, and search models have downloaded. For answers with links to source passages, connect a local model or a cloud provider. Cloud requests send the relevant context to that provider.
 * [Enhanciar](https://enhanciar.in) — a team knowledge base that answers questions with links to sources in Slack, Gmail, Google Drive, Notion, and GitHub. Draft replies and tickets require human approval. $35 per user per month.
 * [Google Scholar API](https://apify.com/johnvc/google-scholar-api) — an unofficial tool for retrieving paper metadata, formatted citations, and author profiles from Google Scholar via MCP or REST for use in RAG pipelines. Requires an Apify account. Usage-based pricing with a free allowance.
-* [Mirabase](https://github.com/mirabase/mirabase) — an open-source (Apache-2.0) context system that keeps versioned files, a searchable knowledge base, and long-term memory in one place for AI agents. For each task it returns a context pack with citations, within a token budget you set. Connect through MCP, the REST API, or the TypeScript, Python, and Go SDKs. Self-host it with Docker or use the hosted service. When self-hosting, extracting memories requires your own language model.
+* [Mirabase](https://github.com/mirabase/mirabase) — an open-source (Apache-2.0) context system that keeps versioned files, a searchable knowledge base, and long-term memory in one place for AI agents. For each task it returns a context pack with citations, within a token budget you set. Connect through MCP, the REST API, or the TypeScript, Python, and Go SDKs. Self-host it with Docker or use the hosted service. For self-hosted memory extraction, supply a model provider’s API key or connect a local model through Ollama.
 
 ### Advertising and Marketing
 
