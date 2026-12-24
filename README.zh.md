@@ -513,6 +513,7 @@
 * [Unblur Image](https://unblurimage.io/zh)：上传模糊照片，用 AI 提高清晰度。无需注册，每天可免费导出 1 张无水印的 1K 图片。[积分包](https://unblurimage.io/zh/pricing) 4.99 美元起，支持导出 2K 和 4K 图片，单次最多批量处理 10 张。另有[非 AI 锐化工具](https://unblurimage.io/zh/unblur-image-without-ai)，在浏览器本地运行，无需上传照片。
 * [Offline GIF Editor](https://offlinegifeditor.com/)：免费在浏览器中裁剪、压缩 GIF 动图，无需注册或上传文件。可选用 AI 人像抠图，首次使用时下载 U²-Net 模型，在本地运行。支持导出 MP4、WebP 和 APNG。
 * [PixGT](https://www.pixgt.cn)：上传商品照片，生成场景图和展示短视频。支持服装试穿、配饰试戴、更换模特和调整姿势。注册后可免费试用。
+* [cv.cm 深度图生成器](https://cv.cm/zh-cn/depth-map/)：在浏览器中用 Depth Anything V2 Small 从照片生成深度图，可下载与原图同尺寸的灰度或彩色 PNG，用于 ControlNet、Blender 置换贴图或 3D 照片效果。模型约 25–100 MB，只需下载一次，照片不上传。免费，无需注册。深度为相对值，不是实际米数。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
