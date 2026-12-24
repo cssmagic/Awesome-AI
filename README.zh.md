@@ -556,6 +556,7 @@
 * [Lansy Notetaker](https://lansy.ai/desk)：在 macOS 或 Windows 上录制通话，无需机器人入会。自动整理决策、任务负责人和截止时间，也可通过 Claude 或 ChatGPT 查询带时间戳的原话。初始免费额度为 50 场，完成应用内任务最多再获 50 场。
 * [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr)：第三方开发的 Apify 工具，借助 Google Lens 提取图片、截图和扫描版 PDF 中的文字，返回字词、行和段落的边界框，也可翻译文字。需用 Apify 账号通过 REST API 或 Apify 的 MCP 服务调用，按处理的图片数量计费。
 * [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown)：将公开网页、PDF、Word 文档、PowerPoint 演示文稿和 Excel 表格转为 Markdown。通过 REST API 或 Apify 的 MCP 服务每次最多提交 1,000 个链接。需注册 Apify 账号，按成功转换的页面数量计费。跳过需要登录、付费或人机验证的页面。
+* [Web2MD](https://web2md.org/)：Chrome/Firefox 浏览器插件，一键把网页转成干净的 Markdown，先去掉广告、菜单和侧边栏，再发送到 ChatGPT、Claude、Gemini、DeepSeek，或保存到 Obsidian。为 Reddit、GitHub、arXiv、微信公众号文章等站点做了专门提取。开发者可用 CLI 和 MCP server（`web2md-mcp-server`，转换引擎[源码](https://github.com/io-oi-ai/web2md)）让 Claude Code、Cursor 读取网页。免费版每天 3 次，Pro 每月 9 美元起。
 
 ### 定制知识库 / RAG
 
