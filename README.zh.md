@@ -250,7 +250,7 @@
 	* [Trodden](https://github.com/pzzaworks/trodden)：从编程智能体的会话日志中找出查找失败的文件路径，记录正确路径供后续会话使用。用 Rust 编写的命令行工具，采用 MIT 许可。
 	* [Byheart](https://github.com/pzzaworks/byheart)：找出编程智能体未经查证就写入的导入语句，对照已安装的软件包检查是否有效。用 Rust 编写的命令行工具，采用 MIT 许可。
 	* [Unsaid](https://github.com/pzzaworks/unsaid)：比较多个编程智能体或同一智能体多次执行相同提示词的结果，找出提示词中未明确的要求。用 Rust 编写的命令行工具，采用 MIT 许可。
-	* [Memory Cloud](https://www.memcloud.app)：面向 Claude Code、Codex、Cursor 等编程 Agent 的共享云端记忆层，在一个 Agent 里记下的决定、偏好或经验，可以在另一个 Agent 里召回，换一台电脑也可以。每条记忆保留不可变的修订历史。客户端薄层、CLI、纯云端 stdio MCP 服务器和各 Agent 接入以 Apache 2.0 许可开源，托管的云端记忆服务闭源。[源码](https://github.com/DomiAi2026/memory-cloud)。
+	* [Memory Cloud](https://www.memcloud.app)：将项目决策和偏好保存在云端，换设备或在 Claude Code、Codex 和 Cursor 之间切换时可继续使用。通过 MCP 读写记忆需登录或提供设备令牌。[客户端、命令行工具、MCP 服务器和插件](https://github.com/DomiAi2026/memory-cloud) 采用 Apache 2.0 许可开源，云端服务闭源。
 
 
 

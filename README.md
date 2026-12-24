@@ -250,7 +250,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Trodden](https://github.com/pzzaworks/trodden) — scan coding agent logs for failed file lookups and record the correct paths for future sessions. MIT-licensed Rust CLI.
 	* [Byheart](https://github.com/pzzaworks/byheart) — flag imports a coding agent added without looking them up and check them against installed packages. MIT-licensed Rust CLI.
 	* [Unsaid](https://github.com/pzzaworks/unsaid) — compare responses to the same prompt across coding agents or repeated runs to identify decisions the prompt leaves open. MIT-licensed Rust CLI.
-	* [Memory Cloud](https://www.memcloud.app) — a shared cloud memory layer for coding Agents such as Claude Code, Codex, and Cursor, so a decision, preference, or lesson saved in one Agent can be recalled in another, including on another computer. Each memory keeps an immutable revision history. The client thin layer, CLI, pure-cloud stdio MCP server, and Agent integrations are open source under Apache 2.0; the hosted cloud memory service is closed source. [Source](https://github.com/DomiAi2026/memory-cloud).
+	* [Memory Cloud](https://www.memcloud.app) — save project decisions and preferences in the cloud and reuse them across devices in Claude Code, Codex, and Cursor. Reading or writing memories via MCP requires signing in or providing a device token. The [client, CLI, MCP server, and plugins](https://github.com/DomiAi2026/memory-cloud) are open source under Apache 2.0. The hosted service is closed source.
 
 
 
