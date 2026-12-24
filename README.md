@@ -431,7 +431,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) — an open-source virtual try-on model. [Online demo](https://huggingface.co/spaces/levihsu/OOTDiffusion).
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
 * [Hang a Masterpiece](https://hangamasterpiece.com/your-room) — a free AI assistant that suggests public-domain paintings, frames, and layouts. Upload a room photo to preview the artwork to scale, or describe your space without a photo. Framed prints cost extra and shipping excludes China.
-* [WeFork AI](https://wefork.ai/) — create, play, and remix 2D/3D HTML5 and WebGL browser games through natural-language chat. Playing all community games is free with no account required; creating and one-click forking games in the browser studio includes a free tier.
+* [WeFork AI](https://wefork.ai/) — play public 2D and 3D games for free in a desktop or mobile browser. Sign in to create games by chatting with AI or remix games whose creators allow it.
 
 This list is updated regularly.
 
