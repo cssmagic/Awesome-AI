@@ -121,6 +121,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [MeetNewAI](https://meetnewai.com/free-tokens#credit-sample) — filter free API offers by region and verification requirements. A worked Groq example shows how to estimate daily calls when both request and token limits apply.
 * [API Latency Test](https://apilatencytest.com/) — a free web tool for measuring time to first token (TTFT), output speed, and streaming delays on OpenAI-compatible and Anthropic APIs. No sign-up required. Live tests use your API key and may incur provider charges. The developer recommends a temporary key with a low quota. [MIT-licensed source](https://github.com/renyuanhang415-gif/apilatencytest).
 * [AIModels.sh](https://aimodels.sh/) — a directory of text, coding, image, video, audio, and reasoning models. Compare token prices, context windows, open-weight licenses, and release dates.
+* [MartLLM](https://martllm.com/) — an OpenAI- and Anthropic-compatible API and hosted MCP server for chat, image, video, music and speech models. Media-heavy: 287 image and 572 video output models, with the price of a call quoted before it runs and an optional per-call ceiling.
 
 
 

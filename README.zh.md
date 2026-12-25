@@ -121,6 +121,7 @@
 * [MeetNewAI](https://meetnewai.com/zh/free-tokens#credit-sample)：可按地区和验证方式筛选免费 API 额度。以 Groq 为例，演示如何根据请求数和 Token 数两项上限估算每天能调用多少次。
 * [API Latency Test](https://apilatencytest.com/)：在线测量 OpenAI 兼容接口和 Anthropic API 的首个 Token 响应时间（TTFT）、输出速度和流式传输延迟。工具免费，无需注册。实测需自备 API 密钥，调用可能产生费用。开发者建议使用低额度的临时密钥。[源码](https://github.com/renyuanhang415-gif/apilatencytest)采用 MIT 许可。
 * [AIModels.sh](https://aimodels.sh/)：收录文本、编程、推理、图像、视频和音频模型，可比较 Token 价格、上下文窗口、开放权重许可和发布日期。
+* [MartLLM](https://martllm.com/)：兼容 OpenAI 与 Anthropic 的 API，并提供托管 MCP 服务器，覆盖对话、图像、视频、音乐与语音模型。以媒体为主：287 个图像、572 个视频输出模型，调用前先给出价格，可设置单次调用上限。
 
 
 
