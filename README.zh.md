@@ -600,6 +600,7 @@
 * [ASOAPI](https://asoapi.dev/)：发现排名上升的新应用，按问题归纳一星和二星差评，评估 App Store 优化关键词。可通过 REST API、[MCP](https://asoapi.dev/mcp) 或[开源命令行工具](https://github.com/Weld00/open-aso)查询 App Store 和 Google Play 数据。免密钥试用 MCP 时，每个 IP 地址每小时可调用 5 次。注册赠送 100 积分，积分包 12 美元起，含 2,000 积分，永久有效。
 * [traxy](https://traxy.ai/)：根据 LinkedIn 互动发现潜在企业客户，按目标客户画像评估匹配度，通过 LinkedIn 或邮件联系。可通过 OAuth 授权的 [MCP 服务](https://docs.traxy.ai/integrations/ai-clients)或[开源插件](https://github.com/traxy-ai/traxy-plugin)接入 AI 助手。[月付方案](https://traxy.ai/pricing) 149 美元起。
 * [FirstSales](https://firstsales.io/)：面向冷邮件开发的 AI 销售助手。邮箱预热期为 21 天，每小时检查一次邮箱健康状况。所有套餐均不限邮箱、团队成员和工作区数量。提供 REST API 和[命令行工具](https://github.com/firstsalesio/firstsales-cli)。无免费版；每月 29 美元起，可花 1 美元试用 3 天。
+* [SeedTopic](https://seedtopic.com/en/features/reddit-mcp-server)：通过 [MIT 开源的 stdio MCP 服务](https://github.com/Pocketaigc/seedtopic-mcp) 或 REST API，在 Claude Desktop、Cursor 或 Codex 中检查 Reddit 公开版规、标签要求与未登录可见性。版规预检与离线 `--demo` 模式免费且无需 API 密钥；可选付费执行积分按次购买，18 美元起，无月费绑定。
 
 ### 模型推理平台
 
