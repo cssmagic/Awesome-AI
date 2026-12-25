@@ -144,6 +144,7 @@ A curated guide to using and building with AI, covering large language models (L
 * Anthropic’s AI coding service can explore a project, plan and implement changes across files, fix bugs, run tests, and handle Git workflows. One Claude subscription gives access to multiple interfaces, including the CLI, desktop app, IDE extensions, and web app.
 * Website: https://claude.com/product/claude-code
 * Documentation: https://code.claude.com/docs/en/overview
+	* [What changed since your version](https://lidnight.app/en/intel/claude-code.html) — pick the version you run to see the newer release notes, with breaking changes and changed defaults first. Quoted from the official GitHub releases, no sign-in.
 * Ways to use Claude Code
 	* [Desktop app](https://code.claude.com/docs/en/desktop) — the Code tab in Claude Desktop lets you run sessions in parallel, review diffs, use a built-in terminal, and preview apps. Available on macOS and Windows, with a Linux beta.
 	* CLI — work on local repositories in the terminal, use command-line tools and MCP, and run Claude Code in scripts or automated workflows.
