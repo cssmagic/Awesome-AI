@@ -293,7 +293,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat) — generate a digital plush-style image from a prompt or an uploaded reference photo. Sign in to use generation credits. The [Starter plan](https://www.jellymate.ai/pricing) includes 180 credits for $9/month. Independent of Jellycat.
 * [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
 * [Veida AI](https://veida.ai/) — generate images and edit photos online. Try the first image without an account. Sign in with Google for unlimited free use of Veida AI Image v1. [GPT Image 2](https://veida.ai/image/gpt-image-2) costs 50 credits per image on the credit plan. Also available via MCP.
-* [ImagineArt](https://imagine.art/) — AI image and video generation platform. Developers and agents can generate media through its API or hosted MCP server at `https://mcp.imagine.art`.
+* [ImagineArt](https://imagine.art/) — generate images and videos, upscale images, and remove backgrounds. Developers can use the API. The [hosted MCP server](https://www.imagine.art/mcp) lets you generate content in Claude or ChatGPT using your ImagineArt account and credits, without an API key.
 
 ### AI Video Generation
 

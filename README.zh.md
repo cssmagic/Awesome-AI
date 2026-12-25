@@ -293,7 +293,7 @@
 * [JellyMate](https://www.jellymate.ai/create-your-own-jellycat)：用文字描述或上传参考照片，生成毛绒玩偶风格的图片。需登录并消耗积分。[Starter 套餐](https://www.jellymate.ai/pricing)每月 9 美元，含 180 积分。该服务与 Jellycat 品牌无隶属关系。
 * [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
 * [Veida AI](https://veida.ai/)：在线生成图片和编辑照片，首张图无需注册。用 Google 账号登录后可免费不限次使用 Veida AI Image v1。按积分计费时，[GPT Image 2](https://veida.ai/image/gpt-image-2) 每张图消耗 50 积分。也支持通过 MCP 接入。
-* [ImagineArt](https://imagine.art/)：AI 图像与视频生成平台。开发者和智能体可通过其 API 或托管 MCP 服务 `https://mcp.imagine.art` 生成媒体内容。
+* [ImagineArt](https://imagine.art/)：生成图像和视频，也可放大图片、去除背景。开发者可通过 API 接入。使用[托管的 MCP 服务](https://www.imagine.art/mcp)时，登录 ImagineArt 账号即可在 Claude 或 ChatGPT 中生成内容，消耗账号积分，无需 API 密钥。
 
 ### AI 视频生成
 
