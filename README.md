@@ -382,7 +382,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [TalkPix](https://www.talkpix.ai/) — turn one photo plus a script or an audio file into a lip-synced talking-photo video. A REST API and a hosted MCP server for Claude are available. No free tier; one-time credit packs start at $5, with no subscription.
 * [SpokesX](https://www.spokesx.com/) — create marketing videos from scripts using reusable AI presenters. Video generation requires a paid plan. [Free tools](https://www.spokesx.com/tools) estimate script duration and credit usage.
 * [60db](https://60db.ai/) — a voice API for text-to-speech in 30 languages, speech-to-text in 40+ languages with speaker labels, and voice cloning. Also offers voice agents, phone numbers, and a hosted [MCP server](https://60db.ai/mcp) that requires sign-in. The [free plan](https://60db.ai/pricing) includes 3,000 credits per month; paid plans start at $6/month.
-* [Narrata](https://github.com/Kernel-Hunter/narrata) — reads PDFs, EPUBs, web pages, and pasted text aloud and highlights each word. The English voices run in the browser, so documents are not uploaded. Available as a web app and a Chrome extension (installed from the GitHub release), MIT-licensed.
+* [Narrata](https://github.com/Kernel-Hunter/narrata) — reads PDFs, EPUBs, web pages, and pasted text aloud and highlights each word. Only English is supported. The browser downloads the selected voice model on first use and synthesizes speech locally without uploading documents. Available as a web app and a Chrome extension (installed from the GitHub release), MIT-licensed.
 
 ### Online Stable Diffusion Tools
 
@@ -494,8 +494,7 @@ This list is updated regularly.
 * [SkillHubs](https://skillhubs.cc/) — browse agent skills by role or task in English or Chinese. Browsing is free. Pay per download or subscribe to Pro for unlimited downloads.
 * [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — browse AI products from independent founders who fund their own startups or have raised pre-seed or angel funding. Submit a product via a GitHub pull request.
 * [WarpNav](https://warpnav.com/) — a Chinese-language directory of AI tools, open-source projects and utilities. Guides cover running models locally, estimating GPU memory needs and troubleshooting.
-* [AllAITools](https://allaitools.app/) — curated, editorially reviewed directory of 107+ AI tools and foundation models across 18 categories with verified pricing tiers, side-by-side comparisons, and a browser-local AI Stack builder. Free to browse and submit.
-
+* [AITools](https://allaitools.app/) — search for AI tools and models by task or browse categories such as coding, image generation, video editing, and text-to-speech.
 
 ### Image Editing, Graphic Design, and UI Design
 
