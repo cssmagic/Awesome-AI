@@ -381,6 +381,7 @@
 * [TalkPix](https://www.talkpix.ai/)：上传一张照片，配上文字脚本或音频，生成口型同步的照片说话视频。提供 REST API 和可在 Claude 中使用的托管 MCP 服务。无免费额度；一次性积分包 5 美元起，无需订阅。
 * [SpokesX](https://www.spokesx.com/)：可用脚本和可重复使用的 AI 主播制作营销视频。生成视频需付费，可用[免费工具](https://www.spokesx.com/tools)估算脚本时长和积分用量。
 * [60db](https://60db.ai/)：语音 API，支持 30 种语言的文本转语音、40 多种语言的语音转文本（可区分说话人）和声音克隆。另提供语音智能体、电话号码，以及需登录的托管[MCP 服务](https://60db.ai/mcp)。[免费版](https://60db.ai/pricing)每月含 3,000 积分，付费套餐每月 6 美元起。
+* [Narrata](https://github.com/Kernel-Hunter/narrata)：朗读 PDF、EPUB、网页和粘贴的文本，并逐词高亮。目前仅支持英语，语音在浏览器本地生成，文档不会上传。提供网页版和 Chrome 扩展（需从 GitHub Release 下载安装），MIT 开源。
 
 ### 在线 SD 绘画
 
