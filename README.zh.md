@@ -339,6 +339,7 @@
 * [Grok Video Generator](https://grokvideo.app/)：第三方文生视频和图生视频工具。无需登录，每天可免费预览 1 段 3 秒的 360p 视频。生成无水印视频需[付费](https://grokvideo.app/pricing)，积分包 9.90 美元起，含 180 积分，永久有效。
 * [ModelVid](https://modelvid.com/)：用文字、图片或参考视频付费生成视频。上传片段到 [Video to Prompt](https://modelvid.com/tools/video-to-prompt)，可根据画面生成提示词草稿。免费账号每天可分析 2 段视频，累计最多 10 段。[视频 API](https://modelvid.com/api-pricing) 需单独充值，与工作室的余额不互通。
 * [aivd.ai](https://aivd.ai/zh)：使用可灵、Seedance、Veo 等模型根据文字或图片生成视频。只读的 [MCP 服务](https://aivd.ai/api/mcp) 可对比模型、预估积分消耗。生成视频需在网站上操作，可订阅或单独购买[积分包](https://aivd.ai/pricing)，每包 4.90 美元起。
+* [E-Labs](https://www.elabsai.com/)：在一个网页工作室里用多种模型生成视频、图片、音乐和语音，每次生成前都会显示价格。免费账号每天可生成 5 张图片。生成视频需[预付充值](https://www.elabsai.com/pricing/)，10 美元起，无需订阅。免费的 [Last Frame Extractor](https://www.elabsai.com/tools/last-frame-extractor/) 可在浏览器中保存视频的最后一帧，用作下一段视频的起始画面，无需注册。
 
 ### 3D 建模
 
