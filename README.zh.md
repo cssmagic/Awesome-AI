@@ -144,6 +144,7 @@
 * 简介：Anthropic 的 AI 编程服务，可理解项目、规划并实现多文件修改、修复问题、运行测试和处理 Git 工作流。提供 CLI、桌面客户端、IDE 插件和网页版，可通过同一 Claude 订阅使用多个入口。
 * 官网：https://claude.com/product/claude-code
 * 官方文档：https://code.claude.com/docs/en/overview
+	* [按版本查看更新](https://lidnight.app/en/intel/claude-code.html)（英文）：选择当前使用的版本，即可查看之后各版本的更新说明，破坏性变更和默认值改动排在最前。内容引自官方 GitHub Releases，无需登录。
 * 产品形态与入口：
 	* [桌面客户端](https://code.claude.com/docs/en/desktop)：集成在 Claude Desktop 的 Code 标签页中，可并行运行多个会话、查看代码差异、使用内置终端和预览应用。支持 macOS、Windows，Linux 版目前为测试版。
 	* CLI：在终端中操作本地代码库，可结合命令行工具与 MCP，也可用于脚本和自动化流程。
