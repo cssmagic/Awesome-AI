@@ -338,7 +338,7 @@
 * [Bonega.ai](https://bonega.ai/en)：用文字或照片生成短视频，也可上传已有片段继续生成。美国区[一次性积分包](https://bonega.ai/en/pricing)售价 10 美元，含 130 积分，永久有效，按标准分辨率可生成 6 段 5 秒视频。
 * [Grok Video Generator](https://grokvideo.app/)：第三方文生视频和图生视频工具。无需登录，每天可免费预览 1 段 3 秒的 360p 视频。生成无水印视频需[付费](https://grokvideo.app/pricing)，积分包 9.90 美元起，含 180 积分，永久有效。
 * [ModelVid](https://modelvid.com/)：用文字、图片或参考视频付费生成视频。上传片段到 [Video to Prompt](https://modelvid.com/tools/video-to-prompt)，可根据画面生成提示词草稿。免费账号每天可分析 2 段视频，累计最多 10 段。[视频 API](https://modelvid.com/api-pricing) 需单独充值，与工作室的余额不互通。
-* [aivd.ai](https://aivd.ai/zh)：多模型 AI 文生视频与图生视频工作台，在同一界面聚合 Kling 3.0、Sora 2、Veo 3.1、Hailuo 2.3、Seedance 2.0、Wan 2.6 和 Vidu Q3。另提供免鉴权只读远程[MCP 服务](https://aivd.ai/api/mcp)，支持查询机型、横向对比与积分成本预估。视频生成按量计费，一次性积分包 4.90 美元起（无需订阅，支持银行卡、支付宝和微信支付），也提供月度套餐。
+* [aivd.ai](https://aivd.ai/zh)：使用可灵、Seedance、Veo 等模型根据文字或图片生成视频。只读的 [MCP 服务](https://aivd.ai/api/mcp) 可对比模型、预估积分消耗。生成视频需在网站上操作，可订阅或单独购买[积分包](https://aivd.ai/pricing)，每包 4.90 美元起。
 
 ### 3D 建模
 
