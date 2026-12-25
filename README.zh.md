@@ -496,6 +496,7 @@
 * [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)：收录独立创业者开发的 AI 产品，限自筹资金、种子轮前融资或天使轮融资的项目。可通过 GitHub PR 投稿。
 * [WarpNav 曲速导航](https://warpnav.com/)：收录 AI 工具、开源项目和实用软件，提供模型本地部署、显存需求估算和常见问题排查指南。
 * [AITools](https://allaitools.app/zh)：按任务或类别查找 AI 工具和模型，涵盖编程、图像生成、视频剪辑、语音合成等用途。
+* [TiorAI](https://tiorai.com/)：英文 AI 工具目录，提供工具对比、提示词库和术语表。可免费浏览，无需账号；提交工具需注册账号，由编辑审核。
 
 ### 图像处理 / 图形设计 / UI 设计
 
