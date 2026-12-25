@@ -494,6 +494,8 @@
 * [SkillHubs](https://skillhubs.cc/zh)：中英双语智能体技能目录，可按职业或任务免费浏览。支持按次付费下载，订阅 Pro 后可不限次数下载。
 * [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)：收录独立创业者开发的 AI 产品，限自筹资金、种子轮前融资或天使轮融资的项目。可通过 GitHub PR 投稿。
 * [WarpNav 曲速导航](https://warpnav.com/)：收录 AI 工具、开源项目和实用软件，提供模型本地部署、显存需求估算和常见问题排查指南。
+* [AllAITools](https://allaitools.app/zh) — 人工评测精选 AI 工具与大模型导航，覆盖 18 大分类、107+ 款工具的核验定价、横向对比及浏览器本地 AI Stack 组合工具，免费浏览与提交。
+
 
 ### 图像处理 / 图形设计 / UI 设计
 

@@ -494,6 +494,8 @@ This list is updated regularly.
 * [SkillHubs](https://skillhubs.cc/) — browse agent skills by role or task in English or Chinese. Browsing is free. Pay per download or subscribe to Pro for unlimited downloads.
 * [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups) — browse AI products from independent founders who fund their own startups or have raised pre-seed or angel funding. Submit a product via a GitHub pull request.
 * [WarpNav](https://warpnav.com/) — a Chinese-language directory of AI tools, open-source projects and utilities. Guides cover running models locally, estimating GPU memory needs and troubleshooting.
+* [AllAITools](https://allaitools.app/) — curated, editorially reviewed directory of 107+ AI tools and foundation models across 18 categories with verified pricing tiers, side-by-side comparisons, and a browser-local AI Stack builder. Free to browse and submit.
+
 
 ### Image Editing, Graphic Design, and UI Design
 
