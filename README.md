@@ -339,6 +339,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Grok Video Generator](https://grokvideo.app/) — an independent service that turns text or images into videos. Preview one 3-second video at 360p per day without signing in. Watermark-free renders require [paid credits](https://grokvideo.app/pricing). Packs start at $9.90 for 180 credits that never expire.
 * [ModelVid](https://modelvid.com/) — generate videos from text, images or reference clips for a fee. Upload a clip to [Video to Prompt](https://modelvid.com/tools/video-to-prompt) to draft a prompt based on what it shows. Free accounts can analyze 2 clips per day, up to 10 in total. The [video API](https://modelvid.com/api-pricing) uses a separate prepaid balance from Studio.
 * [aivd.ai](https://aivd.ai/) — generate videos from text or images with Kling, Seedance, Veo, and other models. The read-only [MCP server](https://aivd.ai/api/mcp) lets you compare models and estimate credit costs. Generate clips on the website using a subscription or [one-time credit packs](https://aivd.ai/pricing) starting at $4.90.
+* [MotionPrompt](https://dxstudio.dev/prompts/) — a free, no-login gallery that searches 22,816 AI video generations from 30 models (Seedance, Kling, Veo, Wan, Muse Video and others) by prompt text, duration, aspect ratio and style, with a link back to each original post. A zero-dependency [MCP server](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) lets Claude Code and other MCP clients search the same catalog.
 
 ### 3D Modeling
 

@@ -339,6 +339,7 @@
 * [Grok Video Generator](https://grokvideo.app/)：第三方文生视频和图生视频工具。无需登录，每天可免费预览 1 段 3 秒的 360p 视频。生成无水印视频需[付费](https://grokvideo.app/pricing)，积分包 9.90 美元起，含 180 积分，永久有效。
 * [ModelVid](https://modelvid.com/)：用文字、图片或参考视频付费生成视频。上传片段到 [Video to Prompt](https://modelvid.com/tools/video-to-prompt)，可根据画面生成提示词草稿。免费账号每天可分析 2 段视频，累计最多 10 段。[视频 API](https://modelvid.com/api-pricing) 需单独充值，与工作室的余额不互通。
 * [aivd.ai](https://aivd.ai/zh)：使用可灵、Seedance、Veo 等模型根据文字或图片生成视频。只读的 [MCP 服务](https://aivd.ai/api/mcp) 可对比模型、预估积分消耗。生成视频需在网站上操作，可订阅或单独购买[积分包](https://aivd.ai/pricing)，每包 4.90 美元起。
+* [MotionPrompt](https://dxstudio.dev/prompts/)：免费、无需登录的 AI 视频提示词库，收录 30 个模型（Seedance、可灵、Veo、Wan、Muse Video 等）的 22,816 条真实生成案例，可按提示词、时长、画面比例和风格筛选，每条结果都附原帖链接。配套的零依赖 [MCP 服务](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) 让 Claude Code 等 MCP 客户端直接检索同一库。
 
 ### 3D 建模
 
