@@ -225,6 +225,7 @@
 	* [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API)：Apache-2.0 开源的自托管工具，让已有的网页或脚本通过 OpenAI 兼容接口调用本机已接入的 Codex、Claude Code 等编程助手。自带无需模型账号的离线样例；调用真实智能体仍使用各自的账号与额度。
 	* [CC Switch](https://github.com/farion1231/cc-switch)：AI 编程工具配置管理器，可为 Claude Code、Codex、Gemini CLI 等工具切换 API 供应商，统一管理 MCP、Skills 和提示词，也可查看 ChatGPT 订阅的额度重置时间和 Codex 积分余额。支持 Windows、macOS 和 Linux。MIT 开源，模型服务费用另计。
 	* [VelCode](https://huanvel.com/download/)：基于 t3code 的免费 macOS 和 Windows 编程客户端，可切换 Claude Code、Codex、Gemini 和 Grok，在独立的 Git 工作树中运行任务、审阅改动，统一管理 Skills 和 MCP 服务。桌面端运行时，可用 Android 手机远程审批。登录 Huanvel 可使用其共享套餐或预付余额，并查看剩余额度，也可接入自己的 API Key 或官方 CLI 订阅，模型费用按所选渠道结算。[版本下载](https://github.com/pumpkinn-sn/huanvel-studio-releases)。
+	* [Shannon Atlast](https://github.com/royjulien/shannon-atlast)：MIT 开源的原生 macOS 应用，可并排运行 Claude Code、Codex、Grok 和 Gemini，并内置浏览器。每个项目使用独立的浏览器配置文件，多个 Agent 并行时各自保持正确的登录账号。需要 macOS 26。
 	* [Orbi](https://orbi.build/zh/)：面向 GitHub 的 AI 编程交付工具。给 Issue 添加 `ai-ready` 标签后，在独立工作区实现和测试，通过独立 AI 会话评审与修复，并在满足合并条件后自动合并 PR。AGPL-3.0 开源，可自托管；模型服务费用另计，另有提供有限免费试用的付费 Cloud 托管版。
 	* [deed.page](https://deed.page)：面向 AI 编程 Agent 的静态网站托管服务，通过 HTTP API、MCP 或 [Agent Skill](https://github.com/f-o-x11/deed-page-skill) 发布 HTML 页面或静态文件夹，无需注册账号，生成的公开链接默认无到期时间。单次发布请求上限为 4 MB，较大站点需分步上传，详见[文档](https://deed.page/docs)。
 		* 定价：有额度限制的免费套餐及付费订阅。
