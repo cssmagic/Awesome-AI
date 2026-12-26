@@ -341,6 +341,7 @@
 * [ModelVid](https://modelvid.com/)：用文字、图片或参考视频付费生成视频。上传片段到 [Video to Prompt](https://modelvid.com/tools/video-to-prompt)，可根据画面生成提示词草稿。免费账号每天可分析 2 段视频，累计最多 10 段。[视频 API](https://modelvid.com/api-pricing) 需单独充值，与工作室的余额不互通。
 * [aivd.ai](https://aivd.ai/zh)：使用可灵、Seedance、Veo 等模型根据文字或图片生成视频。只读的 [MCP 服务](https://aivd.ai/api/mcp) 可对比模型、预估积分消耗。生成视频需在网站上操作，可订阅或单独购买[积分包](https://aivd.ai/pricing)，每包 4.90 美元起。
 * [MotionPrompt](https://dxstudio.dev/prompts/)：免费检索 AI 视频提示词和生成案例，可按关键词、模型、时长、画面比例和风格筛选，并查看原帖。[MCP 服务](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) 需 Node.js 18 或更高版本，无需登录或 API 密钥。
+* [Minecraft Style Video](https://github.com/yuzhang-zhong/minecraft-style-video) / [LEGO Style Video](https://github.com/yuzhang-zhong/lego-style-video)：两个免费的 MIT 开源 Agent Skill，可在 Claude Code、Codex、Cursor 等工具里用。讲一段故事，它会拆成四个镜头的 9:16 竖屏短片，用 Node.js 18+ 和 ffmpeg 在本地渲染 3D 预览，再写好可以拿去 Kling、Seedance 等视频模型用的提示词。两个项目都与 Mojang、微软和乐高集团无关。
 
 ### 3D 建模
 
