@@ -484,6 +484,7 @@ This list is updated regularly.
 	* China site: https://www.coze.cn/
 	* Chinese documentation for the international edition: https://www.coze.com/docs/zh_cn/welcome.html
 	* Chinese documentation for the China edition: https://www.coze.cn/docs/guides/welcome
+* [Shuka Planet](https://shukaplanet.com/en/) — daily-updated AI subscription price comparison (ChatGPT Plus, Claude Pro, Gemini, Grok, Cursor) that separates direct top-up with warranty from bare low-price and ready-made-account listings, with payment-failure troubleshooting guides and free open JSON/CSV price data plus llms.txt. The operator's own store is labeled and disclosed on site. Free to browse without an account.
 * [Toolify.ai](https://www.toolify.ai/) — a directory of AI tools organized by category.
 * [There's An AI For That (TAAFT)](https://theresanaiforthat.com/) — describe a task to find AI tools that can do it.
 * [RespawnStack](https://respawnstack.com/) — a curated directory of AI tools for game developers.

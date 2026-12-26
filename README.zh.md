@@ -484,6 +484,7 @@
 	* 官网（国内版）：https://www.coze.cn/
 	* 中文文档（海外版）：https://www.coze.com/docs/zh_cn/welcome.html
 	* 中文文档（国内版）：https://www.coze.cn/docs/guides/welcome
+* [数卡星球](https://shukaplanet.com/)：每日更新的 AI 订阅比价站（ChatGPT Plus、Claude Pro、Gemini、Grok、Cursor），把带质保的正价直充与裸低价、成品号分开比，附付款失败排障指南，开放免费 JSON/CSV 价格数据与 llms.txt。站长自营店在站内单独标注披露，免登录浏览。
 * [Toolify.ai](https://www.toolify.ai/)：AI 工具分类导航目录。
 * [There's An AI For That (TAAFT)](https://theresanaiforthat.com/)：提问我的需求可以用哪些 AI 工具来实现。
 * [RespawnStack](https://respawnstack.com/)：面向游戏开发者的精选 AI 工具目录。
