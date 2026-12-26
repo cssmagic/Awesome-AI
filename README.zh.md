@@ -464,7 +464,7 @@
 	* [Orkas](https://orkas.ai/?lang=zh)：面向 macOS 和 Windows 的本地优先 AI 工作台。主控 Agent 根据任务要求给多个专业 Agent 分工，用项目资料生成报告或演示文稿。[桌面应用](https://github.com/Orkas-AI/Orkas)免费，采用 MIT 许可。托管模型消耗 Orkas 积分，也可接入自己的模型服务。
 	* [kwant](https://kwant.si/)：在自己的电脑或服务器上部署 AI 智能体团队，只需一个内置 SQLite 的 Rust 可执行文件。智能体之间可用 @ 提及的方式分派任务，也可按计划执行例行工作。可设置哪些操作需要审批。支持接入已有模型账号、自备 API 密钥或通过 Ollama 运行本地模型。[软件](https://github.com/alexsergivan/kwant)免费开源，采用 AGPL-3.0 许可，模型服务费用另计。
 	* [OmegaStar](https://github.com/itsfutsy/OmegaStar)：通过对话创建智能体，将操作步骤保存为可复用的技能，并定时执行任务。需先安装并登录 Claude Code，之后也可为单个智能体选用 Codex。桌面版支持 macOS、Windows 和 Linux，免费开源（AGPL-3.0）。手机端需付费订阅，任务仍在电脑上运行。
-	* [OrbitCore AI](https://orbitcoreai.app/)：面向 Windows 11 的桌面 AI 助手，在本机运行开放模型。输入问题后，应用会自动选择合适的模型，用于对话、编程、翻译、图像生成，或针对自己的 PDF 和 Word 文件提问。模型下载完成后可离线使用。免费，无需账号，闭源，目前为测试版，界面为英文，需要 16 GB 内存。
+	* [OrbitCore AI](https://orbitcoreai.app/)：免费的 Windows 11 桌面助手，无需注册。可自动选择本地模型进行对话、文档问答、翻译、编程或图像生成。下载模型后可离线使用。建议配备 16 GB 内存，8 GB 内存只能运行最小的模型。编程模型需要 8 GB 显存，图像生成需要 6 GB 显存。
 * 云端托管：
 	* [ChatGPT dots](https://chatgpt.com/dots/)：可持续交办任务的个人 AI 助手。每个 dot 有自己的云端电脑和浏览器，可连接日历、邮件等工具，定期跟进事项，再通过 ChatGPT、短信或邮件反馈。按[官方发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)，个人用户须年满 18 岁，并在开放地区使用 Plus 或 Pro 套餐。Business 和 Enterprise 也提供入口。
 	* [Muse AI](https://muse.ai/)：Meta 的个人 AI Agent，在专属云端虚拟机中使用浏览器和应用，处理邮件、日程、购物及长期目标，可从 Muse 应用或 WhatsApp 交办任务。2026 年 9 月推出后受到关注，[媒体体验](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable)既认可代办日常事务的实用性，也对交出个人数据和账号权限表示顾虑。按[官方发布说明](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)，首发面向美国市场，其他地区以实际开放范围为准。
