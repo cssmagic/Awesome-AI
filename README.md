@@ -138,6 +138,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments) — each task has its own cloud workspace. Configure the repository, dependencies, and tools in advance. Tasks keep running when your computer is off.
 * Codex shares plan limits with ChatGPT Work. Free and Go offer limited desktop access. Plus adds the CLI, IDE extension, and cloud integrations. Pro raises usage limits. An API key lets you pay by usage in environments such as CI. [Compare access by plan](https://learn.chatgpt.com/docs/pricing).
 * [DidItReset](https://diditreset.com/) — a free community tracker for global Codex usage resets and banked resets you can redeem later. It uses past events to estimate the chance of either happening in the next 24 or 48 hours. Enter the weekly reset time from `/status` for a personal countdown saved in your browser. No signup is needed.
+* [Alook Codex Config Generator](https://alook.ai/tools/codex-config-generator) — a free, no-login browser utility for visually building and validating OpenAI Codex CLI `config.toml` files (model provider, approval policy, sandbox mode, and MCP server blocks). Open-source project by [Alook](https://alook.ai).
 
 ### Claude Code <a name="claude-code"></a>
 
