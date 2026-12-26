@@ -505,7 +505,7 @@
 * [WarpNav 曲速导航](https://warpnav.com/)：收录 AI 工具、开源项目和实用软件，提供模型本地部署、显存需求估算和常见问题排查指南。
 * [AITools](https://allaitools.app/zh)：按任务或类别查找 AI 工具和模型，涵盖编程、图像生成、视频剪辑、语音合成等用途。
 * [TiorAI](https://tiorai.com/)：英文 AI 工具目录，提供工具对比、提示词库和术语表。可免费浏览，无需账号；提交工具需注册账号，由编辑审核。
-* [AI Webcatalog](https://ai-webcatalog.space/ru)：俄语 AI 工具分类导航目录，提供经过核实的定价信息、支持的支付方式、平台筛选、精选合集以及同类替代工具对比，支持免费提交工具。
+* [AI Webcatalog](https://ai-webcatalog.space/ru)：俄语 AI 工具目录，可浏览分类和精选合集，也可按计费模式、支付方式和平台筛选。普通投稿免费，审核通过后发布，推广位另收费。
 
 ### 图像处理 / 图形设计 / UI 设计
 

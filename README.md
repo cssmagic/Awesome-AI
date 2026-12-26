@@ -505,7 +505,7 @@ This list is updated regularly.
 * [WarpNav](https://warpnav.com/) — a Chinese-language directory of AI tools, open-source projects and utilities. Guides cover running models locally, estimating GPU memory needs and troubleshooting.
 * [AITools](https://allaitools.app/) — search for AI tools and models by task or browse categories such as coding, image generation, video editing, and text-to-speech.
 * [TiorAI](https://tiorai.com/) — an English-language directory of AI tools with side-by-side comparisons, a prompt library and a glossary. Free to browse without an account. Submitting a tool requires an account, and editors review each entry.
-* [AI Webcatalog](https://ai-webcatalog.space/ru) — a Russian-language directory of AI tools organized by category, featuring verified pricing, supported payment methods, platform filters, curated collections, and alternatives. Tool submission is free.
+* [AI Webcatalog](https://ai-webcatalog.space/ru) — a Russian-language directory of AI tools. Browse categories and curated collections, or filter by pricing model, payment method, and platform. Standard listings are free and subject to review. Promotional placements cost extra.
 
 ### Image Editing, Graphic Design, and UI Design
 
