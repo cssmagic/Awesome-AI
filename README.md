@@ -252,6 +252,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Unsaid](https://github.com/pzzaworks/unsaid) — compare responses to the same prompt across coding agents or repeated runs to identify decisions the prompt leaves open. MIT-licensed Rust CLI.
 	* [Memory Cloud](https://www.memcloud.app) — save project decisions and preferences in the cloud and reuse them across devices in Claude Code, Codex, and Cursor. Reading or writing memories via MCP requires signing in or providing a device token. The [client, CLI, MCP server, and plugins](https://github.com/DomiAi2026/memory-cloud) are open source under Apache 2.0. The hosted service is closed source.
 	* [Vesper](https://github.com/Kernel-Hunter/vesper) — an MIT-licensed coding agent for the terminal and desktop. It shows each edit as a diff and asks before making changes unless you turn that off. Use a cloud provider with your own API key, or a local model through Ollama or LM Studio.
+	* [Superaligned](https://github.com/superaligned-to/superaligned) — a self-hosted memory shared by Claude Code, Codex, Cursor, and other AI tools via MCP. Tell one tool something and the others can look it up. A correction replaces the old memory and keeps it in the history. MIT-licensed, written in Rust. A paid hosted version is also available.
 
 
 

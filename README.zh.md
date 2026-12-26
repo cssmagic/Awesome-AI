@@ -252,6 +252,7 @@
 	* [Unsaid](https://github.com/pzzaworks/unsaid)：比较多个编程智能体或同一智能体多次执行相同提示词的结果，找出提示词中未明确的要求。用 Rust 编写的命令行工具，采用 MIT 许可。
 	* [Memory Cloud](https://www.memcloud.app)：将项目决策和偏好保存在云端，换设备或在 Claude Code、Codex 和 Cursor 之间切换时可继续使用。通过 MCP 读写记忆需登录或提供设备令牌。[客户端、命令行工具、MCP 服务器和插件](https://github.com/DomiAi2026/memory-cloud) 采用 Apache 2.0 许可开源，云端服务闭源。
 	* [Vesper](https://github.com/Kernel-Hunter/vesper)：终端和桌面端的编程智能体，MIT 开源。每处编辑以 diff 展示，默认在改动前征求确认。可使用自己的 API Key 连接云端模型，或通过 Ollama、LM Studio 运行本地模型。
+	* [Superaligned](https://github.com/superaligned-to/superaligned)：可自行部署的共享记忆服务，供 Claude Code、Codex、Cursor 等 AI 工具通过 MCP 共用。告诉其中一个工具的内容，其他工具也能查到；更正后新记忆会取代旧记忆，旧内容保留在历史记录中。使用 Rust 编写，MIT 许可。另有付费托管版。
 
 
 
