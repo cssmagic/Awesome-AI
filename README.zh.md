@@ -138,7 +138,7 @@
 	* [Codex Cloud](https://learn.chatgpt.com/docs/environments/cloud-environments)：每项任务有独立的云端工作区，可预设代码库、依赖和工具，本机关机后任务仍可继续。
 * 定价：Codex 与 ChatGPT Work 共用套餐额度。Free 和 Go 提供有限的桌面体验，Plus 增加 CLI、IDE 插件及云端集成，Pro 提供更高额度。在 CI 等环境中也可使用 API Key 按用量付费。见[各入口与套餐对照](https://learn.chatgpt.com/docs/pricing)。
 * [DidItReset](https://diditreset.com/)：免费、免注册的社区工具，记录 Codex 全局额度重置和可留待手动兑换的重置机会，并按历史记录估算未来 24 或 48 小时内出现这两类事件之一的概率。输入 `/status` 显示的个人周额度重置时间，即可在本机浏览器查看倒计时。
-* [Alook Codex Config Generator](https://alook.ai/tools/codex-config-generator)：免费、免登录的浏览器可视化工具，用于生成和校验 OpenAI Codex CLI 的 `config.toml` 配置（含模型供应商、审批策略、沙箱模式与 MCP Server 配置块），由开源项目 [Alook](https://alook.ai) 提供。
+* [Alook Codex Config Generator](https://alook.ai/tools/codex-config-generator)：免费的第三方工具，在浏览器本地生成和检查 Codex CLI 的 `config.toml` 文件。可选择模型服务商、审批策略和沙箱模式，也可粘贴已有配置来排查常见错误。
 
 ### Claude Code <a name="claude-code"></a>
 
