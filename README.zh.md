@@ -298,6 +298,7 @@
 * [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
 * [Veida AI](https://veida.ai/)：在线生成图片和编辑照片，首张图无需注册。用 Google 账号登录后可免费不限次使用 Veida AI Image v1。按积分计费时，[GPT Image 2](https://veida.ai/image/gpt-image-2) 每张图消耗 50 积分。也支持通过 MCP 接入。
 * [ImagineArt](https://imagine.art/)：生成图像和视频，也可放大图片、去除背景。开发者可通过 API 接入。使用[托管的 MCP 服务](https://www.imagine.art/mcp)时，登录 ImagineArt 账号即可在 Claude 或 ChatGPT 中生成内容，消耗账号积分，无需 API 密钥。
+* [Profilfoto KI](https://www.profilfoto-ki.de/)：德语的 AI 肖像服务，用一张自拍生成适用于求职、LinkedIn 或 Xing 的影棚风格照片。第一张测试照免费（带水印），去水印解锁 4.99 欧元起，一次性付费，无订阅。服务器位于欧盟。
 
 ### AI 视频生成
 
@@ -530,6 +531,7 @@
 * [PixGT](https://www.pixgt.cn)：上传商品照片，生成场景图和展示短视频。支持服装试穿、配饰试戴、更换模特和调整姿势。注册后可免费试用。
 * [cv.cm 深度图生成器](https://cv.cm/zh-cn/depth-map/)：在浏览器中用 Depth Anything V2 Small 从照片生成深度图，可下载与原图同尺寸的灰度或彩色 PNG，用于 ControlNet、Blender 置换贴图或 3D 照片效果。模型约 25–100 MB，只需下载一次，照片不上传。免费，无需注册。深度为相对值，不是实际米数。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
+* [Listing Photo Set Check](https://aicarvideo.com/tools/listing-photo-set-check/)：将同一辆车的 8 至 40 张照片相互比较，标出模糊、过暗或过亮、偏色、分辨率低、比例不一致和近似重复的照片。在浏览器中免费运行，无需上传或账号。结果只是基于像素测量的提示，不是结论，工具也无法识别照片内容。
 
 ### 写作 / PPT 幻灯片
 
@@ -550,6 +552,7 @@
 * [AwkwardReply AI](https://awkwardreply.io)：粘贴消息或上传截图，起草给同事、客户或朋友的回复。可选 5 种语气，也能继续起草后续回复。无需注册，每天可免费生成 5 次，额度在 UTC 零点重置。
 * [Pagora](https://trypagora.com/)：用报告、电子表格或会议纪要生成演示文稿，可在线放映或导出可编辑的 PowerPoint 文件。注册即送试用积分，无需绑卡。免费版发布的页面带有“Made with Pagora”标识。[Pro 版](https://trypagora.com/pricing)月付 20 美元，每月含 7,000 积分，当月有效。
 * [Cue Office](https://cueoffice.ai/)：可在 Windows 和 macOS 上免费查看 Word、Excel、PowerPoint 和 PDF 文件。编辑、导出、高级 PDF 工具及 AI 辅助写作和排版可能需要[付费](https://cueoffice.ai/terms)。
+* [KI-Lebenslauf ATS-Check](https://ki-lebenslauf.de/ats-check/)：德语简历检查工具，显示招聘管理系统（ATS）能从你的 PDF 简历中读出的文本、阅读顺序和分段，并提示纯图片扫描件。免费，无需账号或订阅，文件只在浏览器中处理。不给匹配分数。
 
 ### 内容分析、识别、提炼
 

@@ -298,6 +298,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
 * [Veida AI](https://veida.ai/) — generate images and edit photos online. Try the first image without an account. Sign in with Google for unlimited free use of Veida AI Image v1. [GPT Image 2](https://veida.ai/image/gpt-image-2) costs 50 credits per image on the credit plan. Also available via MCP.
 * [ImagineArt](https://imagine.art/) — generate images and videos, upscale images, and remove backgrounds. Developers can use the API. The [hosted MCP server](https://www.imagine.art/mcp) lets you generate content in Claude or ChatGPT using your ImagineArt account and credits, without an API key.
+* [Profilfoto KI](https://www.profilfoto-ki.de/) — a German-language service that turns one selfie into a studio-style portrait for job applications, LinkedIn, or Xing. The first test photo is free with a watermark. Unlocking a result without the watermark starts at €4.99, one-time with no subscription. Servers are in the EU.
 
 ### AI Video Generation
 
@@ -530,6 +531,7 @@ This list is updated regularly.
 * [PixGT](https://www.pixgt.cn) — upload product photos to create lifestyle images and short videos. Show clothing and accessories on different models and change their poses. Sign up for a free trial.
 * [cv.cm Depth Map Generator](https://cv.cm/en/depth-map/) — turn a photo into a depth map in your browser with Depth Anything V2 Small. Download a grayscale or color PNG at the photo’s size for ControlNet, Blender displacement, or 3D photo effects. The model (about 25–100 MB) downloads once, and the photo is not uploaded. Free, no sign-up. Depth is relative, not in meters.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
+* [Listing Photo Set Check](https://aicarvideo.com/tools/listing-photo-set-check/) — compare 8 to 40 photos of one vehicle and flag soft, dark, off-color, low-resolution, mismatched-ratio, and near-duplicate shots. It runs free in your browser with no upload or account. Findings are hints from pixel measurements, not a verdict, and the tool does not recognize what a photo shows.
 
 ### Writing and Presentations
 
@@ -550,6 +552,7 @@ This list is updated regularly.
 * [AwkwardReply AI](https://awkwardreply.io) — paste a message or upload a screenshot to draft a reply to a colleague, client or friend. Choose from five tones and draft follow-ups. Get five free generations a day without signing up. The limit resets at midnight UTC.
 * [Pagora](https://trypagora.com/) — turn reports, spreadsheets or meeting notes into slides. Present online or export an editable PowerPoint file. Sign up for trial credits without a credit card. Pages published on the free plan show “Made with Pagora”. [Pro](https://trypagora.com/pricing) costs $20 a month for 7,000 credits that expire at the end of each month.
 * [Cue Office](https://cueoffice.ai/) — view Word, Excel, PowerPoint and PDF files for free on Windows and macOS. Editing, exporting, advanced PDF tools and AI writing or formatting may require a [paid plan](https://cueoffice.ai/terms).
+* [KI-Lebenslauf ATS-Check](https://ki-lebenslauf.de/ats-check/) — a German-language tool that shows the text, reading order, and sections an applicant tracking system can read from your résumé PDF, and warns about image-only scans. Free, with no account or subscription, and the file stays in your browser. It gives no match score.
 
 ### Content Analysis, Recognition, and Summarization
 
