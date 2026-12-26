@@ -225,7 +225,7 @@
 	* [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API)：Apache-2.0 开源的自托管工具，让已有的网页或脚本通过 OpenAI 兼容接口调用本机已接入的 Codex、Claude Code 等编程助手。自带无需模型账号的离线样例；调用真实智能体仍使用各自的账号与额度。
 	* [CC Switch](https://github.com/farion1231/cc-switch)：AI 编程工具配置管理器，可为 Claude Code、Codex、Gemini CLI 等工具切换 API 供应商，统一管理 MCP、Skills 和提示词，也可查看 ChatGPT 订阅的额度重置时间和 Codex 积分余额。支持 Windows、macOS 和 Linux。MIT 开源，模型服务费用另计。
 	* [VelCode](https://huanvel.com/download/)：基于 t3code 的免费 macOS 和 Windows 编程客户端，可切换 Claude Code、Codex、Gemini 和 Grok，在独立的 Git 工作树中运行任务、审阅改动，统一管理 Skills 和 MCP 服务。桌面端运行时，可用 Android 手机远程审批。登录 Huanvel 可使用其共享套餐或预付余额，并查看剩余额度，也可接入自己的 API Key 或官方 CLI 订阅，模型费用按所选渠道结算。[版本下载](https://github.com/pumpkinn-sn/huanvel-studio-releases)。
-	* [Shannon Atlast](https://github.com/royjulien/shannon-atlast)：MIT 开源的原生 macOS 应用，可并排运行 Claude Code、Codex、Grok 和 Gemini，并内置浏览器。每个项目使用独立的浏览器配置文件，多个 Agent 并行时各自保持正确的登录账号。需要 macOS 26。
+	* [Shannon Atlast](https://github.com/royjulien/shannon-atlast)：在同一窗口并排使用 Claude Code、Codex、Grok 和 Gemini。内置浏览器可为每个项目分配独立的配置文件，分别保留登录状态。需 macOS 26 或更高版本，支持 Apple 芯片和 Intel 芯片，采用 MIT 许可开源。
 	* [Orbi](https://orbi.build/zh/)：面向 GitHub 的 AI 编程交付工具。给 Issue 添加 `ai-ready` 标签后，在独立工作区实现和测试，通过独立 AI 会话评审与修复，并在满足合并条件后自动合并 PR。AGPL-3.0 开源，可自托管；模型服务费用另计，另有提供有限免费试用的付费 Cloud 托管版。
 	* [deed.page](https://deed.page)：面向 AI 编程 Agent 的静态网站托管服务，通过 HTTP API、MCP 或 [Agent Skill](https://github.com/f-o-x11/deed-page-skill) 发布 HTML 页面或静态文件夹，无需注册账号，生成的公开链接默认无到期时间。单次发布请求上限为 4 MB，较大站点需分步上传，详见[文档](https://deed.page/docs)。
 		* 定价：有额度限制的免费套餐及付费订阅。
@@ -462,7 +462,7 @@
 	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：支持 macOS、Windows 和 Linux 的本地 AI 桌面应用，可运行模型对话、图像和视频生成、文档问答、Whisper 语音转文字及语音模式，支持 MCP，并提供兼容 OpenAI 的本地 API。模型推理在本机完成，核心功能免费、无需账号，采用 AGPL-3.0-only 许可。另有闭源 Pro 版，增加屏幕记忆、会议转写等功能，支持买断或按月订阅。
 	* [Orkas](https://orkas.ai/?lang=zh)：面向 macOS 和 Windows 的本地优先 AI 工作台。主控 Agent 根据任务要求给多个专业 Agent 分工，用项目资料生成报告或演示文稿。[桌面应用](https://github.com/Orkas-AI/Orkas)免费，采用 MIT 许可。托管模型消耗 Orkas 积分，也可接入自己的模型服务。
 	* [kwant](https://kwant.si/)：在自己的电脑或服务器上部署 AI 智能体团队，只需一个内置 SQLite 的 Rust 可执行文件。智能体之间可用 @ 提及的方式分派任务，也可按计划执行例行工作。可设置哪些操作需要审批。支持接入已有模型账号、自备 API 密钥或通过 Ollama 运行本地模型。[软件](https://github.com/alexsergivan/kwant)免费开源，采用 AGPL-3.0 许可，模型服务费用另计。
-	* [OmegaStar](https://github.com/itsfutsy/OmegaStar)：像招聘新同事一样描述你需要的员工，再通过对话教它做事，就能搭建自己的 AI 智能体。你教的内容会保存为 Skills，例行工作可定时执行。需要先安装并登录 Claude Code，之后也可选用 Codex。桌面应用支持 macOS、Windows 和 Linux，免费开源，采用 AGPL-3.0 许可。可选的手机应用需付费订阅。
+	* [OmegaStar](https://github.com/itsfutsy/OmegaStar)：通过对话创建智能体，将操作步骤保存为可复用的技能，并定时执行任务。需先安装并登录 Claude Code，之后也可为单个智能体选用 Codex。桌面版支持 macOS、Windows 和 Linux，免费开源（AGPL-3.0）。手机端需付费订阅，任务仍在电脑上运行。
 * 云端托管：
 	* [ChatGPT dots](https://chatgpt.com/dots/)：可持续交办任务的个人 AI 助手。每个 dot 有自己的云端电脑和浏览器，可连接日历、邮件等工具，定期跟进事项，再通过 ChatGPT、短信或邮件反馈。按[官方发布说明](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)，个人用户须年满 18 岁，并在开放地区使用 Plus 或 Pro 套餐。Business 和 Enterprise 也提供入口。
 	* [Muse AI](https://muse.ai/)：Meta 的个人 AI Agent，在专属云端虚拟机中使用浏览器和应用，处理邮件、日程、购物及长期目标，可从 Muse 应用或 WhatsApp 交办任务。2026 年 9 月推出后受到关注，[媒体体验](https://www.techradar.com/ai-platforms-assistants/i-tried-metas-new-muse-ai-agent-its-incredibly-useful-but-handing-it-my-digital-life-felt-deeply-uncomfortable)既认可代办日常事务的实用性，也对交出个人数据和账号权限表示顾虑。按[官方发布说明](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)，首发面向美国市场，其他地区以实际开放范围为准。
