@@ -252,7 +252,7 @@
 	* [Unsaid](https://github.com/pzzaworks/unsaid)：比较多个编程智能体或同一智能体多次执行相同提示词的结果，找出提示词中未明确的要求。用 Rust 编写的命令行工具，采用 MIT 许可。
 	* [Memory Cloud](https://www.memcloud.app)：将项目决策和偏好保存在云端，换设备或在 Claude Code、Codex 和 Cursor 之间切换时可继续使用。通过 MCP 读写记忆需登录或提供设备令牌。[客户端、命令行工具、MCP 服务器和插件](https://github.com/DomiAi2026/memory-cloud) 采用 Apache 2.0 许可开源，云端服务闭源。
 	* [Vesper](https://github.com/Kernel-Hunter/vesper)：终端和桌面端的编程智能体，MIT 开源。每处编辑以 diff 展示，默认在改动前征求确认。可使用自己的 API Key 连接云端模型，或通过 Ollama、LM Studio 运行本地模型。
-	* [Superaligned](https://github.com/superaligned-to/superaligned)：可自行部署的共享记忆服务，供 Claude Code、Codex、Cursor 等 AI 工具通过 MCP 共用。告诉其中一个工具的内容，其他工具也能查到；更正后新记忆会取代旧记忆，旧内容保留在历史记录中。使用 Rust 编写，MIT 许可。另有付费托管版。
+	* [Superaligned](https://github.com/superaligned-to/superaligned)：让 Claude Code、Codex 和 Cursor 等工具通过 MCP 共享记忆。更正后默认使用新内容，旧版本保留在历史记录中。可在本机使用 PostgreSQL 18 运行，通过 Docker Compose 自行部署，或使用托管服务。采用 MIT 许可开源。
 
 
 
@@ -340,7 +340,7 @@
 * [Grok Video Generator](https://grokvideo.app/)：第三方文生视频和图生视频工具。无需登录，每天可免费预览 1 段 3 秒的 360p 视频。生成无水印视频需[付费](https://grokvideo.app/pricing)，积分包 9.90 美元起，含 180 积分，永久有效。
 * [ModelVid](https://modelvid.com/)：用文字、图片或参考视频付费生成视频。上传片段到 [Video to Prompt](https://modelvid.com/tools/video-to-prompt)，可根据画面生成提示词草稿。免费账号每天可分析 2 段视频，累计最多 10 段。[视频 API](https://modelvid.com/api-pricing) 需单独充值，与工作室的余额不互通。
 * [aivd.ai](https://aivd.ai/zh)：使用可灵、Seedance、Veo 等模型根据文字或图片生成视频。只读的 [MCP 服务](https://aivd.ai/api/mcp) 可对比模型、预估积分消耗。生成视频需在网站上操作，可订阅或单独购买[积分包](https://aivd.ai/pricing)，每包 4.90 美元起。
-* [MotionPrompt](https://dxstudio.dev/prompts/)：免费、无需登录的 AI 视频提示词库，收录 30 个模型（Seedance、可灵、Veo、Wan、Muse Video 等）的 22,816 条真实生成案例，可按提示词、时长、画面比例和风格筛选，每条结果都附原帖链接。配套的零依赖 [MCP 服务](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) 让 Claude Code 等 MCP 客户端直接检索同一库。
+* [MotionPrompt](https://dxstudio.dev/prompts/)：免费检索 AI 视频提示词和生成案例，可按关键词、模型、时长、画面比例和风格筛选，并查看原帖。[MCP 服务](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) 需 Node.js 18 或更高版本，无需登录或 API 密钥。
 
 ### 3D 建模
 

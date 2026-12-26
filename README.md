@@ -252,7 +252,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Unsaid](https://github.com/pzzaworks/unsaid) — compare responses to the same prompt across coding agents or repeated runs to identify decisions the prompt leaves open. MIT-licensed Rust CLI.
 	* [Memory Cloud](https://www.memcloud.app) — save project decisions and preferences in the cloud and reuse them across devices in Claude Code, Codex, and Cursor. Reading or writing memories via MCP requires signing in or providing a device token. The [client, CLI, MCP server, and plugins](https://github.com/DomiAi2026/memory-cloud) are open source under Apache 2.0. The hosted service is closed source.
 	* [Vesper](https://github.com/Kernel-Hunter/vesper) — an MIT-licensed coding agent for the terminal and desktop. It shows each edit as a diff and asks before making changes unless you turn that off. Use a cloud provider with your own API key, or a local model through Ollama or LM Studio.
-	* [Superaligned](https://github.com/superaligned-to/superaligned) — a self-hosted memory shared by Claude Code, Codex, Cursor, and other AI tools via MCP. Tell one tool something and the others can look it up. A correction replaces the old memory and keeps it in the history. MIT-licensed, written in Rust. A paid hosted version is also available.
+	* [Superaligned](https://github.com/superaligned-to/superaligned) — share memories across Claude Code, Codex, and Cursor via MCP. Corrections replace the active memory and preserve the previous version in its history. Run locally with PostgreSQL 18, self-host with Docker Compose, or use the hosted service. MIT-licensed.
 
 
 
@@ -340,7 +340,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Grok Video Generator](https://grokvideo.app/) — an independent service that turns text or images into videos. Preview one 3-second video at 360p per day without signing in. Watermark-free renders require [paid credits](https://grokvideo.app/pricing). Packs start at $9.90 for 180 credits that never expire.
 * [ModelVid](https://modelvid.com/) — generate videos from text, images or reference clips for a fee. Upload a clip to [Video to Prompt](https://modelvid.com/tools/video-to-prompt) to draft a prompt based on what it shows. Free accounts can analyze 2 clips per day, up to 10 in total. The [video API](https://modelvid.com/api-pricing) uses a separate prepaid balance from Studio.
 * [aivd.ai](https://aivd.ai/) — generate videos from text or images with Kling, Seedance, Veo, and other models. The read-only [MCP server](https://aivd.ai/api/mcp) lets you compare models and estimate credit costs. Generate clips on the website using a subscription or [one-time credit packs](https://aivd.ai/pricing) starting at $4.90.
-* [MotionPrompt](https://dxstudio.dev/prompts/) — a free, no-login gallery that searches 22,816 AI video generations from 30 models (Seedance, Kling, Veo, Wan, Muse Video and others) by prompt text, duration, aspect ratio and style, with a link back to each original post. A zero-dependency [MCP server](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) lets Claude Code and other MCP clients search the same catalog.
+* [MotionPrompt](https://dxstudio.dev/prompts/) — search AI video prompts and examples for free by keyword, model, duration, aspect ratio, or style and follow links to the original posts. The [MCP server](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) requires Node.js 18 or later and needs no login or API key.
 
 ### 3D Modeling
 
