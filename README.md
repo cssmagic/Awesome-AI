@@ -640,6 +640,7 @@ This list is updated regularly.
 * [Fair Value Calculator](https://www.fairvalue-calculator.com/) — connect Claude or ChatGPT via [MCP](https://www.fairvalue-calculator.com/integrations) to look up estimated fair values and quality scores, compare stocks and screen for candidates. A free Fair Value Calculator account includes 3 full assessments per day and a watchlist of up to 10 stocks. Pro includes 50 assessments per day.
 * [RAMen](https://getramenai.com/) — share saved notes across AI assistants such as Claude and ChatGPT. Sign in to connect via MCP. The free plan stores 50 notes in the cloud and connects two apps at a time. Pro ($1.99/month) also lets you store memories on your computer. The [local connector](https://github.com/MatthewLeibel/ramen-mcp) is MIT-licensed. The hosted service is closed source.
 	* [Free converters](https://getramenai.com/tools/) — paste an answer from ChatGPT, Claude, or Gemini to get a Word, PDF, Excel, PowerPoint, calendar, or Anki file. Files are made in your browser, with no upload and no account.
+* [QuickRouter MCP Server](https://github.com/YunSongMax/quickrouter-mcp-server) — a local MIT-licensed MCP server for comparing model prices by billing group and estimating token costs without a key. Chat requests require an API key and are billed by usage.
 
 ### Tutorials
 
