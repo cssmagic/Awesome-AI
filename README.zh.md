@@ -594,6 +594,7 @@
 * [Enhanciar](https://enhanciar.in)：团队知识库，可根据 Slack、Gmail、Google Drive、Notion 和 GitHub 中的资料回答问题并附上来源链接。起草的回复和工单须经人工批准。每人每月 35 美元。
 * [Google Scholar API](https://apify.com/johnvc/google-scholar-api)：非官方 Google 学术检索工具，可通过 MCP 或 REST API 获取论文元数据、格式化引文和作者资料，用于 RAG 流程。需要 Apify 账号，按用量计费，有免费额度。
 * [Mirabase](https://github.com/mirabase/mirabase/blob/main/README.zh-CN.md)：开源（Apache-2.0）的 AI 智能体上下文系统，把带版本历史的文件、可搜索的知识库和长期记忆放在一起，并按任务返回带引用、不超出 token 预算的上下文包。可通过 MCP、REST API 或 TypeScript、Python、Go SDK 接入。可用 Docker 自托管，也可使用托管服务。自托管时，提取记忆需提供模型服务商的 API 密钥或通过 Ollama 接入本地模型。
+* [YourGPT](https://yourgpt.ai/ai-agent)：用官网内容和文档训练客服智能体，可用于网站聊天、WhatsApp、邮件和电话，需要时可转接人工。连接自有系统需 Professional 或更高套餐。付费套餐按年付每月 39 美元起，提供免费试用。
 
 ### 广告 / 营销
 
