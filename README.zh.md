@@ -427,6 +427,7 @@
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
+* [HookReel](https://hookreel.io/)：100% 浏览器本地运行的音频可视化、同步歌词视频、MP3 转 MP4 与 9:16 Spotify Canvas 制作工具，基于 Web Audio API、Canvas 2D 与 MediaRecorder，音频文件不上传服务器。提供 6 套主题、7 种实时波形、一键定位最响 15 秒副歌与空格打点双语歌词（免费导出 LRC/SRT）。免注册无限免费导出带小角标 720p 视频，[1080p 无水印包](https://hookreel.io/pricing) 7.99 美元起。
 * [ClipReap](https://freeaiclipper.com/)：从 YouTube 视频或 Twitch 录播中挑选片段，生成带字幕的竖屏短视频，可保留横屏画面中的幻灯片或游戏界面。免注册每天可处理一个视频中的最多 15 分钟，排名第一的片段可免费保存为带水印的 720p 视频。新账号一次性赠送的 15 分钟会扣除已用的访客时长。[付费时长包](https://freeaiclipper.com/pricing) 4.99 美元起，含 30 分钟和 1080p 无水印下载。配套 [FFmpeg 脚本](https://github.com/xxrenzhe/ai-video-clipper-benchmark)采用 MIT 许可。
 * [Vidmoat](https://www.vidmoat.com/)：上传素材后，通过对话提出剪辑要求，再在浏览器的多轨时间线上调整剪辑点和字幕。[免费版](https://www.vidmoat.com/pricing)支持 MCP，每月可导出 8 次，最高 720p，带水印和 2 秒片尾。付费版支持导出无水印的 4K 视频。
 * [Marly Studio](https://marly.studio/)：上传视频或粘贴 Twitch、Kick、TikTok 链接，AI 会挑选精彩片段并生成带字幕的 9:16 竖屏短视频。免注册，同一网络下的访客每周共享 4 小时免费额度。免费导出带水印，付费可去除。
