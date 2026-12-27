@@ -255,8 +255,8 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Memory Cloud](https://www.memcloud.app) — save project decisions and preferences in the cloud and reuse them across devices in Claude Code, Codex, and Cursor. Reading or writing memories via MCP requires signing in or providing a device token. The [client, CLI, MCP server, and plugins](https://github.com/DomiAi2026/memory-cloud) are open source under Apache 2.0. The hosted service is closed source.
 	* [Vesper](https://github.com/Kernel-Hunter/vesper) — an MIT-licensed coding agent for the terminal and desktop. It shows each edit as a diff and asks before making changes unless you turn that off. Use a cloud provider with your own API key, or a local model through Ollama or LM Studio.
 	* [Superaligned](https://github.com/superaligned-to/superaligned) — share memories across Claude Code, Codex, and Cursor via MCP. Corrections replace the active memory and preserve the previous version in its history. Run locally with PostgreSQL 18, self-host with Docker Compose, or use the hosted service. MIT-licensed.
-	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview) — set up AI code reviewers with your own instructions and choice of model. Each review runs in a cloud sandbox, where the agent can run commands, builds, and tests before it reports findings. Results can appear on GitHub as checks.
-		* [Paid plans](https://depot.dev/pricing) start at $20 per month, with a 7-day trial. Model tokens are billed separately.
+	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview) — choose a model and write instructions for reviewing code changes. The agent can run commands, builds, and tests in a disposable cloud sandbox and report findings as GitHub checks.
+		* [Paid plans](https://depot.dev/pricing) start at $20/month with a 7-day trial. Sandbox compute and model tokens are billed separately.
 
 
 
