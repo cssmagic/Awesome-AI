@@ -530,7 +530,7 @@
 * [Offline GIF Editor](https://offlinegifeditor.com/)：免费在浏览器中裁剪、压缩 GIF 动图，无需注册或上传文件。可选用 AI 人像抠图，首次使用时下载 U²-Net 模型，在本地运行。支持导出 MP4、WebP 和 APNG。
 * [PixGT](https://www.pixgt.cn)：上传商品照片，生成场景图和展示短视频。支持服装试穿、配饰试戴、更换模特和调整姿势。注册后可免费试用。
 * [cv.cm 深度图生成器](https://cv.cm/zh-cn/depth-map/)：在浏览器中用 Depth Anything V2 Small 从照片生成深度图，可下载与原图同尺寸的灰度或彩色 PNG，用于 ControlNet、Blender 置换贴图或 3D 照片效果。模型约 25–100 MB，只需下载一次，照片不上传。免费，无需注册。深度为相对值，不是实际米数。
-* [Refto](https://refto.one/)：macOS 设计参考素材库，把图片、视频、PDF 和网页收进本机。用本地运行的模型按画面和文字内容搜索，也可以拖入一张图找相似素材。内置本地 MCP 服务（默认关闭），可让 AI Agent 读取素材库。需要 macOS 15 及以上和 Apple 芯片，目前是测试版。试用 15 天后一次买断，2 台 Mac 为 $12.99。
+* [Refto](https://refto.one/)：在 Mac 上管理图片、视频、PDF 和网页，使用本地模型按文字或相似图片搜索素材。AI 助手可通过本地 MCP 服务访问素材库。需配备 Apple 芯片并运行 macOS 15 或更高版本。下载需登录免费账号，每台 Mac 可试用 15 天。两台 Mac 的买断价为 12.99 美元。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
