@@ -257,6 +257,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Superaligned](https://github.com/superaligned-to/superaligned) — share memories across Claude Code, Codex, and Cursor via MCP. Corrections replace the active memory and preserve the previous version in its history. Run locally with PostgreSQL 18, self-host with Docker Compose, or use the hosted service. MIT-licensed.
 	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview) — choose a model and write instructions for reviewing code changes. The agent can run commands, builds, and tests in a disposable cloud sandbox and report findings as GitHub checks.
 		* [Paid plans](https://depot.dev/pricing) start at $20/month with a 7-day trial. Sandbox compute and model tokens are billed separately.
+	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — zero-dependency MIT Node.js v24 AI agent observability harness and deterministic reliability benchmark reproducing 5 silent production failure modes (retry loops, context overflow, malformed tool JSON, orphaned spans, and prompt-injection tool hijacks) with Sentry `gen_ai.*` / OpenTelemetry OTLP traces, 5 runtime guards, and an offline interactive trace waterfall.
 
 
 
