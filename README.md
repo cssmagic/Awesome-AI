@@ -249,6 +249,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Agnost AI](https://agnost.ai/) — evaluate AI agents against rules written in plain language using OpenTelemetry traces. Turn failed conversations into test cases and query results via [MCP](https://docs.agnost.ai/agnost-mcp-server).
 		* The [free plan](https://agnost.ai/pricing/) supports 3 rules and includes 100,000 events and 10,000 evaluation runs per month.
 	* [Superagent](https://github.com/pungme/superagent-desktop) — a free, open-source Mac app (Windows beta) that splits tasks across Claude Code, Codex and Antigravity in separate Git worktrees. Check results in the built-in browser. Bring your own agent accounts.
+	* [Plex AI](https://github.com/pnetcloud/plex-ai) — an MIT-licensed harness that configures specialist coding agents, model profiles by role, and validated task handoffs for Codex, Claude Code and Antigravity.
 	* [Trodden](https://github.com/pzzaworks/trodden) — scan coding agent logs for failed file lookups and record the correct paths for future sessions. MIT-licensed Rust CLI.
 	* [Byheart](https://github.com/pzzaworks/byheart) — flag imports a coding agent added without looking them up and check them against installed packages. MIT-licensed Rust CLI.
 	* [Unsaid](https://github.com/pzzaworks/unsaid) — compare responses to the same prompt across coding agents or repeated runs to identify decisions the prompt leaves open. MIT-licensed Rust CLI.
