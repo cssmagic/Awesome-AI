@@ -653,6 +653,7 @@
 * [Fair Value Calculator](https://www.fairvalue-calculator.com/)：通过 [MCP](https://www.fairvalue-calculator.com/integrations) 接入 Claude 或 ChatGPT，查询股票的公允价值估算和质量评分，比较和筛选股票。免费账号每天可查看 3 份完整评估，最多可添加 10 只自选股。Pro 账号每天可查看 50 份完整评估。
 * [RAMen](https://getramenai.com/)：登录后通过 MCP 接入 Claude、ChatGPT 等 AI 助手，让它们共享已保存的笔记。免费版可在云端保存 50 条笔记，同时连接两个应用。Pro 每月 1.99 美元，也可选择将记忆保存在本机。[本地连接器](https://github.com/MatthewLeibel/ramen-mcp) 采用 MIT 许可开源，托管服务闭源。
 	* [免费转换工具](https://getramenai.com/tools/)：粘贴 ChatGPT、Claude 或 Gemini 的回答，即可得到 Word、PDF、Excel、PowerPoint、日历或 Anki 文件。文件在浏览器里生成，不上传，也无需注册。
+* [vimplement MCP Toolkit](https://vimplement-tools.pages.dev/mcp-server/)：免费只读的 Streamable HTTP [MCP 服务](https://vimplement-tools.pages.dev/api/mcp)（15 个工具，无需 API 密钥），覆盖 SEC EDGAR、CISA KEV、OFAC 制裁名单、SAM.gov、EU TED、Federal Register、OpenFDA、挪威 Brreg、ATS 招聘、Shopify 商店和 Kalshi/Polymarket 等公开数据。如需大批量查询，可按次通过 [x402](https://vimplement-tools.pages.dev/x402/) 以 Base 链 USDC 付费（每次 0.005–0.01 美元）。9 个本地 stdio MCP 服务器及 22 个 n8n 工作流在[源码仓库](https://github.com/bergvictor/vimplement-mcp-toolkit)中采用 MIT 许可开源，托管服务端闭源。
 
 ### 教程
 
