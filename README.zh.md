@@ -600,7 +600,7 @@
 * [MimikFlow](https://mimikflow.com/)：面向 B2B 团队的 AI 销售助手。根据融资、招聘等信号寻找潜在客户，在 LinkedIn 上跟进、回复消息并预约会议。可选用邮件和 WhatsApp 跟进，也可查询电话号码。月付 97 欧元起，可免绑卡试用 14 天。
 * [Revenue Scout](https://revenuescout.ai/)：在七个社交平台的公开帖子中查找与你的产品或服务匹配的需求，按相关性排列销售线索并起草回复，由你审核后发布。通过验证后一次性获赠 2,000 积分。付费套餐每月 49 美元起。
 * [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
-* [Warmr](https://warmr.pt-pro.ch/en/)：社交媒体排期发布工具，支持 Instagram、TikTok、LinkedIn 和 YouTube Shorts。可在日历中安排帖子，也可通过托管 [MCP 服务器](https://warmr.pt-pro.ch/en/ai-assistant)在 Claude 或 ChatGPT 中起草和排期。还能生成文案建议、分析 Instagram 账号。[免费版](https://warmr.pt-pro.ch/en/pricing)每个平台每月可发布 12 条，无需绑卡。付费套餐每月 19 瑞士法郎起。
+* [Warmr](https://warmr.pt-pro.ch/en/)：在日历中安排 Instagram、TikTok、LinkedIn 和 YouTube 帖子的发布时间。也可通过 [MCP](https://warmr.pt-pro.ch/en/ai-assistant) 让 Claude 或 ChatGPT 起草帖子，经你确认后定时发布。[免费版](https://warmr.pt-pro.ch/en/pricing)包含 MCP 接入，每个平台限 1 个账号，每月可发 12 条，无需绑卡。付费套餐原价每月 19 瑞士法郎起。
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 * [B2B Influencers](https://b2binfluencer.marketing/for-agents/)：通过 AI 助手按主题查找电子通讯和播客，查看往期内容的赞助商。远程 MCP 服务免费、只读，无需 API 密钥。
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
