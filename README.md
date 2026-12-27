@@ -530,6 +530,7 @@ This list is updated regularly.
 * [Offline GIF Editor](https://offlinegifeditor.com/) — crop and compress animated GIFs for free in your browser without signing up or uploading files. The optional AI portrait cutout tool downloads the U²-Net model on first use and runs it locally. Export to MP4, WebP or APNG.
 * [PixGT](https://www.pixgt.cn) — upload product photos to create lifestyle images and short videos. Show clothing and accessories on different models and change their poses. Sign up for a free trial.
 * [cv.cm Depth Map Generator](https://cv.cm/en/depth-map/) — turn a photo into a depth map in your browser with Depth Anything V2 Small. Download a grayscale or color PNG at the photo’s size for ControlNet, Blender displacement, or 3D photo effects. The model (about 25–100 MB) downloads once, and the photo is not uploaded. Free, no sign-up. Depth is relative, not in meters.
+* [Refto](https://refto.one/) — a macOS app that keeps design references in a local library: images, videos, PDFs, and web pages. Models running on the Mac search by what an item shows or says, and you can drop in a picture to find similar ones. A local MCP server, off by default, lets AI agents read the library. Requires macOS 15 or later on Apple silicon. Currently in beta. After a 15-day trial, it is a one-time purchase of $12.99 for two Macs.
 * AI background removal: [Four free AI background removers, with a surprising fourth pick (in Chinese)](https://www.cssmagic.net/blog/wx/56).
 
 ### Writing and Presentations
