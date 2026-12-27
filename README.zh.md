@@ -255,6 +255,8 @@
 	* [Memory Cloud](https://www.memcloud.app)：将项目决策和偏好保存在云端，换设备或在 Claude Code、Codex 和 Cursor 之间切换时可继续使用。通过 MCP 读写记忆需登录或提供设备令牌。[客户端、命令行工具、MCP 服务器和插件](https://github.com/DomiAi2026/memory-cloud) 采用 Apache 2.0 许可开源，云端服务闭源。
 	* [Vesper](https://github.com/Kernel-Hunter/vesper)：终端和桌面端的编程智能体，MIT 开源。每处编辑以 diff 展示，默认在改动前征求确认。可使用自己的 API Key 连接云端模型，或通过 Ollama、LM Studio 运行本地模型。
 	* [Superaligned](https://github.com/superaligned-to/superaligned)：让 Claude Code、Codex 和 Cursor 等工具通过 MCP 共享记忆。更正后默认使用新内容，旧版本保留在历史记录中。可在本机使用 PostgreSQL 18 运行，通过 Docker Compose 自行部署，或使用托管服务。采用 MIT 许可开源。
+	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview)：用自己的指令和所选模型设置 AI 代码审查 Agent。每次审查都在云端沙箱中运行，Agent 可以先执行命令、构建和测试，再报告问题。结果可以显示为 GitHub 检查。
+		* [付费套餐](https://depot.dev/pricing) $20 / 月起，提供 7 天试用。模型 Token 另行计费。
 
 
 
