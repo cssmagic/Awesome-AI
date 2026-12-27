@@ -258,6 +258,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview) — choose a model and write instructions for reviewing code changes. The agent can run commands, builds, and tests in a disposable cloud sandbox and report findings as GitHub checks.
 		* [Paid plans](https://depot.dev/pricing) start at $20/month with a 7-day trial. Sandbox compute and model tokens are billed separately.
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — replay five agent failures locally, including retry loops and malformed tool calls, to compare runs with and without safeguards. Inspect traces offline or export them to Sentry or OpenTelemetry. MIT-licensed. Requires Node.js 22 or later, no model API key needed for replay.
+	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org) — deterministic pre-code brief checker that scores a README or feature brief with 12 weighted checks, then returns line-cited evidence, plain-English fixes, and a shareable 0–10 receipt. Free, no login, no model call, and no raw brief storage.
 
 
 
