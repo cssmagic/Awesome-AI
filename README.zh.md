@@ -257,6 +257,7 @@
 	* [Superaligned](https://github.com/superaligned-to/superaligned)：让 Claude Code、Codex 和 Cursor 等工具通过 MCP 共享记忆。更正后默认使用新内容，旧版本保留在历史记录中。可在本机使用 PostgreSQL 18 运行，通过 Docker Compose 自行部署，或使用托管服务。采用 MIT 许可开源。
 	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview)：可选择模型并编写代码审查指令。智能体可在临时云端沙箱中执行命令、构建和测试，并将审查结果发布为 GitHub 检查。
 		* [付费套餐](https://depot.dev/pricing)每月 20 美元起，可试用 7 天。沙箱算力和模型 Token 分开计费。
+	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
 
 
 
