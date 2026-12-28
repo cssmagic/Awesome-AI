@@ -145,7 +145,7 @@ A curated guide to using and building with AI, covering large language models (L
 * Anthropic’s AI coding service can explore a project, plan and implement changes across files, fix bugs, run tests, and handle Git workflows. One Claude subscription gives access to multiple interfaces, including the CLI, desktop app, IDE extensions, and web app.
 * Website: https://claude.com/product/claude-code
 * Documentation: https://code.claude.com/docs/en/overview
-	* [What changed since your version](https://lidnight.app/en/intel/claude-code.html) — pick the version you run to see the newer release notes, with breaking changes and changed defaults first. Quoted from the official GitHub releases, no sign-in.
+* [Claude Code changelog](https://lidnight.app/en/intel/claude-code.html) — a third-party viewer for official GitHub release notes. Select your version to see subsequent changes, with breaking changes and new defaults listed first. No sign-in required.
 * Ways to use Claude Code
 	* [Desktop app](https://code.claude.com/docs/en/desktop) — the Code tab in Claude Desktop lets you run sessions in parallel, review diffs, use a built-in terminal, and preview apps. Available on macOS and Windows, with a Linux beta.
 	* CLI — work on local repositories in the terminal, use command-line tools and MCP, and run Claude Code in scripts or automated workflows.
@@ -262,7 +262,7 @@ A curated guide to using and building with AI, covering large language models (L
 		* [Paid plans](https://depot.dev/pricing) start at $20/month with a 7-day trial. Sandbox compute and model tokens are billed separately.
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — replay five agent failures locally, including retry loops and malformed tool calls, to compare runs with and without safeguards. Inspect traces offline or export them to Sentry or OpenTelemetry. MIT-licensed. Requires Node.js 22 or later, no model API key needed for replay.
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org) — check a README or feature brief before handing it to a coding agent. BriefGuard uses 12 weighted rules to score the document out of 10, cites relevant lines, and suggests fixes. Free, no sign-in required. It makes no model calls and does not store the original text.
-	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp) — a zero-auth, read-only remote MCP server (`https://suzhe.ai/mcp`) and PyPI stdio package (`uvx suzhe-ai-pricing`, MIT / CC BY 4.0) for Claude Code, Codex, and Cursor. Compares live LLM API token rates (including >272K context-cliff multipliers and Anthropic prompt-cache breakevens), subscription plans, 15-minute service status, and 28 error codes across major providers.
+	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp) — compare model API prices and subscription plans, check service status, and look up common errors in Claude Code, Codex, or Cursor. Free and read-only, with no authentication required. Connect to the remote server (`https://suzhe.ai/mcp`) or run `uvx suzhe-ai-pricing` locally.
 
 
 

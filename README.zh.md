@@ -145,7 +145,7 @@
 * 简介：Anthropic 的 AI 编程服务，可理解项目、规划并实现多文件修改、修复问题、运行测试和处理 Git 工作流。提供 CLI、桌面客户端、IDE 插件和网页版，可通过同一 Claude 订阅使用多个入口。
 * 官网：https://claude.com/product/claude-code
 * 官方文档：https://code.claude.com/docs/en/overview
-	* [按版本查看更新](https://lidnight.app/en/intel/claude-code.html)（英文）：选择当前使用的版本，即可查看之后各版本的更新说明，破坏性变更和默认值改动排在最前。内容引自官方 GitHub Releases，无需登录。
+* [Claude Code 更新日志](https://lidnight.app/en/intel/claude-code.html)（第三方，英文）：选择当前版本，即可查看后续版本的更新，优先展示破坏性变更和默认值调整。内容来自官方 GitHub Releases，无需登录。
 * 产品形态与入口：
 	* [桌面客户端](https://code.claude.com/docs/en/desktop)：集成在 Claude Desktop 的 Code 标签页中，可并行运行多个会话、查看代码差异、使用内置终端和预览应用。支持 macOS、Windows，Linux 版目前为测试版。
 	* CLI：在终端中操作本地代码库，可结合命令行工具与 MCP，也可用于脚本和自动化流程。
@@ -262,7 +262,7 @@
 		* [付费套餐](https://depot.dev/pricing)每月 20 美元起，可试用 7 天。沙箱算力和模型 Token 分开计费。
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org)：把 README 或功能需求交给编程智能体之前，可先用它检查文档。它按 12 项规则加权评分（满分 10 分），标出相关行并给出修改建议。免费，无需登录，不调用模型，也不保存原文。
-	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：面向 Claude Code、Codex 与 Cursor 的开源免鉴权只读远程 MCP 服务器（`https://suzhe.ai/mcp`）及 PyPI 本地包（`uvx suzhe-ai-pricing`，MIT / CC BY 4.0）。支持查询主流大模型实时 API 费率（含超 272K 长上下文 2× 阶跃倍率与 Anthropic 缓存盈亏临界点）、订阅方案对照、15 分钟服务状态与 28 种 HTTP/CLI 错误码排障。
+	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：在 Claude Code、Codex 或 Cursor 中比较大模型 API 价格和订阅方案，查看服务状态，排查常见错误。免费、只读，无需认证。可连接远程服务（`https://suzhe.ai/mcp`），也可在本地运行 `uvx suzhe-ai-pricing`。
 
 
 
