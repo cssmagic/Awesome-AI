@@ -259,6 +259,7 @@
 	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview)：可选择模型并编写代码审查指令。智能体可在临时云端沙箱中执行命令、构建和测试，并将审查结果发布为 GitHub 检查。
 		* [付费套餐](https://depot.dev/pricing)每月 20 美元起，可试用 7 天。沙箱算力和模型 Token 分开计费。
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
+* [Kitfold](https://kitfold.dev/)：面向 Claude Code、Cursor 与 Codex 等 AI 编程代理的多页网站模板与文字版设计规范库，支持通过[远程 MCP](https://kitfold.dev/docs/mcp)（`https://mcp.kitfold.dev/mcp`）或 ZIP 直接接入。免 Key 可直接调用 `extract_design`（从公开网页提取 `DESIGN.md`）与基础模板 `audit_tokens` 检查。免费账号永久包含 3 套完整模板，[其余付费模板](https://kitfold.dev/pricing)单套 29 美元一次买断（Pro 99 美元买断，无月费）。
 
 
 
