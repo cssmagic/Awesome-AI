@@ -393,6 +393,7 @@
 * [SpokesX](https://www.spokesx.com/)：可用脚本和可重复使用的 AI 主播制作营销视频。生成视频需付费，可用[免费工具](https://www.spokesx.com/tools)估算脚本时长和积分用量。
 * [60db](https://60db.ai/)：语音 API，支持 30 种语言的文本转语音、40 多种语言的语音转文本（可区分说话人）和声音克隆。另提供语音智能体、电话号码，以及需登录的托管[MCP 服务](https://60db.ai/mcp)。[免费版](https://60db.ai/pricing)每月含 3,000 积分，付费套餐每月 6 美元起。
 * [Narrata](https://github.com/Kernel-Hunter/narrata)：朗读 PDF、EPUB、网页和粘贴的文本，并逐词高亮。仅支持英语。首次使用需下载所选语音模型，之后在浏览器中合成语音，文档不会上传。提供网页版和 Chrome 扩展（需从 GitHub Release 下载安装），MIT 开源。
+* [AudioSmith](https://actnow.dev/audiosmith)：免费的 Mac 语音工作室，支持文本转语音、声音设计与克隆、多角色故事、M4B 有声书、视频配音和转写。下载模型（1.3～17 GB）后可完全离线运行。AI Agent 可通过本地 MCP 服务调用。需配备 Apple 芯片并运行 macOS 15 或更高版本。[源码](https://github.com/hehehai/AudioSmith)采用 AGPL-3.0 许可。
 
 ### 在线 SD 绘画
 
@@ -425,6 +426,7 @@
 * [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
 * [echo99](https://www.echo99.app/)：免费的 Mac 通话录音工具，支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 15 或更高版本。可分轨录制麦克风和系统声音，首次下载模型后即可离线转写通话并生成摘要，无需注册。
 * [Cue by Sophon](https://heycue.io/zh)：在 macOS 和 Windows 上语音输入、实时转写通话并生成会议纪要，无需机器人入会。历史记录保存在本地，转写时可能[上传音频](https://heycue.io/security)。[免费版](https://heycue.io/pricing)每天提供 200 AI 积分。
+* [Dicta](https://actnow.dev/dicta)：Mac 会议录音与转写工具，没有机器人加入会议，用本地模型转写、区分说话人并生成摘要，也可转写音视频文件和链接。推荐模型约占 8 GB。需配备 Apple 芯片并运行 macOS 15 或更高版本。下载需登录免费账号，试用 15 天后，两台 Mac 的买断价为 5.99 美元。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
