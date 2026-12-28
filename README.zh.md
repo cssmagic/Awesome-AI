@@ -617,8 +617,8 @@
 * [BulkPublish](https://www.bulkpublish.com/)：社交媒体发帖工具，支持 15 个平台。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://www.bulkpublish.com/integrations/mcp-server/) 的 AI 助手起草帖子、安排发布时间。[免费版](https://www.bulkpublish.com/pricing/)可连接 3 个账号，每个平台限 1 个，每天可将 1 条帖子同步到多个账号。在 X 发帖需另购按量计费的积分。
 * [Warmr](https://warmr.pt-pro.ch/en/)：在日历中安排 Instagram、TikTok、LinkedIn 和 YouTube 帖子的发布时间。也可通过 [MCP](https://warmr.pt-pro.ch/en/ai-assistant) 让 Claude 或 ChatGPT 起草帖子，经你确认后定时发布。[免费版](https://warmr.pt-pro.ch/en/pricing)包含 MCP 接入，每个平台限 1 个账号，每月可发 12 条，无需绑卡。付费套餐原价每月 19 瑞士法郎起。
 * [Publora](https://publora.com/)：通过日历或 REST API 起草、定时发布社交媒体帖子，也可通过 [MCP](https://docs.publora.com/mcp/client-setup) 让 Claude、ChatGPT 或 Cursor 代为操作。[免费 Starter 版](https://publora.com/pricing)包含 API 和 MCP 接入，可连接 3 个社交账号，每月可发 15 条。最多可提前 7 天安排发布，同时待发的帖子最多 3 条。在 X 上发帖需付费。
-* [Rizamo](https://rizamo.com/)：社交媒体管理工具。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://docs.rizamo.com/connect-an-agent) 的 AI 助手发布内容、查看数据、回复评论和私信。[免费版](https://rizamo.com/pricing/)可连接 2 个账号，发帖数量不限。在 X 发帖按条从预付余额扣费。
-* [Overdrive Lab Agent](https://overdrivelab.com/agents)：通过托管的 MCP 服务器连接兼容的 AI 应用，按品牌风格起草社交媒体帖子、审核草稿、为已连接的账号安排发布时间，并查看发布表现。Agent 方案每个品牌每月 24.99 美元，提供 7 天试用，开通试用时需要银行卡。
+* [Rizamo](https://rizamo.com/)：社交媒体管理工具。可通过网页后台、REST API 或接入托管 [MCP 服务器](https://docs.rizamo.com/connect-an-agent) 的 AI 助手发布内容、查看数据、回复评论和私信。[免费版](https://rizamo.com/pricing/)可连接 2 个账号，发帖数量不限。在 X 上发帖、回复和读取内容均从预付余额扣费。
+* [Overdrive Lab Agent](https://overdrivelab.com/agents)：通过托管的 MCP 服务器连接兼容的 AI 应用，按品牌风格起草社交媒体帖子、审核草稿、为已连接的账号安排发布时间，并查看发布表现。Agent 方案每个品牌每月 24.99 美元，提供 7 天试用，开通试用时需要银行卡。试用期间可由 Overdrive Lab 代写 3 条帖子。
 * [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)：通过 OAuth 将 AI 助手连接到 Improvado 工作区，查询已接入的广告、网站分析及 CRM 数据，比较不同营销活动的花费和转化。[MCP Only 套餐](https://improvado.io/pricing)每月 100 美元，含每周 300 次 MCP 操作。
 * [B2B Influencers](https://b2binfluencer.marketing/for-agents/)：通过 AI 助手按主题查找电子通讯和播客，查看往期内容的赞助商。远程 MCP 服务免费、只读，无需 API 密钥。
 * [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 中检查网站的技术 SEO 问题，按影响程度排序并给出修复建议。验证邮箱后，[免费版](https://sitewalkseo.com/#pricing)每月可审计 5 次，每次最多抓取 500 个页面。还可每月检查 1 个网站的首页，发现新的严重问题时发邮件提醒。
