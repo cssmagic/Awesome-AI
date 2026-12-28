@@ -366,6 +366,7 @@
 * [Modelfy 3D](https://modelfy.art/)：在浏览器中用图片或文字生成带纹理的 3D 模型。免费版支持标准精度生成和 GLB 下载，付费版可导出用于 3D 打印的 STL，以及 OBJ、USDZ 等格式。见[套餐限制和模型许可](https://modelfy.art/pricing)。
 * [Mint Modeler](https://mint.gg/)：用文字描述物体，生成内嵌纹理的静态 GLB 模型。可在网页中使用，也可通过远程 MCP 服务器或 REST API 调用。生成模型消耗积分，新账号赠送 5,000 积分。另有可免费下载的 CC0 模型库。
 * [TrueDraft CAD](https://www.truedraftcad.com/)：[开源](https://github.com/truedraftcad/truedraft-cad)的在线平面图绘制工具，支持三维预览。上传草图或 PDF 后，AI 可自动描出墙体。免注册，每 24 小时免费描摹两次。导出无水印 PDF、DXF 文件或三维模型需一次性付费，9 美元起。
+* [itwalks](https://abdumutalipabay0.github.io/itwalks/)：适用于 Claude Code、Codex 等编程智能体的[开源](https://github.com/abdumutalipabay0/itwalks)技能，附带一只可以 3D 打印的机器狗，用十二个常见舵机组装。说一句“腿再长一点”，智能体会更新零件、采购清单和步态，步态在物理仿真中搜索得到。提供图文装配指南和 ESP32 程序，在本机运行，采用 MIT 许可。
 
 ### 数字人 / 语音驱动视频 / TTS
 
