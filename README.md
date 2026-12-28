@@ -262,6 +262,7 @@ A curated guide to using and building with AI, covering large language models (L
 		* [Paid plans](https://depot.dev/pricing) start at $20/month with a 7-day trial. Sandbox compute and model tokens are billed separately.
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — replay five agent failures locally, including retry loops and malformed tool calls, to compare runs with and without safeguards. Inspect traces offline or export them to Sentry or OpenTelemetry. MIT-licensed. Requires Node.js 22 or later, no model API key needed for replay.
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org) — check a README or feature brief before handing it to a coding agent. BriefGuard uses 12 weighted rules to score the document out of 10, cites relevant lines, and suggests fixes. Free, no sign-in required. It makes no model calls and does not store the original text.
+	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp) — a zero-auth, read-only remote MCP server (`https://suzhe.ai/mcp`) and PyPI stdio package (`uvx suzhe-ai-pricing`, MIT / CC BY 4.0) for Claude Code, Codex, and Cursor. Compares live LLM API token rates (including >272K context-cliff multipliers and Anthropic prompt-cache breakevens), subscription plans, 15-minute service status, and 28 error codes across major providers.
 
 
 
