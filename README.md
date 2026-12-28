@@ -259,6 +259,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview) — choose a model and write instructions for reviewing code changes. The agent can run commands, builds, and tests in a disposable cloud sandbox and report findings as GitHub checks.
 		* [Paid plans](https://depot.dev/pricing) start at $20/month with a 7-day trial. Sandbox compute and model tokens are billed separately.
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — replay five agent failures locally, including retry loops and malformed tool calls, to compare runs with and without safeguards. Inspect traces offline or export them to Sentry or OpenTelemetry. MIT-licensed. Requires Node.js 22 or later, no model API key needed for replay.
+* [Kitfold](https://kitfold.dev/) — multi-page website templates paired with written design systems (typography scale, color tokens, spacing rhythm) for Claude Code, Cursor, and Codex via [remote MCP](https://kitfold.dev/docs/mcp) (`https://mcp.kitfold.dev/mcp`) or ZIP. Anonymous MCP access includes `extract_design` (turn any public URL into a `DESIGN.md`) and `audit_tokens` on a free starter. Free accounts unlock 3 complete templates forever; [single paid templates](https://kitfold.dev/pricing) are $29 once ($99 Pro).
 
 
 
