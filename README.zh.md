@@ -416,7 +416,7 @@
 * [BeatMusic](https://beatmusic.ai/)：AI 音乐生成工具，可根据文字描述或歌词生成带人声的歌曲，也支持纯音乐生成、歌曲续写与翻唱。可免费试用，持续使用按积分付费。
 * [VocalMe](https://vocalme.app/)：根据文字描述或歌词生成带人声的歌曲，也可生成纯音乐、添加人声、续写歌曲和分离音轨。新用户注册即获免费积分，无需绑卡。
 * [Name in Tune](https://nameintune.com/)：输入姓名和共同回忆，生成由 AI 演唱的英文歌曲。可免费查看和修改歌词。完整录音单首 9 美元，含 MP3 和 WAV 下载及私人赠礼页面。
-* [Music AI Analyzer](https://musicaianalyzer.com/)：上传参考音频即可反推曲风、乐器、人声与编曲特征，生成适用于 Suno、Udio、ACE Music v1 Flash 等其他开源 AI 音乐模型的提示词。浏览器本地 BPM、调性与波形检测永久免费，无需注册或上传文件；新账号赠送 1 次免费 AI 深度风格拆解额度，后续积分低至 9 美元/月或 12 美元 50 次（永不过期）。
+* [Music AI Analyzer](https://musicaianalyzer.com/)：在浏览器本地免费估算曲速（BPM）和调性，无需登录或上传音频。深度分析会上传音频开头最多 6 分钟的片段，识别乐器和曲风，生成适用于 Suno 和 Udio 的提示词。符合条件的新账号可免费体验一次。[订阅](https://musicaianalyzer.com/pricing)每月 9 美元起，含 40 次分析，也可一次性支付 12 美元购买 50 次分析额度，长期有效。
 
 ### 音频视频处理
 
@@ -604,7 +604,7 @@
 * [Mirabase](https://github.com/mirabase/mirabase/blob/main/README.zh-CN.md)：开源（Apache-2.0）的 AI 智能体上下文系统，把带版本历史的文件、可搜索的知识库和长期记忆放在一起，并按任务返回带引用、不超出 token 预算的上下文包。可通过 MCP、REST API 或 TypeScript、Python、Go SDK 接入。可用 Docker 自托管，也可使用托管服务。自托管时，提取记忆需提供模型服务商的 API 密钥或通过 Ollama 接入本地模型。
 * [YourGPT](https://yourgpt.ai/ai-agent)：用网站内容和文档搭建客服智能体，通过网站聊天、WhatsApp、邮件或电话回答问题。[付费套餐](https://yourgpt.ai/pricing)按年付费时每月 39 美元起，可免费试用。转接人工、API 接入和 Webhook 需 Professional 或更高套餐。
 * [TranscriptFeed](https://transcriptfeed.com)：通过 API 和只读 MCP 服务获取 YouTube 字幕和视频元数据，可按章节切分字幕，用于检索增强生成（RAG）。符合条件的账号可免绑卡试用 100 积分，90 天有效。[预付积分](https://transcriptfeed.com/pricing)长期有效，未命中缓存时每千次调用 0.90～2 美元，命中缓存时每次消耗 0.5 积分。
-* [囤囤鼠 Nuttle](https://nuttle.dev/zh/)：支持 macOS 和 Windows 的桌面应用，把你看过的帖子、评论、群聊、视频文字稿和邮件存进本机资料库，可随时搜索。Claude Code、Codex 等 MCP 客户端可以检索这些内容并引用原文。视频号等桌面端来源需安装本机证书并启用系统代理。[桌面应用](https://github.com/shiyue1250/nuttle)免费、无需账号，采用 AGPL-3.0 许可。团队超过三人需付费。
+* [囤囤鼠 Nuttle](https://nuttle.dev/zh/)：支持 macOS 和 Windows 的桌面应用，把你看过的帖子、评论、群聊、视频文字稿和邮件存进本机资料库，可随时搜索。Claude Code、Codex 等 MCP 客户端可以检索这些内容并引用原文。视频号等桌面端来源需安装本机证书并启用系统代理。[桌面应用](https://github.com/shiyue1250/nuttle)免费、无需账号，采用 AGPL-3.0 许可。云端团队版最多可供 3 人免费使用，超过 3 人需付费。
 
 ### 广告 / 营销
 
