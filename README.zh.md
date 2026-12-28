@@ -603,6 +603,7 @@
 * [Mirabase](https://github.com/mirabase/mirabase/blob/main/README.zh-CN.md)：开源（Apache-2.0）的 AI 智能体上下文系统，把带版本历史的文件、可搜索的知识库和长期记忆放在一起，并按任务返回带引用、不超出 token 预算的上下文包。可通过 MCP、REST API 或 TypeScript、Python、Go SDK 接入。可用 Docker 自托管，也可使用托管服务。自托管时，提取记忆需提供模型服务商的 API 密钥或通过 Ollama 接入本地模型。
 * [YourGPT](https://yourgpt.ai/ai-agent)：用网站内容和文档搭建客服智能体，通过网站聊天、WhatsApp、邮件或电话回答问题。[付费套餐](https://yourgpt.ai/pricing)按年付费时每月 39 美元起，可免费试用。转接人工、API 接入和 Webhook 需 Professional 或更高套餐。
 * [TranscriptFeed](https://transcriptfeed.com)：通过 API 和只读 MCP 服务获取 YouTube 字幕和视频元数据，可按章节切分字幕，用于检索增强生成（RAG）。符合条件的账号可免绑卡试用 100 积分，90 天有效。[预付积分](https://transcriptfeed.com/pricing)长期有效，未命中缓存时每千次调用 0.90～2 美元，命中缓存时每次消耗 0.5 积分。
+* [囤囤鼠 Nuttle](https://nuttle.dev/zh/)：支持 macOS 和 Windows 的桌面应用，把你看过的帖子、评论、群聊、视频文字稿和邮件存进本机资料库，可随时搜索。Claude Code、Codex 等 MCP 客户端可以检索这些内容并引用原文。视频号等桌面端来源需安装本机证书并启用系统代理。[桌面应用](https://github.com/shiyue1250/nuttle)免费、无需账号，采用 AGPL-3.0 许可。团队超过三人需付费。
 
 ### 广告 / 营销
 
