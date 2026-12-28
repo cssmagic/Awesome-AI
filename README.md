@@ -416,6 +416,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [BeatMusic](https://beatmusic.ai/) — generate songs with vocals from a description or lyrics, create instrumentals, extend songs, or make covers. A free trial is available. Continued use is billed in credits.
 * [VocalMe](https://vocalme.app/) — turn a prompt or lyrics into a song with vocals. You can also create instrumentals, add vocals, extend songs, and separate tracks. New accounts receive free credits without a payment card.
 * [Name in Tune](https://nameintune.com/) — turn a name and shared memories into an English song with AI vocals. Review and edit lyrics for free. A single recording costs $9 and includes MP3 and WAV downloads and a private gift page.
+* [Music AI Analyzer](https://musicaianalyzer.com/) — analyze any reference audio file to get copy-ready style prompts for Suno, Udio, ACE Music v1 Flash, and other open-source AI music models. Local BPM, musical key, and waveform detection run in your browser for free without an account or upload. New accounts get one free AI style breakdown credit; additional credits start at $9/month or $12 for 50 non-expiring credits.
 
 ### Audio and Video Processing
 
