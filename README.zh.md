@@ -260,7 +260,7 @@
 	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview)：可选择模型并编写代码审查指令。智能体可在临时云端沙箱中执行命令、构建和测试，并将审查结果发布为 GitHub 检查。
 		* [付费套餐](https://depot.dev/pricing)每月 20 美元起，可试用 7 天。沙箱算力和模型 Token 分开计费。
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
-	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org)：确定性的编码前简报检查工具，以 12 项加权检查为 README 或功能简报评分，返回逐行引用、修改建议和可分享的 0–10 分回执。免费、无需登录、不调用模型、不保存原始简报文本。
+	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org)：把 README 或功能需求交给编程智能体之前，可先用它检查文档。它按 12 项规则加权评分（满分 10 分），标出相关行并给出修改建议。免费，无需登录，不调用模型，也不保存原文。
 
 
 
