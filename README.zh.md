@@ -261,6 +261,7 @@
 		* [付费套餐](https://depot.dev/pricing)每月 20 美元起，可试用 7 天。沙箱算力和模型 Token 分开计费。
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org)：把 README 或功能需求交给编程智能体之前，可先用它检查文档。它按 12 项规则加权评分（满分 10 分），标出相关行并给出修改建议。免费，无需登录，不调用模型，也不保存原文。
+	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：面向 Claude Code、Codex 与 Cursor 的开源免鉴权只读远程 MCP 服务器（`https://suzhe.ai/mcp`）及 PyPI 本地包（`uvx suzhe-ai-pricing`，MIT / CC BY 4.0）。支持查询主流大模型实时 API 费率（含超 272K 长上下文 2× 阶跃倍率与 Anthropic 缓存盈亏临界点）、订阅方案对照、15 分钟服务状态与 28 种 HTTP/CLI 错误码排障。
 
 
 
