@@ -366,7 +366,7 @@
 * [Modelfy 3D](https://modelfy.art/)：在浏览器中用图片或文字生成带纹理的 3D 模型。免费版支持标准精度生成和 GLB 下载，付费版可导出用于 3D 打印的 STL，以及 OBJ、USDZ 等格式。见[套餐限制和模型许可](https://modelfy.art/pricing)。
 * [Mint Modeler](https://mint.gg/)：用文字描述物体，生成内嵌纹理的静态 GLB 模型。可在网页中使用，也可通过远程 MCP 服务器或 REST API 调用。生成模型消耗积分，新账号赠送 5,000 积分。另有可免费下载的 CC0 模型库。
 * [TrueDraft CAD](https://www.truedraftcad.com/)：[开源](https://github.com/truedraftcad/truedraft-cad)的在线平面图绘制工具，支持三维预览。上传草图或 PDF 后，AI 可自动描出墙体。免注册，每 24 小时免费描摹两次。导出无水印 PDF、DXF 文件或三维模型需一次性付费，9 美元起。
-* [itwalks](https://abdumutalipabay0.github.io/itwalks/)：适用于 Claude Code、Codex 等编程智能体的[开源](https://github.com/abdumutalipabay0/itwalks)技能，附带一只可以 3D 打印的机器狗，用十二个常见舵机组装。说一句“腿再长一点”，智能体会更新零件、采购清单和步态，步态在物理仿真中搜索得到。提供图文装配指南和 ESP32 程序，在本机运行，采用 MIT 许可。
+* [itwalks](https://abdumutalipabay0.github.io/itwalks/)：适用于 Claude Code 和 Codex 的[开源技能](https://github.com/abdumutalipabay0/itwalks)，可定制 3D 打印机器狗。调整腿长后，智能体会更新零件设计和采购清单，并在仿真中寻找合适的步态。项目已通过仿真测试，实物组装需自备 ESP32 和 12 个舵机。采用 MIT 许可。
 
 ### 数字人 / 语音驱动视频 / TTS
 
@@ -394,7 +394,7 @@
 * [SpokesX](https://www.spokesx.com/)：可用脚本和可重复使用的 AI 主播制作营销视频。生成视频需付费，可用[免费工具](https://www.spokesx.com/tools)估算脚本时长和积分用量。
 * [60db](https://60db.ai/)：语音 API，支持 30 种语言的文本转语音、40 多种语言的语音转文本（可区分说话人）和声音克隆。另提供语音智能体、电话号码，以及需登录的托管[MCP 服务](https://60db.ai/mcp)。[免费版](https://60db.ai/pricing)每月含 3,000 积分，付费套餐每月 6 美元起。
 * [Narrata](https://github.com/Kernel-Hunter/narrata)：朗读 PDF、EPUB、网页和粘贴的文本，并逐词高亮。仅支持英语。首次使用需下载所选语音模型，之后在浏览器中合成语音，文档不会上传。提供网页版和 Chrome 扩展（需从 GitHub Release 下载安装），MIT 开源。
-* [AudioSmith](https://actnow.dev/audiosmith)：免费的 Mac 语音工作室，支持文本转语音、声音设计与克隆、多角色故事、M4B 有声书、视频配音和转写。下载模型（1.3～17 GB）后可完全离线运行。AI Agent 可通过本地 MCP 服务调用。需配备 Apple 芯片并运行 macOS 15 或更高版本。[源码](https://github.com/hehehai/AudioSmith)采用 AGPL-3.0 许可。
+* [AudioSmith](https://actnow.dev/audiosmith)：免费的 Mac 语音工作室，支持文本转语音、声音设计与克隆、多角色故事、M4B 有声书、视频配音和转写。下载模型（1.3～17 GB）后可完全离线运行。AI Agent 可通过本地 MCP 服务调用。需配备 Apple 芯片并运行 macOS 15 或更高版本。[源码](https://github.com/hehehai/AudioSmith)采用 AGPL-3.0 许可。模型权重另有许可条款，其中 OmniVoice 仅限非商业用途。
 
 ### 在线 SD 绘画
 
@@ -427,7 +427,7 @@
 * [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
 * [echo99](https://www.echo99.app/)：免费的 Mac 通话录音工具，支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 15 或更高版本。可分轨录制麦克风和系统声音，首次下载模型后即可离线转写通话并生成摘要，无需注册。
 * [Cue by Sophon](https://heycue.io/zh)：在 macOS 和 Windows 上语音输入、实时转写通话并生成会议纪要，无需机器人入会。历史记录保存在本地，转写时可能[上传音频](https://heycue.io/security)。[免费版](https://heycue.io/pricing)每天提供 200 AI 积分。
-* [Dicta](https://actnow.dev/dicta)：Mac 会议录音与转写工具，没有机器人加入会议，用本地模型转写、区分说话人并生成摘要，也可转写音视频文件和链接。推荐模型约占 8 GB。需配备 Apple 芯片并运行 macOS 15 或更高版本。下载需登录免费账号，试用 15 天后，两台 Mac 的买断价为 5.99 美元。
+* [Dicta](https://actnow.dev/dicta)：Mac 会议录音与转写工具，没有机器人加入会议，用本地模型转写、区分说话人并生成摘要，也可转写音视频文件和链接。推荐模型约占 8 GB。需配备 Apple 芯片并运行 macOS 15 或更高版本。下载需登录免费账号，可免费试用 15 天。目前的买断优惠价为 5.99 美元，可用于两台 Mac。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
@@ -600,7 +600,7 @@
 * [Google Scholar API](https://apify.com/johnvc/google-scholar-api)：非官方 Google 学术检索工具，可通过 MCP 或 REST API 获取论文元数据、格式化引文和作者资料，用于 RAG 流程。需要 Apify 账号，按用量计费，有免费额度。
 * [Mirabase](https://github.com/mirabase/mirabase/blob/main/README.zh-CN.md)：开源（Apache-2.0）的 AI 智能体上下文系统，把带版本历史的文件、可搜索的知识库和长期记忆放在一起，并按任务返回带引用、不超出 token 预算的上下文包。可通过 MCP、REST API 或 TypeScript、Python、Go SDK 接入。可用 Docker 自托管，也可使用托管服务。自托管时，提取记忆需提供模型服务商的 API 密钥或通过 Ollama 接入本地模型。
 * [YourGPT](https://yourgpt.ai/ai-agent)：用网站内容和文档搭建客服智能体，通过网站聊天、WhatsApp、邮件或电话回答问题。[付费套餐](https://yourgpt.ai/pricing)按年付费时每月 39 美元起，可免费试用。转接人工、API 接入和 Webhook 需 Professional 或更高套餐。
-* [TranscriptFeed](https://transcriptfeed.com)：面向开发者的 YouTube 字幕、元数据与公开视频数据 API，提供 9 个只读工具的远程 Streamable HTTP MCP 服务（`https://transcriptfeed.com/mcp`，`io.github.transcriptfeed/transcriptfeed-mcp`）以及 Go、Python、JS 和 n8n 集成。支持返回 JSON、Markdown、SRT、纯文本与章节感知 RAG 分块，涵盖批量拉取、评论、搜索、播放列表与 0 积分 Atom RSS 订阅。[定价](https://transcriptfeed.com/pricing)包含 100 免费试用积分（90 天有效，免绑卡），以及永久有效的按量付费包（$0.90–$2.00/千次 live 调用，缓存 0.5 积分，确认错误与直接 RSS 0 积分）。
+* [TranscriptFeed](https://transcriptfeed.com)：通过 API 和只读 MCP 服务获取 YouTube 字幕和视频元数据，可按章节切分字幕，用于检索增强生成（RAG）。符合条件的账号可免绑卡试用 100 积分，90 天有效。[预付积分](https://transcriptfeed.com/pricing)长期有效，未命中缓存时每千次调用 0.90～2 美元，命中缓存时每次消耗 0.5 积分。
 
 ### 广告 / 营销
 
