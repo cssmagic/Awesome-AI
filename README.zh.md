@@ -249,6 +249,7 @@
 	* [Agnost AI](https://agnost.ai/)：根据 OpenTelemetry 调用链，按自然语言规则评测 AI 智能体。可把未通过评测的对话转为测试用例，并通过 [MCP](https://docs.agnost.ai/agnost-mcp-server) 查询结果。
 		* [免费版](https://agnost.ai/pricing/)支持 3 条规则，每月包含 10 万个事件和 1 万次评测。
 	* [Superagent](https://github.com/pungme/superagent-desktop)：免费的开源 Mac 应用，Windows 版测试中。可将任务分给 Claude Code、Codex 和 Antigravity，在独立的 Git 工作树中并行处理，并在内置浏览器中检查结果。需自备对应的智能体账号。
+	* [Plex AI](https://github.com/pnetcloud/plex-ai)：采用 MIT 许可的编码代理协调工具，为 Codex、Claude Code 和 Antigravity 配置专业代理及各角色的模型档位，并校验任务交接。
 	* [Trodden](https://github.com/pzzaworks/trodden)：从编程智能体的会话日志中找出查找失败的文件路径，记录正确路径供后续会话使用。用 Rust 编写的命令行工具，采用 MIT 许可。
 	* [Byheart](https://github.com/pzzaworks/byheart)：找出编程智能体未经查证就写入的导入语句，对照已安装的软件包检查是否有效。用 Rust 编写的命令行工具，采用 MIT 许可。
 	* [Unsaid](https://github.com/pzzaworks/unsaid)：比较多个编程智能体或同一智能体多次执行相同提示词的结果，找出提示词中未明确的要求。用 Rust 编写的命令行工具，采用 MIT 许可。
