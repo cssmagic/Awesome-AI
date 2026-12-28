@@ -200,6 +200,7 @@
 	* [Imagera Code](https://imagera.ai/code)：在终端运行的 AI 编程 Agent，可读取和修改项目代码、运行命令和测试，支持非交互运行（`imagera-code run`，用于脚本和 CI），并可把 MCP 服务器作为工具。一个订阅可使用 Claude、GPT、Gemini 等数百个模型，用量额度每 3 小时重置，另有每周上限。通过 `npm i -g imagera-code` 安装，支持 macOS、Linux 和 Windows。
 		* 定价：专属订阅每月 20 美元起。已有 Imagera 付费套餐的用户也可按积分使用。
 * 网页设计与生成工具：
+	* [Kitfold](https://kitfold.dev/)：为 Claude Code、Cursor 和 Codex 提供网站模板及配套设计规范。无需密钥即可通过[远程 MCP 服务](https://kitfold.dev/docs/mcp)从公开网页提取 DESIGN.md 文件或试用入门模板。注册免费账号可使用三套完整模板。[付费模板](https://kitfold.dev/pricing)单套 29 美元，Pro 版 99 美元包含全部模板，均为一次性买断。
 	* [ChatGPT Sites](https://chatgpt.com/features/sites/)：用对话创建并发布网站或小应用，比如团队看板、计算器。可在预览中反复调整，再选定访问者、分享给工作区或公开发布，支持绑定自己的域名。公测面向符合条件的付费套餐。
 	* [Bolt.new](https://bolt.new/)：StackBlitz 出品的 AI 编程工具，可在线生成、编辑、运行、部署全栈网站，一站式解决网站开发需求。支持多种基于 JS 的前后端技术栈。
 	* [Lovable](https://lovable.dev/)：通过对话创建和修改网站、全栈应用，可视化调整界面，并提供后端、身份认证和部署能力。是 Vibe Coding（用自然语言描述需求来编程）的热门产品；[Zapier 的实测对比](https://zapier.com/blog/lovable-vs-bolt/)尤其认可其界面观感和面向非技术创业者的易用性。
@@ -259,7 +260,6 @@
 	* [Depot Review Agents](https://depot.dev/docs/review-agents/overview)：可选择模型并编写代码审查指令。智能体可在临时云端沙箱中执行命令、构建和测试，并将审查结果发布为 GitHub 检查。
 		* [付费套餐](https://depot.dev/pricing)每月 20 美元起，可试用 7 天。沙箱算力和模型 Token 分开计费。
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
-* [Kitfold](https://kitfold.dev/)：面向 Claude Code、Cursor 与 Codex 等 AI 编程代理的多页网站模板与文字版设计规范库，支持通过[远程 MCP](https://kitfold.dev/docs/mcp)（`https://mcp.kitfold.dev/mcp`）或 ZIP 直接接入。免 Key 可直接调用 `extract_design`（从公开网页提取 `DESIGN.md`）与基础模板 `audit_tokens` 检查。免费账号永久包含 3 套完整模板，[其余付费模板](https://kitfold.dev/pricing)单套 29 美元一次买断（Pro 99 美元买断，无月费）。
 
 
 
