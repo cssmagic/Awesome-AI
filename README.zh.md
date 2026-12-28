@@ -661,6 +661,8 @@
 * [RAMen](https://getramenai.com/)：登录后通过 MCP 接入 Claude、ChatGPT 等 AI 助手，让它们共享已保存的笔记。免费版可在云端保存 50 条笔记，同时连接两个应用。Pro 每月 1.99 美元，也可选择将记忆保存在本机。[本地连接器](https://github.com/MatthewLeibel/ramen-mcp) 采用 MIT 许可开源，托管服务闭源。
 	* [免费转换工具](https://getramenai.com/tools/)：粘贴 ChatGPT、Claude 或 Gemini 的回答，即可得到 Word、PDF、Excel、PowerPoint、日历或 Anki 文件。文件在浏览器里生成，不上传，也无需注册。
 
+* [OfferWoo](https://offerwoo.com/en/)：面向软件工程师的中英双语面试准备与实时辅助工具，基于个人简历与目标职位描述生成提示。提供 macOS 15+（Apple 芯片，支持常规视频通话中的系统级窗口防共享）和 Windows 10/11 原生客户端，以及浏览器网页端（Windows 端与网页端无 macOS 系统级防共享；不适用于锁屏监考类在线笔试）。无需绑卡可免费试用 30 分钟 / 14 天；买断制不限期时长包分别为 39.99 美元（120 分钟）、79.99 美元（300 分钟）和 139.99 美元（600 分钟）。
+
 ### 教程
 
 * [OpenAI Cookbook](https://developers.openai.com/cookbook)：OpenAI 官方的 API 实战指南和代码示例，可按任务查找资料，再从[源码仓库](https://github.com/openai/openai-cookbook)下载 Notebook 运行。

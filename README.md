@@ -661,6 +661,8 @@ This list is updated regularly.
 * [RAMen](https://getramenai.com/) — share saved notes across AI assistants such as Claude and ChatGPT. Sign in to connect via MCP. The free plan stores 50 notes in the cloud and connects two apps at a time. Pro ($1.99/month) also lets you store memories on your computer. The [local connector](https://github.com/MatthewLeibel/ramen-mcp) is MIT-licensed. The hosted service is closed source.
 	* [Free converters](https://getramenai.com/tools/) — paste an answer from ChatGPT, Claude, or Gemini to get a Word, PDF, Excel, PowerPoint, calendar, or Anki file. Files are made in your browser, with no upload and no account.
 
+* [OfferWoo](https://offerwoo.com/en/) — a resume- and job-description-grounded interview preparation and real-time coaching app for software engineers, supporting English and Chinese. Available as native desktop apps for macOS 15+ (Apple silicon, with OS-level window exclusion in standard video calls) and Windows 10/11, plus a browser Web app (Windows and Web do not claim macOS OS-level exclusion; not intended for locked-down proctored assessments). Includes a 30-minute / 14-day free trial without a card; one-time, non-expiring minute packs start at $39.99 (120 minutes), $79.99 (300 minutes), and $139.99 (600 minutes).
+
 ### Tutorials
 
 * [OpenAI Cookbook](https://developers.openai.com/cookbook) — OpenAI’s practical API guides and code examples. Browse by task, then download a notebook from the [repository](https://github.com/openai/openai-cookbook) to run it.
