@@ -599,6 +599,7 @@
 * [Google Scholar API](https://apify.com/johnvc/google-scholar-api)：非官方 Google 学术检索工具，可通过 MCP 或 REST API 获取论文元数据、格式化引文和作者资料，用于 RAG 流程。需要 Apify 账号，按用量计费，有免费额度。
 * [Mirabase](https://github.com/mirabase/mirabase/blob/main/README.zh-CN.md)：开源（Apache-2.0）的 AI 智能体上下文系统，把带版本历史的文件、可搜索的知识库和长期记忆放在一起，并按任务返回带引用、不超出 token 预算的上下文包。可通过 MCP、REST API 或 TypeScript、Python、Go SDK 接入。可用 Docker 自托管，也可使用托管服务。自托管时，提取记忆需提供模型服务商的 API 密钥或通过 Ollama 接入本地模型。
 * [YourGPT](https://yourgpt.ai/ai-agent)：用网站内容和文档搭建客服智能体，通过网站聊天、WhatsApp、邮件或电话回答问题。[付费套餐](https://yourgpt.ai/pricing)按年付费时每月 39 美元起，可免费试用。转接人工、API 接入和 Webhook 需 Professional 或更高套餐。
+* [TranscriptFeed](https://transcriptfeed.com)：面向开发者的 YouTube 字幕、元数据与公开视频数据 API，提供 9 个只读工具的远程 Streamable HTTP MCP 服务（`https://transcriptfeed.com/mcp`，`io.github.transcriptfeed/transcriptfeed-mcp`）以及 Go、Python、JS 和 n8n 集成。支持返回 JSON、Markdown、SRT、纯文本与章节感知 RAG 分块，涵盖批量拉取、评论、搜索、播放列表与 0 积分 Atom RSS 订阅。[定价](https://transcriptfeed.com/pricing)包含 100 免费试用积分（90 天有效，免绑卡），以及永久有效的按量付费包（$0.90–$2.00/千次 live 调用，缓存 0.5 积分，确认错误与直接 RSS 0 积分）。
 
 ### 广告 / 营销
 
