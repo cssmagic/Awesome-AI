@@ -475,6 +475,7 @@
 	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：支持 macOS、Windows 和 Linux 的本地 AI 桌面应用，可运行模型对话、图像和视频生成、文档问答、Whisper 语音转文字及语音模式，支持 MCP，并提供兼容 OpenAI 的本地 API。模型推理在本机完成，核心功能免费、无需账号，采用 AGPL-3.0-only 许可。另有闭源 Pro 版，增加屏幕记忆、会议转写等功能，支持买断或按月订阅。
 	* [Orkas](https://orkas.ai/?lang=zh)：面向 macOS 和 Windows 的本地优先 AI 工作台。主控 Agent 根据任务要求给多个专业 Agent 分工，用项目资料生成报告或演示文稿。[桌面应用](https://github.com/Orkas-AI/Orkas)免费，采用 MIT 许可。托管模型消耗 Orkas 积分，也可接入自己的模型服务。
 	* [kwant](https://kwant.si/)：在自己的电脑或服务器上部署 AI 智能体团队，只需一个内置 SQLite 的 Rust 可执行文件。智能体之间可用 @ 提及的方式分派任务，也可按计划执行例行工作。可设置哪些操作需要审批。支持接入已有模型账号、自备 API 密钥或通过 Ollama 运行本地模型。[软件](https://github.com/alexsergivan/kwant)免费开源，采用 AGPL-3.0 许可，模型服务费用另计。
+	* [CoreMan](https://github.com/wxkingstar/CoreMan)：自行部署的团队 AI 员工平台，把 Claude Code、Codex、OpenCode、Antigravity 接入飞书和企业微信群，在自己的机器上运行。按提问人的权限调用内部系统，写操作由提问人在群里点卡片确认。企业微信目前支持基础聊天、扫码建机器人和个人授权。采用 MIT 许可，软件免费，需自备 CLI 订阅或 API 账号。
 	* [OmegaStar](https://github.com/itsfutsy/OmegaStar)：通过对话创建智能体，将操作步骤保存为可复用的技能，并定时执行任务。需先安装并登录 Claude Code，之后也可为单个智能体选用 Codex。桌面版支持 macOS、Windows 和 Linux，免费开源（AGPL-3.0）。手机端需付费订阅，任务仍在电脑上运行。
 	* [OrbitCore AI](https://orbitcoreai.app/)：免费的 Windows 11 桌面助手，无需注册。可自动选择本地模型进行对话、文档问答、翻译、编程或图像生成。下载模型后可离线使用。建议配备 16 GB 内存，8 GB 内存只能运行最小的模型。编程模型需要 8 GB 显存，图像生成需要 6 GB 显存。
 * 云端托管：
