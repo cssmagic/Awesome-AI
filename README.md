@@ -263,6 +263,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab) — replay five agent failures locally, including retry loops and malformed tool calls, to compare runs with and without safeguards. Inspect traces offline or export them to Sentry or OpenTelemetry. MIT-licensed. Requires Node.js 22 or later, no model API key needed for replay.
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org) — check a README or feature brief before handing it to a coding agent. BriefGuard uses 12 weighted rules to score the document out of 10, cites relevant lines, and suggests fixes. Free, no sign-in required. It makes no model calls and does not store the original text.
 	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp) — compare model API prices and subscription plans, check service status, and look up common errors in Claude Code, Codex, or Cursor. Free and read-only, with no authentication required. Connect to the remote server (`https://suzhe.ai/mcp`) or run `uvx suzhe-ai-pricing` locally.
+	* [PageFacet](https://pagefacet.dev) — website screenshot (`1440x900` / `390x844`), clean Markdown, ComputedDesign tokens, and DNS/TLS site-check API with a Hosted Streamable HTTP [MCP server](https://github.com/pagefacet/pagefacet-mcp) and five no-signup [free web tools](https://pagefacet.dev/tools). Non-expiring PAYG credits include a `$0.30` cardless trial, `$0` business failures, and `$0` eligible 24-hour cache hits.
 
 
 

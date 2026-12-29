@@ -263,6 +263,7 @@
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org)：把 README 或功能需求交给编程智能体之前，可先用它检查文档。它按 12 项规则加权评分（满分 10 分），标出相关行并给出修改建议。免费，无需登录，不调用模型，也不保存原文。
 	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：在 Claude Code、Codex 或 Cursor 中比较大模型 API 价格和订阅方案，查看服务状态，排查常见错误。免费、只读，无需认证。可连接远程服务（`https://suzhe.ai/mcp`），也可在本地运行 `uvx suzhe-ai-pricing`。
+	* [PageFacet](https://pagefacet.dev) — 网页截图（`1440x900` / `390x844`）、纯净 Markdown、ComputedDesign 设计令牌与 DNS/TLS 站点检查 API，提供托管 Streamable HTTP [MCP 服务](https://github.com/pagefacet/pagefacet-mcp) 和 5 个免登录[免费网页工具](https://pagefacet.dev/tools)。按量计费余额永不过期（含 `$0.30` 免绑卡试用），业务失败与 24 小时公共缓存命中均计 `$0`。
 
 
 
