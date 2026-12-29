@@ -662,6 +662,7 @@
 * [AU Compliance MCP](https://theaiconsultancy.com.au/mcp-server/)：免费的只读 MCP 服务，可校验澳大利亚商业号码（ABN）的校验位，并核对发票上的商品及服务税（GST）金额。无需 API 密钥。
 * [The Face Report](https://thefacereport.com/tools/face-shape)：免费检测脸型和面部比例，无需注册，照片仅在浏览器本地处理。完整造型报告需一次性付费。另提供只读 [MCP 服务](https://thefacereport.com/plugin)和按 CC BY 4.0 授权的[面部测量统计数据](https://github.com/TaroSchenker/facial-measurement-norms)。
 * [TheFaceRatio](https://thefaceratio.com/)：在浏览器中免费分析人像照片，通过 478 个面部关键点测量五官比例，还可分析适合你的季节色彩。本地分析无需上传照片，可另选云端 AI 渲染。
+* [FaceIndexLab](https://faceindexlab.com/tools/face-shape/)：在浏览器本地用 MediaPipe 识别 478 个面部关键点，据此判断脸型。免费，无需登录，照片不会上传。网站另提供发型搭配和四季色彩分析工具。
 * [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。
 * [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)：Microsoft Edge 扩展，可将单个 ChatGPT、Claude 或 Gemini 对话导出为 Markdown、Word 或适合打印的 HTML/PDF。据作者介绍，导出在浏览器本地完成，每天免费 3 次，一次性购买 Pro 后不限次数。
 * [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/)：通过免费只读的 [MCP 服务](https://payment-monitor.zerolog.ch/api-docs)查询支付网络状态。每 5 分钟检查一次官方信息，[分别报告清算状态和网站可用性](https://payment-monitor.zerolog.ch/methodology)。无需 API 密钥，每个 IP 地址每分钟最多请求 180 次。
