@@ -635,6 +635,7 @@
 * [FirstSales](https://firstsales.io/)：面向冷邮件开发的 AI 销售助手。邮箱预热期为 21 天，每小时检查一次邮箱健康状况。所有套餐均不限邮箱、团队成员和工作区数量。提供 REST API 和[命令行工具](https://github.com/firstsalesio/firstsales-cli)。无免费版；每月 29 美元起，可花 1 美元试用 3 天。
 * [SeedTopic](https://seedtopic.com/en/features/reddit-mcp-server)：在 Reddit 发帖前检查版规、必选标签和允许的帖子格式。网页预检和离线演示无需密钥。通过 [MIT 开源的 MCP 服务器](https://github.com/Pocketaigc/seedtopic-mcp) 或 REST API 实时预检免费，需提供 API 密钥。发帖服务 18 美元起，会检查未登录用户能否看到帖子。
 * [SocialScrape](https://socialscrape.dev)：通过 REST API 或接入托管 MCP 服务的 AI 助手，获取 TikTok、Instagram、YouTube、X、Reddit 等平台的帖子、评论、账号资料、在投广告和视频文字稿。新账号获赠 100 积分，无需绑卡。
+* [AskSERP](https://askserp.com/)：托管 [MCP 服务器](https://askserp.com/docs)。用 Google 账号登录后，AI 助手可查询你自己的 Google Search Console、Google Analytics 4 和 Bing Webmaster 数据，也可按你的要求提交站点地图、向 Bing 和 IndexNow 推送网址。闭源。前 15 次查询免费，无需信用卡；之后一次性付费 59 美元。
 
 ### 模型推理平台
 
