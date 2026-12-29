@@ -521,7 +521,7 @@
 * [AITools](https://allaitools.app/zh)：按任务或类别查找 AI 工具和模型，涵盖编程、图像生成、视频剪辑、语音合成等用途。
 * [TiorAI](https://tiorai.com/)：英文 AI 工具目录，提供工具对比、提示词库和术语表。可免费浏览，无需账号；提交工具需注册账号，由编辑审核。
 * [AI Webcatalog](https://ai-webcatalog.space/ru)：俄语 AI 工具目录，可浏览分类和精选合集，也可按计费模式、支付方式和平台筛选。普通投稿免费，审核通过后发布，推广位另收费。
-* [山羊胡 58q8](https://58q8.com/cn-direct)：中文 AI 工具选型站。其国内直连清单依据官方资料核验中国大陆可用性（非网络直连实测），并记录免费额度、水印与商用条款及核验日期；30 款深核验、10 款标注可直连，另有 24 个工作流场景与 16 维对比。
+* [山羊胡 58q8](https://58q8.com/cn-direct)：根据应用商店上架信息、地区定价等官方资料核对 AI 工具在中国大陆的可用性，逐项标明核验日期和依据。清单不涉及网络直连实测。
 
 ### 图像处理 / 图形设计 / UI 设计
 
@@ -685,7 +685,7 @@
 * [AI 工程师实战指南](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)：免费在线教程，共 10 章，涵盖大模型原理、混合检索 RAG、MCP 智能体、评测和部署。提供 Python 3.12 示例和 Colab 练习，有简中、繁中和英文版。
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源的英文网页动画手册（MIT 许可），无需注册。收录 176 种动画技巧，每种都有在线演示和可交给 AI 编程助手的提示词，多数演示可调节参数。
 * [Words for AI prompts](https://stillcuriouscat.com/words/)：英文图解词典，收录 200 多个设计、编程、写作等领域的术语，每条附通俗解释和可复制的提示词。例如，用 “accent color”（强调色）指定只在注册按钮上使用橙色。无需注册。
-* [Vibe Games: All You Need](https://wiki.lumiogames.cn/docs/index.html)：免费开放的 68 篇多语游戏发行知识库，覆盖全球 20 个平台（Steam、App Store、Google Play、Poki、CrazyGames、itch.io 及微信/抖音/B 站小游戏等），附可复制的 AI Agent 提示词、`llms.txt` 与 MIT 开源的[配套 Skill 仓库](https://github.com/LumioGames/vibe-game-publishing)。支持中文、英文、日文和韩文，无需注册。
+* [Vibe Games: All You Need](https://wiki.lumiogames.cn/docs/index.html)：免费介绍如何在 Steam、App Store、Google Play、微信小游戏等平台发行游戏。可用配套提示词和 [MIT 许可的技能包](https://github.com/LumioGames/vibe-game-publishing)让编程智能体帮你比较发行平台。提供简中、英、日、韩四种语言，无需注册。
 
 （持续更新中……）
 

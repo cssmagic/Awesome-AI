@@ -521,7 +521,7 @@ This list is updated regularly.
 * [AITools](https://allaitools.app/) — search for AI tools and models by task or browse categories such as coding, image generation, video editing, and text-to-speech.
 * [TiorAI](https://tiorai.com/) — an English-language directory of AI tools with side-by-side comparisons, a prompt library and a glossary. Free to browse without an account. Submitting a tool requires an account, and editors review each entry.
 * [AI Webcatalog](https://ai-webcatalog.space/ru) — a Russian-language directory of AI tools. Browse categories and curated collections, or filter by pricing model, payment method, and platform. Standard listings are free and subject to review. Promotional placements cost extra.
-* [GoatHub 58q8](https://58q8.com/cn-direct) — a Chinese-language AI tool selection site. Its China-access list checks mainland availability against official sources (not live connectivity tests) and records free quota, watermark and commercial-use terms with check dates; 30 tools deeply verified, 10 marked direct-access, plus 24 workflow scenes and 16-dimension comparisons.
+* [GoatHub 58q8](https://58q8.com/cn-direct) — a Chinese-language directory that checks whether AI tools are available in mainland China using official sources such as app store listings and regional pricing. Entries include the date and scope of each check. The site does not test network connectivity.
 
 ### Image Editing, Graphic Design, and UI Design
 
@@ -685,7 +685,7 @@ This list is updated regularly.
 * [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/) — a free 10-chapter guide to LLMs, hybrid retrieval for RAG, MCP agents, evaluation, and deployment. Includes Python 3.12 examples and Colab notebooks. Available in English and Simplified and Traditional Chinese.
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) — a free, MIT-licensed guide to 176 web animation techniques. Each has a live demo and a prompt for AI coding assistants. Most demos have adjustable settings. No sign-up required.
 * [Words for AI prompts](https://stillcuriouscat.com/words/) — an illustrated glossary of over 200 terms from design, programming, writing, and other fields. Each entry pairs a plain explanation with a prompt you can copy. For example, use “accent color” to tell the AI where to apply a contrasting color. No sign-up required.
-* [Vibe Games: All You Need](https://wiki.lumio.games/docs/index.html) — a free, 68-page multilingual game publishing wiki covering 20 global platforms (Steam, App Store, Google Play, Poki, CrazyGames, itch.io, and more), paired with copyable AI Agent prompts, `llms.txt`, and an MIT-licensed [companion skill repository](https://github.com/LumioGames/vibe-game-publishing). Available in English, Simplified Chinese, Japanese, and Korean; no sign-up required.
+* [Vibe Games: All You Need](https://wiki.lumio.games/docs/index.html) — free guides to publishing games on Steam, the App Store, Google Play, and other platforms. Use the prompts and [MIT-licensed skill](https://github.com/LumioGames/vibe-game-publishing) to compare platforms with a coding agent. Available in English, Simplified Chinese, Japanese, and Korean without signing in.
 
 This list is updated regularly.
 
