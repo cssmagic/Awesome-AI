@@ -635,7 +635,7 @@
 * [FirstSales](https://firstsales.io/)：面向冷邮件开发的 AI 销售助手。邮箱预热期为 21 天，每小时检查一次邮箱健康状况。所有套餐均不限邮箱、团队成员和工作区数量。提供 REST API 和[命令行工具](https://github.com/firstsalesio/firstsales-cli)。无免费版；每月 29 美元起，可花 1 美元试用 3 天。
 * [SeedTopic](https://seedtopic.com/en/features/reddit-mcp-server)：在 Reddit 发帖前检查版规、必选标签和允许的帖子格式。网页预检和离线演示无需密钥。通过 [MIT 开源的 MCP 服务器](https://github.com/Pocketaigc/seedtopic-mcp) 或 REST API 实时预检免费，需提供 API 密钥。发帖服务 18 美元起，会检查未登录用户能否看到帖子。
 * [SocialScrape](https://socialscrape.dev)：通过 REST API 或接入托管 MCP 服务的 AI 助手，获取 TikTok、Instagram、YouTube、X、Reddit 等平台的帖子、评论、账号资料、在投广告和视频文字稿。新账号获赠 100 积分，无需绑卡。
-* [AskSERP](https://askserp.com/)：托管 [MCP 服务器](https://askserp.com/docs)。用 Google 账号登录后，AI 助手可查询你自己的 Google Search Console、Google Analytics 4 和 Bing Webmaster 数据，也可按你的要求提交站点地图、向 Bing 和 IndexNow 推送网址。闭源。前 15 次查询免费，无需信用卡；之后一次性付费 59 美元。
+* [AskSERP](https://askserp.com/)：通过托管的 [MCP 服务](https://askserp.com/docs)让 AI 助手查询你的 Google Search Console、Google Analytics 4 和 Bing 站长工具数据。经你授权后，还可提交站点地图、向 Bing 和 IndexNow 推送网址。用 Google 账号登录后可免费查询 15 次，无需绑卡。终身使用权目前优惠价为 59 美元。
 
 ### 模型推理平台
 
@@ -683,7 +683,7 @@
 * [NanoBanana 商品图提示词与核对表](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos)：六个可复制的商品图提示词，附可下载文本包和离线核对表，用于检查 logo、包装文字、颜色、形状等细节。资料可免登录免费阅读下载；图片需在外部服务生成，账号限制和费用另计。
 * [AI 工程师实战指南](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)：免费在线教程，共 10 章，涵盖大模型原理、混合检索 RAG、MCP 智能体、评测和部署。提供 Python 3.12 示例和 Colab 练习，有简中、繁中和英文版。
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源的英文网页动画手册（MIT 许可），无需注册。收录 176 种动画技巧，每种都有在线演示和可交给 AI 编程助手的提示词，多数演示可调节参数。
-* [Words for AI prompts](https://stillcuriouscat.com/words/)：200 多个设计、编程、写作等行业的说法，每个有解释、一张图和一条可以复制的提示词（英文页）。
+* [Words for AI prompts](https://stillcuriouscat.com/words/)：英文图解词典，收录 200 多个设计、编程、写作等领域的术语，每条附通俗解释和可复制的提示词。例如，用 “accent color”（强调色）指定只在注册按钮上使用橙色。无需注册。
 
 （持续更新中……）
 
