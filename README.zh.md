@@ -353,6 +353,7 @@
 * [MotionPrompt](https://dxstudio.dev/prompts/)：免费检索 AI 视频提示词和生成案例，可按关键词、模型、时长、画面比例和风格筛选，并查看原帖。[MCP 服务](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) 需 Node.js 18 或更高版本，无需登录或 API 密钥。
 * [Minecraft Style Video](https://github.com/yuzhang-zhong/minecraft-style-video) / [LEGO Style Video](https://github.com/yuzhang-zhong/lego-style-video)：两个采用 MIT 许可开源的智能体技能，可在 Claude Code、Codex、Cursor 等工具里用。讲一段故事，它会拆成四个镜头的 9:16 竖屏短片，用 Node.js 18+ 和 ffmpeg 在本地渲染 3D 预览，再写好可以拿去 Kling、Seedance 等视频模型用的提示词。本地预览免费，编程智能体和外部视频服务可能另行收费。两个项目都与 Mojang、微软和乐高集团无关。
 * [Renderzy](https://renderzy.com/)：支持文生图、文生视频和图生视频，网页端与 [REST API](https://renderzy.com/docs/) 共用积分。注册赠送的 2 积分仅可用于生成图片，生成视频需付费。[积分包](https://renderzy.com/pricing/)长期有效，首购体验包 3.99 美元含 35 积分，常规包 9.90 美元起，含 100 积分。
+* [ImgAI](https://imgai.ai/image-to-video)：上传照片并描述想让哪里动起来，部分模型还可用第二张图指定尾帧。打开示例可查看原图、提示词和生成设置。生成需登录并消耗积分，可每日签到领取或付费购买。
 
 ### 3D 建模
 
