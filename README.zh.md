@@ -352,7 +352,7 @@
 * [aivd.ai](https://aivd.ai/zh)：使用可灵、Seedance、Veo 等模型根据文字或图片生成视频。只读的 [MCP 服务](https://aivd.ai/api/mcp) 可对比模型、预估积分消耗。生成视频需在网站上操作，可订阅或单独购买[积分包](https://aivd.ai/pricing)，每包 4.90 美元起。
 * [MotionPrompt](https://dxstudio.dev/prompts/)：免费检索 AI 视频提示词和生成案例，可按关键词、模型、时长、画面比例和风格筛选，并查看原帖。[MCP 服务](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) 需 Node.js 18 或更高版本，无需登录或 API 密钥。
 * [Minecraft Style Video](https://github.com/yuzhang-zhong/minecraft-style-video) / [LEGO Style Video](https://github.com/yuzhang-zhong/lego-style-video)：两个采用 MIT 许可开源的智能体技能，可在 Claude Code、Codex、Cursor 等工具里用。讲一段故事，它会拆成四个镜头的 9:16 竖屏短片，用 Node.js 18+ 和 ffmpeg 在本地渲染 3D 预览，再写好可以拿去 Kling、Seedance 等视频模型用的提示词。本地预览免费，编程智能体和外部视频服务可能另行收费。两个项目都与 Mojang、微软和乐高集团无关。
-* [Renderzy](https://renderzy.com/)：无需包月订阅的按次计费 AI 视频与图像生成工作室，同时提供公开 [REST API](https://renderzy.com/docs/)，可在同一工作区调用 MiniMax H3、HappyWan、Wan 3.0（支持原生 48 kHz 音频）、Qwen Image 3.0 与 Seedream 5.5 进行文生视频、图生视频和文生图。采用一次性永不过期积分包，首单体验包 $3.99（35 积分）起，常规包 $9.90（100 积分）起，详见[定价页](https://renderzy.com/pricing/)。
+* [Renderzy](https://renderzy.com/)：支持文生图、文生视频和图生视频，网页端与 [REST API](https://renderzy.com/docs/) 共用积分。注册赠送的 2 积分仅可用于生成图片，生成视频需付费。[积分包](https://renderzy.com/pricing/)长期有效，首购体验包 3.99 美元含 35 积分，常规包 9.90 美元起，含 100 积分。
 
 ### 3D 建模
 
@@ -476,7 +476,7 @@
 	* [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD)：支持 macOS、Windows 和 Linux 的本地 AI 桌面应用，可运行模型对话、图像和视频生成、文档问答、Whisper 语音转文字及语音模式，支持 MCP，并提供兼容 OpenAI 的本地 API。模型推理在本机完成，核心功能免费、无需账号，采用 AGPL-3.0-only 许可。另有闭源 Pro 版，增加屏幕记忆、会议转写等功能，支持买断或按月订阅。
 	* [Orkas](https://orkas.ai/?lang=zh)：面向 macOS 和 Windows 的本地优先 AI 工作台。主控 Agent 根据任务要求给多个专业 Agent 分工，用项目资料生成报告或演示文稿。[桌面应用](https://github.com/Orkas-AI/Orkas)免费，采用 MIT 许可。托管模型消耗 Orkas 积分，也可接入自己的模型服务。
 	* [kwant](https://kwant.si/)：在自己的电脑或服务器上部署 AI 智能体团队，只需一个内置 SQLite 的 Rust 可执行文件。智能体之间可用 @ 提及的方式分派任务，也可按计划执行例行工作。可设置哪些操作需要审批。支持接入已有模型账号、自备 API 密钥或通过 Ollama 运行本地模型。[软件](https://github.com/alexsergivan/kwant)免费开源，采用 AGPL-3.0 许可，模型服务费用另计。
-	* [CoreMan](https://github.com/wxkingstar/CoreMan)：自行部署的团队 AI 员工平台，把 Claude Code、Codex、OpenCode、Antigravity 接入飞书和企业微信群，在自己的机器上运行。按提问人的权限调用内部系统，写操作由提问人在群里点卡片确认。企业微信目前支持基础聊天、扫码建机器人和个人授权。采用 MIT 许可，软件免费，需自备 CLI 订阅或 API 账号。
+	* [CoreMan](https://github.com/wxkingstar/CoreMan)：自行部署的团队 AI 员工平台，把 Claude Code、Codex、OpenCode、Antigravity 接入飞书和企业微信群，在自己的机器上运行。在飞书中，智能体按提问人的权限调用内部系统，写操作由提问人在群里点卡片确认。企业微信目前支持基础聊天、扫码建机器人和个人授权。采用 MIT 许可，软件免费，需自备 CLI 订阅或 API 账号。
 	* [OmegaStar](https://github.com/itsfutsy/OmegaStar)：通过对话创建智能体，将操作步骤保存为可复用的技能，并定时执行任务。需先安装并登录 Claude Code，之后也可为单个智能体选用 Codex。桌面版支持 macOS、Windows 和 Linux，免费开源（AGPL-3.0）。手机端需付费订阅，任务仍在电脑上运行。
 	* [OrbitCore AI](https://orbitcoreai.app/)：免费的 Windows 11 桌面助手，无需注册。可自动选择本地模型进行对话、文档问答、翻译、编程或图像生成。下载模型后可离线使用。建议配备 16 GB 内存，8 GB 内存只能运行最小的模型。编程模型需要 8 GB 显存，图像生成需要 6 GB 显存。
 * 云端托管：
@@ -634,6 +634,7 @@
 * [traxy](https://traxy.ai/)：根据 LinkedIn 互动发现潜在企业客户，按目标客户画像评估匹配度，通过 LinkedIn 或邮件联系。可通过 OAuth 授权的 [MCP 服务](https://docs.traxy.ai/integrations/ai-clients)或[开源插件](https://github.com/traxy-ai/traxy-plugin)接入 AI 助手。[月付方案](https://traxy.ai/pricing) 149 美元起。
 * [FirstSales](https://firstsales.io/)：面向冷邮件开发的 AI 销售助手。邮箱预热期为 21 天，每小时检查一次邮箱健康状况。所有套餐均不限邮箱、团队成员和工作区数量。提供 REST API 和[命令行工具](https://github.com/firstsalesio/firstsales-cli)。无免费版；每月 29 美元起，可花 1 美元试用 3 天。
 * [SeedTopic](https://seedtopic.com/en/features/reddit-mcp-server)：在 Reddit 发帖前检查版规、必选标签和允许的帖子格式。网页预检和离线演示无需密钥。通过 [MIT 开源的 MCP 服务器](https://github.com/Pocketaigc/seedtopic-mcp) 或 REST API 实时预检免费，需提供 API 密钥。发帖服务 18 美元起，会检查未登录用户能否看到帖子。
+* [SocialScrape](https://socialscrape.dev)：通过 REST API 或接入托管 MCP 服务的 AI 助手，获取 TikTok、Instagram、YouTube、X、Reddit 等平台的帖子、评论、账号资料、在投广告和视频文字稿。新账号获赠 100 积分，无需绑卡。
 
 ### 模型推理平台
 
