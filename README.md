@@ -633,6 +633,7 @@ This list is updated regularly.
 * [traxy](https://traxy.ai/) — find potential B2B customers based on LinkedIn activity, score them against your ideal customer profile and reach out via LinkedIn or email. Connect AI assistants via [MCP](https://docs.traxy.ai/integrations/ai-clients) with OAuth or the [open-source plugin](https://github.com/traxy-ai/traxy-plugin). [Monthly plans](https://traxy.ai/pricing) start at $149.
 * [FirstSales](https://firstsales.io/) — an AI sales assistant for cold email. It warms up mailboxes for 21 days and checks mailbox health every hour. Mailboxes, team members, and workspaces are unlimited on every plan. A REST API and a [command-line tool](https://github.com/firstsalesio/firstsales-cli) are available. No free plan; plans start at $29/month, with a 3-day trial for $1.
 * [SeedTopic](https://seedtopic.com/en/features/reddit-mcp-server) — check subreddit rules, required post flairs, and allowed formats before posting to Reddit. The web pre-check and offline demo need no key. Live checks via the [MIT-licensed MCP server](https://github.com/Pocketaigc/seedtopic-mcp) or REST API are free with an API key. Posting starts at $18 and includes checks for visibility to signed-out readers.
+* [SocialScrape](https://socialscrape.dev) — pull posts, comments, profiles, running ads and video transcripts from 29 social platforms, including TikTok, Instagram, YouTube, X and Reddit. Ask for them in an AI assistant through the hosted MCP server, or use the REST API. New accounts get 100 free credits.
 
 ### Model Inference Platforms
 
