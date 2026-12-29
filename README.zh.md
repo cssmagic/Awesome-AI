@@ -352,6 +352,7 @@
 * [aivd.ai](https://aivd.ai/zh)：使用可灵、Seedance、Veo 等模型根据文字或图片生成视频。只读的 [MCP 服务](https://aivd.ai/api/mcp) 可对比模型、预估积分消耗。生成视频需在网站上操作，可订阅或单独购买[积分包](https://aivd.ai/pricing)，每包 4.90 美元起。
 * [MotionPrompt](https://dxstudio.dev/prompts/)：免费检索 AI 视频提示词和生成案例，可按关键词、模型、时长、画面比例和风格筛选，并查看原帖。[MCP 服务](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts) 需 Node.js 18 或更高版本，无需登录或 API 密钥。
 * [Minecraft Style Video](https://github.com/yuzhang-zhong/minecraft-style-video) / [LEGO Style Video](https://github.com/yuzhang-zhong/lego-style-video)：两个采用 MIT 许可开源的智能体技能，可在 Claude Code、Codex、Cursor 等工具里用。讲一段故事，它会拆成四个镜头的 9:16 竖屏短片，用 Node.js 18+ 和 ffmpeg 在本地渲染 3D 预览，再写好可以拿去 Kling、Seedance 等视频模型用的提示词。本地预览免费，编程智能体和外部视频服务可能另行收费。两个项目都与 Mojang、微软和乐高集团无关。
+* [Renderzy](https://renderzy.com/)：无需包月订阅的按次计费 AI 视频与图像生成工作室，同时提供公开 [REST API](https://renderzy.com/docs/)，可在同一工作区调用 MiniMax H3、HappyWan、Wan 3.0（支持原生 48 kHz 音频）、Qwen Image 3.0 与 Seedream 5.5 进行文生视频、图生视频和文生图。采用一次性永不过期积分包，首单体验包 $3.99（35 积分）起，常规包 $9.90（100 积分）起，详见[定价页](https://renderzy.com/pricing/)。
 
 ### 3D 建模
 
