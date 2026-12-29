@@ -521,6 +521,7 @@ This list is updated regularly.
 * [AITools](https://allaitools.app/) — search for AI tools and models by task or browse categories such as coding, image generation, video editing, and text-to-speech.
 * [TiorAI](https://tiorai.com/) — an English-language directory of AI tools with side-by-side comparisons, a prompt library and a glossary. Free to browse without an account. Submitting a tool requires an account, and editors review each entry.
 * [AI Webcatalog](https://ai-webcatalog.space/ru) — a Russian-language directory of AI tools. Browse categories and curated collections, or filter by pricing model, payment method, and platform. Standard listings are free and subject to review. Promotional placements cost extra.
+* [GoatHub 58q8](https://58q8.com/cn-direct) — a Chinese-language AI tool selection site. Its China-access list checks mainland availability against official sources (not live connectivity tests) and records free quota, watermark and commercial-use terms with check dates; 30 tools deeply verified, 10 marked direct-access, plus 24 workflow scenes and 16-dimension comparisons.
 
 ### Image Editing, Graphic Design, and UI Design
 
