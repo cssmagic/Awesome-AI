@@ -684,6 +684,7 @@
 * [AI 工程师实战指南](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)：免费在线教程，共 10 章，涵盖大模型原理、混合检索 RAG、MCP 智能体、评测和部署。提供 Python 3.12 示例和 Colab 练习，有简中、繁中和英文版。
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源的英文网页动画手册（MIT 许可），无需注册。收录 176 种动画技巧，每种都有在线演示和可交给 AI 编程助手的提示词，多数演示可调节参数。
 * [Words for AI prompts](https://stillcuriouscat.com/words/)：英文图解词典，收录 200 多个设计、编程、写作等领域的术语，每条附通俗解释和可复制的提示词。例如，用 “accent color”（强调色）指定只在注册按钮上使用橙色。无需注册。
+* [Vibe Games: All You Need](https://wiki.lumiogames.cn/docs/index.html)：免费开放的 68 篇多语游戏发行知识库，覆盖全球 20 个平台（Steam、App Store、Google Play、Poki、CrazyGames、itch.io 及微信/抖音/B 站小游戏等），附可复制的 AI Agent 提示词、`llms.txt` 与 MIT 开源的[配套 Skill 仓库](https://github.com/LumioGames/vibe-game-publishing)。支持中文、英文、日文和韩文，无需注册。
 
 （持续更新中……）
 

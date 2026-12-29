@@ -684,6 +684,7 @@ This list is updated regularly.
 * [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/) — a free 10-chapter guide to LLMs, hybrid retrieval for RAG, MCP agents, evaluation, and deployment. Includes Python 3.12 examples and Colab notebooks. Available in English and Simplified and Traditional Chinese.
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) — a free, MIT-licensed guide to 176 web animation techniques. Each has a live demo and a prompt for AI coding assistants. Most demos have adjustable settings. No sign-up required.
 * [Words for AI prompts](https://stillcuriouscat.com/words/) — an illustrated glossary of over 200 terms from design, programming, writing, and other fields. Each entry pairs a plain explanation with a prompt you can copy. For example, use “accent color” to tell the AI where to apply a contrasting color. No sign-up required.
+* [Vibe Games: All You Need](https://wiki.lumio.games/docs/index.html) — a free, 68-page multilingual game publishing wiki covering 20 global platforms (Steam, App Store, Google Play, Poki, CrazyGames, itch.io, and more), paired with copyable AI Agent prompts, `llms.txt`, and an MIT-licensed [companion skill repository](https://github.com/LumioGames/vibe-game-publishing). Available in English, Simplified Chinese, Japanese, and Korean; no sign-up required.
 
 This list is updated regularly.
 
