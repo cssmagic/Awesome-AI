@@ -680,6 +680,7 @@
 * [Fair Value Calculator](https://www.fairvalue-calculator.com/)：通过 [MCP](https://www.fairvalue-calculator.com/integrations) 接入 Claude 或 ChatGPT，查询股票的公允价值估算和质量评分，比较和筛选股票。免费账号每天可查看 3 份完整评估，最多可添加 10 只自选股。Pro 账号每天可查看 50 份完整评估。
 * [RAMen](https://getramenai.com/)：登录后通过 MCP 接入 Claude、ChatGPT 等 AI 助手，让它们共享已保存的笔记。免费版可在云端保存 50 条笔记，同时连接两个应用。Pro 每月 1.99 美元，也可选择将记忆保存在本机。[本地连接器](https://github.com/MatthewLeibel/ramen-mcp) 采用 MIT 许可开源，托管服务闭源。
 	* [免费转换工具](https://getramenai.com/tools/)：粘贴 ChatGPT、Claude 或 Gemini 的回答，即可得到 Word、PDF、Excel、PowerPoint、日历或 Anki 文件。文件在浏览器里生成，不上传，也无需注册。
+* [Quock](https://www.quock.app/?utm_source=awesome-ai)：免费的 iPhone 应用，用于与 Ollama Cloud 模型聊天。使用 ollama.com 账号登录，回复实时流式显示，对话会自动保存，还可以附加图片和 PDF，或开启联网搜索。无广告，无内购。Ollama Cloud 的用量按你的 ollama.com 套餐计算。[源代码](https://github.com/matteocelani/quock)采用 MIT 许可开源。
 
 ### 教程
 
