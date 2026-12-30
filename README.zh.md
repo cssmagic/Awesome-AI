@@ -488,6 +488,7 @@
 	* [Manus](https://manus.im/)：通用 AI Agent，可在云端执行研究、数据分析、网站开发和文档制作，也提供桌面、移动端及自动化功能。2025 年 3 月因自主执行复杂任务的演示走红，是推动通用 Agent 出圈的代表产品。[Manus 2.0](https://manus.im/blog/introducing-manus-2-0)进一步整合文档、表格、幻灯片、网站和视频工作区；服务额度与云端资源按套餐计费。
 	* [CareerBoom](https://careerboom.ai/)：按技能匹配职位，针对岗位调整简历和求职信，并跟踪申请进度。可通过托管的 MCP 服务（`https://mcp.careerboom.ai`）接入 AI 助手。免费版每月最多可添加 10 个职位到跟踪列表。付费 [Autopilot 套餐](https://careerboom.ai/en/us/pricing)可按设定的偏好寻找职位并自动投递。
 	* [Genspark](https://www.genspark.ai/)：以通用 Agent 为核心的 AI 工作空间，可进行研究、生成幻灯片与表格，并连接外部工具执行任务。2025 年 Super Agent 以“一句话交办完整任务”和代打电话等演示受到关注，见[产品与应用案例](https://www.genspark.ai/blog/genspark-less-control-more-tools)。另提供 [Genspark Claw](https://www.genspark.ai/genspark-claw)，把常驻云端电脑、记忆和聊天渠道结合为个人助手。
+	* [Automatio](https://automatio.ai/)：面向自动化、编程和研究的 AI Agent。用日常语言描述任务，它会打开真实浏览器、做研究、编写并运行代码，再交回结果。新账户赠送 1000 积分。
 * 桌面应用：
 	* [Skydive](https://openai.com/index/meet-skydive/)：在 ChatGPT 桌面应用中用语音或文字提问，让它指出屏幕上的按钮，或授权它直接操作。支持 Windows 和 macOS 26 及以上版本，详见[套餐与地区限制](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。
 	* [Kalino](https://github.com/anycua/kalino)：开源桌面语音助手，可代你点击、输入文字和打开文件，执行中可随时补充指令。支持搭载 Apple 芯片且运行 macOS 15 或更高版本的 Mac，以及使用 X11 的 Linux。可使用 ChatGPT 订阅、API 密钥或自建模型服务。
