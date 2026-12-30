@@ -639,6 +639,7 @@
 * [SeedTopic](https://seedtopic.com/en/features/reddit-mcp-server)：在 Reddit 发帖前检查版规、必选标签和允许的帖子格式。网页预检和离线演示无需密钥。通过 [MIT 开源的 MCP 服务器](https://github.com/Pocketaigc/seedtopic-mcp) 或 REST API 实时预检免费，需提供 API 密钥。发帖服务 18 美元起，会检查未登录用户能否看到帖子。
 * [SocialScrape](https://socialscrape.dev)：通过 REST API 或接入托管 MCP 服务的 AI 助手，获取 TikTok、Instagram、YouTube、X、Reddit 等平台的帖子、评论、账号资料、在投广告和视频文字稿。新账号获赠 100 积分，无需绑卡。
 * [AskSERP](https://askserp.com/)：通过托管的 [MCP 服务](https://askserp.com/docs)让 AI 助手查询你的 Google Search Console、Google Analytics 4 和 Bing 站长工具数据。经你授权后，还可提交站点地图、向 Bing 和 IndexNow 推送网址。用 Google 账号登录后可免费查询 15 次，无需绑卡。终身使用权目前优惠价为 59 美元。
+* [ZHITONG Content Distributor](https://app.xingyuzhitong.com/)：通过网页后台、Open REST API 或经 OAuth 连接的托管远程 [MCP 服务](https://app.xingyuzhitong.com/developers)，面向 15 个海外社媒官方接口（含 YouTube、TikTok、Instagram、Facebook、LinkedIn 个人主页、Pinterest、Threads 等）统一完成草稿、预检、定时和发布。另提供开源[智能体插件](https://github.com/HUHANWEN09/zhitong-agent-plugins)、自托管 n8n 社区节点（npm），并已在 Dify Marketplace 上架插件。[免费版](https://app.xingyuzhitong.com/pricing)无需绑卡，支持远程 MCP、7 个主流平台任选 2 个账号、每月 10 次目标发布（每天 2 条）和 100 MB 单文件上传；付费 Pro 套餐每月 7 美元起，开放全部 15 个平台（含 X）、10 个账号、每月 600 次目标发布、Open REST API 与 4 GB 分片视频上传。
 
 ### 模型推理平台
 
