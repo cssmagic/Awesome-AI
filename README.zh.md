@@ -514,7 +514,7 @@
 * [ChandlerAi](https://chandler.bet/)：第三方 AI 对话与写作助手，提供邮件起草等用法示例。付费套餐按月分配查询额度，见[积分说明](https://chandler.bet/FAQ/how-do-credits-work.html)。
 * [AIHuntList](https://aihuntlist.com/)：按分类、标签或使用场景查找 AI 工具，免费浏览，无需注册。网站公布了免费投稿与赞助条目的[编辑审核流程](https://aihuntlist.com/about)。
 * [AITrustList](https://aitrustlist.com/)：按任务或国家浏览 AI 工具，比较预估月访问量和流量增幅。无需注册即可免费查看榜单。网站也提供付费推广位。
-* [Collective AI Tools](https://collectiveai.tools/)：开源的 AI 工具与 MCP 服务器索引。用自然语言描述任务即可获得排名推荐（复杂任务返回分步工具组合），定价标签经社区审核核对，无付费排名。智能体可通过免费只读 [MCP 服务器](https://collectiveai.tools/mcp) 检索，无需注册。浏览与投稿免费；赞助位有明确标注，不影响排名。中文界面：https://collectiveai.tools/zh
+* [Collective AI Tools](https://collectiveai.tools/zh)：用自然语言描述任务，查找 AI 工具和 MCP 服务器。可比较工具的收费方式，也可让 AI 助手通过 [MCP](https://collectiveai.tools/mcp) 检索目录。社区审核者在收录时核对收费方式。可免费浏览。
 
 * [World Models Atlas](https://worldmodelsatlas.site/)：世界模型论文、项目与数据集的公开资料目录，附原始来源链接。可免费浏览，无需账号；复用前需核对各来源的版本、基准划分和许可。
 * [SkillHubs](https://skillhubs.cc/zh)：中英双语智能体技能目录，可按职业或任务免费浏览。支持按次付费下载，订阅 Pro 后可不限次数下载。
