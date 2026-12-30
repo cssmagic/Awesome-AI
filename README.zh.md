@@ -681,6 +681,7 @@
 * [RAMen](https://getramenai.com/)：登录后通过 MCP 接入 Claude、ChatGPT 等 AI 助手，让它们共享已保存的笔记。免费版可在云端保存 50 条笔记，同时连接两个应用。Pro 每月 1.99 美元，也可选择将记忆保存在本机。[本地连接器](https://github.com/MatthewLeibel/ramen-mcp) 采用 MIT 许可开源，托管服务闭源。
 	* [免费转换工具](https://getramenai.com/tools/)：粘贴 ChatGPT、Claude 或 Gemini 的回答，即可得到 Word、PDF、Excel、PowerPoint、日历或 Anki 文件。文件在浏览器里生成，不上传，也无需注册。
 * [Quock](https://www.quock.app/)：免费的第三方 Ollama Cloud 客户端，适用于 iPhone。用 ollama.com 账号登录后可聊天、添加图片和 PDF 附件或开启联网搜索。模型在云端运行，用量受账号套餐限制。聊天记录保存在手机上。[源码](https://github.com/matteocelani/quock)采用 MIT 许可。
+* [CleanPrint](https://github.com/963239327/cleanprint-ai-chat-to-pdf)：开源浏览器扩展，支持 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/) 和 [Edge](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag)，可将 ChatGPT、Claude、Gemini、DeepSeek 或 Perplexity 对话存成适合打印的 PDF 或 Markdown，长代码自动换行，并去掉深色背景。Firefox 版还可导出 Word。对话在浏览器本地处理。单个对话导出免费，不限次数。一次性购买 Pro（5.99 美元）后可将多个对话合并为一份 PDF，并使用更多排版主题。
 
 ### 教程
 
