@@ -263,7 +263,7 @@
 	* [AgentTraceLab](https://github.com/Maffiay/agent-tracelab)：在本地回放循环重试、工具调用格式错误等五种智能体故障，对比启用防护措施前后的运行结果。可离线查看调用链，也可导出到 Sentry 或 OpenTelemetry。采用 MIT 许可开源，需 Node.js 22 或更高版本，回放无需模型 API 密钥。
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org)：把 README 或功能需求交给编程智能体之前，可先用它检查文档。它按 12 项规则加权评分（满分 10 分），标出相关行并给出修改建议。免费，无需登录，不调用模型，也不保存原文。
 	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：在 Claude Code、Codex 或 Cursor 中比较大模型 API 价格和订阅方案，查看服务状态，排查常见错误。免费、只读，无需认证。可连接远程服务（`https://suzhe.ai/mcp`），也可在本地运行 `uvx suzhe-ai-pricing`。
-	* [PasteShield](https://github.com/963239327/pasteshield-secret-sanitizer)：内容发给 AI 之前，在本地把 API Key、Token、数据库连接串和内网 IP 换成占位符，收到回复后再还原成真实值。提供 [VS Code 扩展](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer)、[Chrome 扩展](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde)、命令行工具、MCP 服务器，以及 Claude Code、Cursor、Codex 等智能体的 Hook。按规则识别，格式特殊的密钥可能漏掉。核心免费，采用 MIT 许可，Pro 版 9 美元买断。
+	* [PasteShield](https://github.com/963239327/pasteshield-secret-sanitizer)：内容发给 AI 之前，在本地把 API Key、Token、数据库连接串和内网 IP 换成占位符，收到回复后再还原成真实值。提供 [VS Code 扩展](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer)、[Chrome 扩展](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde)、命令行工具、MCP 服务器，以及 Claude Code、Cursor、Codex 等智能体的 Hook。规则匹配可能漏掉特殊格式的密钥，发送前请检查脱敏后的内容。核心免费，采用 MIT 许可，Pro 版 9 美元买断。
 
 
 
