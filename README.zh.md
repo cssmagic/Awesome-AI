@@ -425,6 +425,8 @@
 
 ### 音频视频处理
 
+* [Bazarr+](https://github.com/LavX/bazarr)：采用 GPL-3.0 许可的自托管字幕管理工具，支持本地 Whisper 转录、OCR、基于上下文的字幕修复、翻译与同步。可与本地媒体文件或媒体服务器配合使用，无需依赖 Sonarr 或 Radarr。提供 amd64 和 arm64 Docker 镜像；可选的第三方 AI 服务可能按用量收费。
+
 * [vocal-separate](https://github.com/jianchang512/vocal-separate)：一个极简的人声和背景音乐分离工具，本地化网页操作，无需连接外网。已开源。
 * [pyVideoTrans](https://pyvideotrans.com/)：开源视频翻译软件，一键字幕生成 + 字幕翻译 + 创建配音 + 合成 = 带字幕和配音的新视频。
 * [声之帆 VoxSail](https://voxsail.com/zh/)：在线音视频本地化工作台，处理已有音视频，将语音转录、字幕翻译、AI 配音与在线审校放在同一流程中，可按项目类型导出视频、音频、文稿及 SRT/ASS 字幕。提供一次性体验积分，持续使用需付费订阅，可在订阅有效期内加购积分。
