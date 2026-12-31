@@ -425,6 +425,8 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### Audio and Video Processing
 
+* [VidTidy 净影](https://vidtidy.cn/tools/subtitle-remover) — online AI video cleanup for your own or authorized media: remove burned-in subtitles/watermarks, HD restoration, transcript extraction, AI subtitle replacement and 14 tools in total, plus an API (https://api.vidtidy.cn) and remote MCP server (https://mcp.vidtidy.cn/mcp). New accounts get 50 free credits; subtitle removal is 60 credits/minute (30-credit minimum), failed tasks refunded. Pricing: https://vidtidy.cn/pricing
+
 * [vocal-separate](https://github.com/jianchang512/vocal-separate) — a minimal open-source tool for separating vocals from background music. Use its local web interface offline.
 * [pyVideoTrans](https://pyvideotrans.com/) — open-source video translation software that generates and translates subtitles, creates a dub, and combines the tracks into a new subtitled and dubbed video in one workflow.
 * [VoxSail](https://voxsail.com/zh/) — localize existing audio or video in a web workspace that combines transcription, subtitle translation, AI dubbing, and human review. Depending on the project type, export video, audio, transcripts, or SRT/ASS subtitles. A one-time credit allowance is available. Continued use requires a subscription, and subscribers can buy extra credits.
@@ -495,6 +497,8 @@ This list is updated regularly.
 	* [ReMynd](https://remyndai.com/) — records screen activity and transcribes calls, storing the results locally by default. Search your history for free or let Claude and Codex query it via MCP. Supports Windows 11 and Apple Silicon Macs running macOS 15 or later.
 
 ### Platforms and Directories
+
+* [TokenFind AI算力站](https://tokenfind.cn/) — Chinese directory comparing AI API free quotas and prices across providers, with prices subject to each provider's official site; it does not sell top-ups or resell API access.
 
 * [Poe](https://poe.com/) — chat with models from different providers or customize a bot with prompts. Each bot consumes points at its own rate. Free users get points daily, and subscriptions raise the allowance. [How Poe points work](https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs/).
 * [Whizi](https://whizi.io/) — switch between GPT, Claude, Gemini, and other models in the same conversation, compare answers side by side, and import ChatGPT or Claude chat histories. Available on the web, iOS, and Android, with models and allowances varying by plan. Paid plans start at $15.99/month. A seven-day paid trial starts at $0.99.
