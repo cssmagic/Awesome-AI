@@ -307,7 +307,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
 * [Veida AI](https://veida.ai/) — generate images and edit photos online. Try the first image without an account. Sign in with Google for unlimited free use of Veida AI Image v1. [GPT Image 2](https://veida.ai/image/gpt-image-2) costs 50 credits per image on the credit plan. Also available via MCP.
 * [ImagineArt](https://imagine.art/) — generate images and videos, upscale images, and remove backgrounds. Developers can use the API. The [hosted MCP server](https://www.imagine.art/mcp) lets you generate content in Claude or ChatGPT using your ImagineArt account and credits, without an API key.
-* [Profilfoto KI](https://www.profilfoto-ki.de/) — a German-language service that turns one selfie into a studio-style portrait for job applications, LinkedIn, or Xing. The first test photo is free with a watermark. Unlocking a result without the watermark starts at €4.99, one-time with no subscription. Servers are in the EU.
+* [Profilfoto KI](https://www.profilfoto-ki.de/) — a German-language service that turns one selfie into a studio-style portrait for job applications, LinkedIn, or Xing. The first test photo is free with a watermark. Unlocking a result without the watermark starts at €4.99, one-time with no subscription. Servers are in Germany.
 
 ### AI Video Generation
 
@@ -427,8 +427,7 @@ A curated guide to using and building with AI, covering large language models (L
 ### Audio and Video Processing
 
 * [Bazarr+](https://github.com/LavX/bazarr) — a GPL-3.0 self-hosted subtitle manager that supports local Whisper transcription, OCR, context-aware subtitle repair, translation, and synchronization. It works with local media or media servers without requiring Sonarr or Radarr. Docker images are available for amd64 and arm64; optional external AI services may charge usage fees.
-* [VidTidy 净影](https://vidtidy.cn/tools/subtitle-remover) — online AI video cleanup for your own or authorized media: remove burned-in subtitles/watermarks, HD restoration, transcript extraction, AI subtitle replacement and 14 tools in total, plus an API (https://api.vidtidy.cn) and remote MCP server (https://mcp.vidtidy.cn/mcp). New accounts get 50 free credits; subtitle removal is 60 credits/minute (30-credit minimum), failed tasks refunded. Pricing: https://vidtidy.cn/pricing
-
+* [VidTidy](https://vidtidy.cn/tools/subtitle-remover) — upload videos you own or have permission to edit to remove hardcoded subtitles, restore detail, or replace captions. [Subtitle removal](https://vidtidy.cn/pricing) costs 60 credits per minute with a 30-credit minimum. New accounts get 50 credits. Failed jobs are refunded.
 * [vocal-separate](https://github.com/jianchang512/vocal-separate) — a minimal open-source tool for separating vocals from background music. Use its local web interface offline.
 * [pyVideoTrans](https://pyvideotrans.com/) — open-source video translation software that generates and translates subtitles, creates a dub, and combines the tracks into a new subtitled and dubbed video in one workflow.
 * [VoxSail](https://voxsail.com/zh/) — localize existing audio or video in a web workspace that combines transcription, subtitle translation, AI dubbing, and human review. Depending on the project type, export video, audio, transcripts, or SRT/ASS subtitles. A one-time credit allowance is available. Continued use requires a subscription, and subscribers can buy extra credits.
@@ -500,8 +499,7 @@ This list is updated regularly.
 
 ### Platforms and Directories
 
-* [TokenFind AI算力站](https://tokenfind.cn/) — Chinese directory comparing AI API free quotas and prices across providers, with prices subject to each provider's official site; it does not sell top-ups or resell API access.
-
+* [TokenFind](https://tokenfind.cn/) — a Chinese directory of free AI API quotas, with links to providers and step-by-step instructions for claiming credits. Check each provider’s site for current pricing.
 * [Poe](https://poe.com/) — chat with models from different providers or customize a bot with prompts. Each bot consumes points at its own rate. Free users get points daily, and subscriptions raise the allowance. [How Poe points work](https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs/).
 * [Whizi](https://whizi.io/) — switch between GPT, Claude, Gemini, and other models in the same conversation, compare answers side by side, and import ChatGPT or Claude chat histories. Available on the web, iOS, and Android, with models and allowances varying by plan. Paid plans start at $15.99/month. A seven-day paid trial starts at $0.99.
 * [FlowGPT](https://flowgpt.com/) — discover and publish community-built AI apps. Browse prompts, character chats, games, image generators, and coding tools by use case.
@@ -597,7 +595,7 @@ This list is updated regularly.
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/) — read and copy existing YouTube captions for free without signing in. With a free account, download plain text (TXT) or timestamped subtitles (SRT or VTT). AI summaries and answers cost 1 credit each. Transcribing videos without captions costs 3 credits per minute. The $5 monthly plan includes 1,000 credits. The website, Chrome extension, REST API, and MCP server share a [credit balance](https://getyoutubetranscript.com/pricing).
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts) — an unofficial tool for fetching timestamped captions from YouTube videos and Shorts in bulk via REST or Apify’s MCP server. Returns JSON for analysis by language models. Requires an Apify account and charges per successful video.
 * [TranscriptFetch](https://transcriptfetch.com/) — get timestamped transcripts of YouTube, TikTok and Instagram videos via the API or hosted MCP server. New accounts get 50 free credits once. Fetching existing captions costs 1 credit per video. For videos without captions, AI transcription runs by default and costs 1 credit per 5 minutes of audio, rounded up. Failed requests are free.
-* [Retenu](https://retenu.app/en/) — an iPhone app that turns the Instagram, TikTok and Facebook videos you share to it into structured notes: ingredients and steps for a recipe, places for a trip, tools and prompts for a video about AI. It uses the speech and the text on screen, and writes the note in the language you choose. Free to download with 5 free credits, one per video of up to 90 seconds. Paid plans start at $2.99/month. The $4.99 plan adds a read-only [MCP server](https://retenu.app/en/claude-instagram-mcp) to search your notes from Claude or ChatGPT.
+* [Retenu](https://retenu.app/en/) — an iPhone app that turns the Instagram, TikTok and Facebook videos you share to it into structured notes: ingredients and steps for a recipe, places for a trip, tools and prompts for a video about AI. It uses the speech and the text on screen, and writes the note in the language you choose. Free to download with 5 free credits, one per video of up to 90 seconds. Paid plans start at $2.99/month. The $4.99/month Pro plan adds a read-only [MCP server](https://retenu.app/en/claude-instagram-mcp) to search your notes from Claude or ChatGPT.
 * [Lansy Notetaker](https://lansy.ai/desk) — record calls on macOS or Windows without a bot joining. Review decisions, task owners and deadlines, or ask Claude or ChatGPT for timestamped quotes. Get 50 meetings free and earn up to 50 more by completing in-app tasks.
 * [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr) — a third-party Apify tool that extracts text from images, screenshots and scanned PDFs using Google Lens. It returns bounding boxes for words, lines and paragraphs and can translate the text. Use the REST API or Apify’s MCP server with an Apify account. Billed per image processed.
 * [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown) — convert public web pages, PDFs, Word documents, PowerPoint slides and Excel spreadsheets to Markdown. Submit up to 1,000 URLs per run via the REST API or Apify’s MCP server. Requires an Apify account and bills per converted page. Skips pages behind logins, paywalls or bot checks.
@@ -650,6 +648,7 @@ This list is updated regularly.
 * [AskSERP](https://askserp.com/) — connect an AI assistant to your Google Search Console, Google Analytics 4, and Bing Webmaster Tools data through a hosted [MCP server](https://askserp.com/docs). With your permission, it can submit sitemaps and send URLs to Bing and IndexNow. Sign in with Google for 15 free lookups without a card. Lifetime access is currently discounted to $59.
 * [ZHITONG Content Distributor](https://app.xingyuzhitong.com/) — draft, schedule, and publish social posts from a dashboard or connect an AI assistant via [MCP](https://app.xingyuzhitong.com/developers) with OAuth. The [free plan](https://app.xingyuzhitong.com/pricing) lets you choose two of seven platforms and connect one account per platform. It allows two posts per day and ten publishing targets per month. Posting to both platforms uses two targets. Pro starts at $7/month and includes X.
 * [AskPull](https://askpull.app/en) — collect answers from Doubao, DeepSeek, Qwen, ChatGPT, Gemini, Perplexity and other AI platforms, with sources and search queries, to check whether they mention a brand or cite a site. Use the web console, REST API, or hosted [MCP server](https://askpull.app/en/mcp). [Rates](https://askpull.app/en/pricing) vary by platform and start at $0.0016 per valid answer for Google AI Overviews. Failed captures and refusals are free. New accounts get $0.20 in trial credit.
+* [WareRushAI](https://warerushai.com) — manage inventory and orders across online stores, edit product photos with AI, and translate listings. Connect ChatGPT or Claude via MCP. A 14-day trial is available without a card.
 
 ### Model Inference Platforms
 
@@ -707,7 +706,6 @@ This list is updated regularly.
 
 
 ---
-* [WareRushAI](https://warerushai.com) — European AI multichannel e-commerce platform with built-in AI Photo Studio, 18-language catalog localization, dynamic Buy-Box repricing, 60+ EU couriers, and an Official OAuth 2.1 Remote MCP server.
 
 ## License
 

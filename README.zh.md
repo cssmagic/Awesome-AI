@@ -307,7 +307,7 @@
 * [Klarviz](https://klarviz.app/)：上传房间、厨房或花园的照片，生成改造前后对比图。可用文字调整材料和风格。[测试版](https://klarviz.app/register)注册后每月可免费生成 3 次。
 * [Veida AI](https://veida.ai/)：在线生成图片和编辑照片，首张图无需注册。用 Google 账号登录后可免费不限次使用 Veida AI Image v1。按积分计费时，[GPT Image 2](https://veida.ai/image/gpt-image-2) 每张图消耗 50 积分。也支持通过 MCP 接入。
 * [ImagineArt](https://imagine.art/)：生成图像和视频，也可放大图片、去除背景。开发者可通过 API 接入。使用[托管的 MCP 服务](https://www.imagine.art/mcp)时，登录 ImagineArt 账号即可在 Claude 或 ChatGPT 中生成内容，消耗账号积分，无需 API 密钥。
-* [Profilfoto KI](https://www.profilfoto-ki.de/)：德语的 AI 肖像服务，用一张自拍生成适用于求职、LinkedIn 或 Xing 的影棚风格照片。第一张测试照免费（带水印），去水印解锁 4.99 欧元起，一次性付费，无订阅。服务器位于欧盟。
+* [Profilfoto KI](https://www.profilfoto-ki.de/)：德语的 AI 肖像服务，用一张自拍生成适用于求职、LinkedIn 或 Xing 的影棚风格照片。第一张测试照免费（带水印），去水印解锁 4.99 欧元起，一次性付费，无订阅。服务器位于德国。
 
 ### AI 视频生成
 
@@ -427,7 +427,7 @@
 ### 音频视频处理
 
 * [Bazarr+](https://github.com/LavX/bazarr)：采用 GPL-3.0 许可的自托管字幕管理工具，支持本地 Whisper 转录、OCR、基于上下文的字幕修复、翻译与同步。可与本地媒体文件或媒体服务器配合使用，无需依赖 Sonarr 或 Radarr。提供 amd64 和 arm64 Docker 镜像；可选的第三方 AI 服务可能按用量收费。
-
+* [净影 VidTidy](https://vidtidy.cn/tools/subtitle-remover)：上传自有或获授权的视频，可消除内嵌字幕、修复画质或替换字幕。[去字幕](https://vidtidy.cn/pricing)每分钟消耗 60 积分，最低 30 积分。注册送 50 积分，处理失败自动退还积分。
 * [vocal-separate](https://github.com/jianchang512/vocal-separate)：一个极简的人声和背景音乐分离工具，本地化网页操作，无需连接外网。已开源。
 * [pyVideoTrans](https://pyvideotrans.com/)：开源视频翻译软件，一键字幕生成 + 字幕翻译 + 创建配音 + 合成 = 带字幕和配音的新视频。
 * [声之帆 VoxSail](https://voxsail.com/zh/)：在线音视频本地化工作台，处理已有音视频，将语音转录、字幕翻译、AI 配音与在线审校放在同一流程中，可按项目类型导出视频、音频、文稿及 SRT/ASS 字幕。提供一次性体验积分，持续使用需付费订阅，可在订阅有效期内加购积分。
@@ -499,6 +499,7 @@
 
 ### 综合平台
 
+* [TokenFind AI 算力站](https://tokenfind.cn/)：汇总各家大模型 API 的免费额度、领取入口和申请步骤。最新价格以各平台官网为准。
 * [Poe](https://poe.com/)：多模型聊天平台，可使用不同厂商的模型，也可通过提示词定制机器人。每个机器人按各自费率消耗积分，免费用户每天获得积分，订阅可增加额度。见[官方积分说明](https://help.poe.com/hc/en-us/articles/19944206309524-Poe-FAQs/)。
 * [Whizi](https://whizi.io/)：多模型 AI 聊天应用，可在同一对话中切换 GPT、Claude、Gemini 等模型，并排比较回答，并导入 ChatGPT 或 Claude 的历史对话。支持网页、iOS 和 Android，可用模型与用量依套餐而定。付费套餐月付 $15.99 起，另有 7 天付费体验，$0.99 起。
 * [FlowGPT](https://flowgpt.com/)：发现和发布社区创作的 AI 应用，可按用途浏览提示词、角色聊天、游戏、图像生成和编程工具。
@@ -594,7 +595,7 @@
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接即可免费查看和复制已有字幕，无需登录。注册免费账号后可下载纯文本（TXT）或带时间戳的字幕（SRT、VTT）。AI 总结和问答每次消耗 1 积分，无字幕视频按每分钟 3 积分转写。月付 5 美元含 1,000 积分。网页版、Chrome 扩展、REST API 和 MCP 服务器共用[积分](https://getyoutubetranscript.com/pricing)。
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可通过 REST API 或 Apify 的 MCP 服务批量获取 YouTube 视频和 Shorts 的带时间戳字幕，返回 JSON 数据供大模型分析。需要 Apify 账号，按成功获取字幕的视频数量计费。
 * [TranscriptFetch](https://transcriptfetch.com/)：通过 API 或托管的 MCP 服务获取 YouTube、TikTok 和 Instagram 视频的带时间戳逐字稿。新账号一次性获赠 50 积分。提取已有字幕每条视频消耗 1 积分。无字幕时默认用 AI 转写音频，每 5 分钟消耗 1 积分，不足 5 分钟按 5 分钟计。请求失败不扣积分。
-* [Retenu](https://retenu.app/zh-hans/)：iPhone 应用，可将分享给它的 Instagram、TikTok 和 Facebook 视频整理成结构化笔记，例如菜谱的食材和步骤、旅行地点、AI 视频中的工具和提示词。同时识别语音和画面文字，并以你选择的语言生成笔记。免费下载，含 5 个免费积分，每个积分对应一段 90 秒以内的视频。付费套餐每月 2.99 美元起；4.99 美元套餐另含只读 MCP 服务器，可在 Claude 或 ChatGPT 中搜索笔记。
+* [Retenu](https://retenu.app/zh-hans/)：iPhone 应用，可将分享给它的 Instagram、TikTok 和 Facebook 视频整理成结构化笔记，例如菜谱的食材和步骤、旅行地点、AI 视频中的工具和提示词。同时识别语音和画面文字，并以你选择的语言生成笔记。免费下载，含 5 个免费积分，每个积分对应一段 90 秒以内的视频。付费套餐每月 2.99 美元起。每月 4.99 美元的 Pro 套餐另含只读 MCP 服务器，可在 Claude 或 ChatGPT 中搜索笔记。
 * [Lansy Notetaker](https://lansy.ai/desk)：在 macOS 或 Windows 上录制通话，无需机器人入会。自动整理决策、任务负责人和截止时间，也可通过 Claude 或 ChatGPT 查询带时间戳的原话。初始免费额度为 50 场，完成应用内任务最多再获 50 场。
 * [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr)：第三方开发的 Apify 工具，借助 Google Lens 提取图片、截图和扫描版 PDF 中的文字，返回字词、行和段落的边界框，也可翻译文字。需用 Apify 账号通过 REST API 或 Apify 的 MCP 服务调用，按处理的图片数量计费。
 * [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown)：将公开网页、PDF、Word 文档、PowerPoint 演示文稿和 Excel 表格转为 Markdown。通过 REST API 或 Apify 的 MCP 服务每次最多提交 1,000 个链接。需注册 Apify 账号，按成功转换的页面数量计费。跳过需要登录、付费或人机验证的页面。
@@ -647,6 +648,7 @@
 * [AskSERP](https://askserp.com/)：通过托管的 [MCP 服务](https://askserp.com/docs)让 AI 助手查询你的 Google Search Console、Google Analytics 4 和 Bing 站长工具数据。经你授权后，还可提交站点地图、向 Bing 和 IndexNow 推送网址。用 Google 账号登录后可免费查询 15 次，无需绑卡。终身使用权目前优惠价为 59 美元。
 * [ZHITONG Content Distributor](https://app.xingyuzhitong.com/)：通过网页后台起草、定时和发布社交媒体帖子，也可通过 OAuth 授权 AI 助手接入 [MCP 服务](https://app.xingyuzhitong.com/developers)。[免费版](https://app.xingyuzhitong.com/pricing)可从 7 个平台中选 2 个，每个平台连接 1 个账号。每天最多发 2 条，每月有 10 次发布额度，同一条帖子发到两个平台计 2 次。Pro 版每月 7 美元起，支持在 X 上发帖。
 * [AskPull](https://askpull.app/)：采集豆包、DeepSeek、千问、ChatGPT、Gemini、Perplexity 等 AI 平台的回答、来源和检索词，查看品牌是否被提及、网站是否被引用。可通过网页控制台、REST API 或托管的 [MCP 服务](https://askpull.app/mcp)使用。[费率](https://askpull.app/pricing)因平台而异，最低为 Google AI Overviews 每条有效回答 0.0016 美元。采集失败或模型拒答不收费。新账号获赠 0.20 美元试用额度。
+* [WareRushAI](https://warerushai.com)：集中管理多家网店的库存和订单，用 AI 编辑商品照片、翻译商品介绍。可通过 MCP 接入 ChatGPT 或 Claude。免费试用 14 天，无需绑卡。
 
 ### 模型推理平台
 
