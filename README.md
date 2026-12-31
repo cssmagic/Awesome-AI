@@ -307,6 +307,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Klarviz](https://klarviz.app/) — upload a photo of a room, kitchen, or garden to preview renovations. Adjust materials and styles with text prompts. The [beta](https://klarviz.app/register) offers 3 free visualizations per month after sign-up.
 * [Veida AI](https://veida.ai/) — generate images and edit photos online. Try the first image without an account. Sign in with Google for unlimited free use of Veida AI Image v1. [GPT Image 2](https://veida.ai/image/gpt-image-2) costs 50 credits per image on the credit plan. Also available via MCP.
 * [ImagineArt](https://imagine.art/) — generate images and videos, upscale images, and remove backgrounds. Developers can use the API. The [hosted MCP server](https://www.imagine.art/mcp) lets you generate content in Claude or ChatGPT using your ImagineArt account and credits, without an API key.
+* [Profilfoto KI](https://www.profilfoto-ki.de/) — a German-language service that turns one selfie into a studio-style portrait for job applications, LinkedIn, or Xing. The first test photo is free with a watermark. Unlocking a result without the watermark starts at €4.99, one-time with no subscription. Servers are in the EU.
 
 ### AI Video Generation
 
