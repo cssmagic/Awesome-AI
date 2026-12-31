@@ -497,7 +497,7 @@
 	* [Skydive](https://openai.com/index/meet-skydive/)：在 ChatGPT 桌面应用中用语音或文字提问，让它指出屏幕上的按钮，或授权它直接操作。支持 Windows 和 macOS 26 及以上版本，详见[套餐与地区限制](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)。
 	* [Kalino](https://github.com/anycua/kalino)：开源桌面语音助手，可代你点击、输入文字和打开文件，执行中可随时补充指令。支持搭载 Apple 芯片且运行 macOS 15 或更高版本的 Mac，以及使用 X11 的 Linux。可使用 ChatGPT 订阅、API 密钥或自建模型服务。
 	* [ReMynd](https://remyndai.com/)：记录屏幕内容并转写通话，默认保存在本机。可免费搜索记录，也可通过 MCP 让 Claude、Codex 等助手查询。支持 Windows 11 和运行 macOS 15 或更高版本的 Apple Silicon Mac。
-	* [remio](https://www.remio.ai/zh)：面向知识工作的桌面 AI 智能体，支持 Windows 和 Apple 芯片 Mac。可结合文件、会议、邮件和网页做研究，并生成可编辑的 Word 文档、Excel 表格和 PowerPoint 演示文稿。
+	* [remio](https://www.remio.ai/zh)：面向知识工作的桌面 AI 智能体，支持 Windows 10 及以上版本（x64）和配备 Apple 芯片的 Mac。可结合文件、会议、邮件和网页做研究，并生成可编辑的 Word 文档、Excel 表格和 PowerPoint 演示文稿。[免费版](https://www.remio.ai/pricing)支持基础对话和搜索，每月提供 500 个 AI 积分。
 
 ### 综合平台
 

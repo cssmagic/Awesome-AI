@@ -497,7 +497,7 @@ This list is updated regularly.
 	* [Skydive](https://openai.com/index/meet-skydive/) — ask by voice or text in the ChatGPT desktop app. Skydive can point out a control on your screen or use it for you with your permission. Available on Windows and macOS 26 or later, subject to [plan and regional restrictions](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows).
 	* [Kalino](https://github.com/anycua/kalino) — an open-source voice assistant that clicks, types and opens files on your computer. You can refine instructions mid-task. Requires macOS 15 or later on Apple silicon, or Linux with X11. Use a ChatGPT subscription, an API key or your own model server.
 	* [ReMynd](https://remyndai.com/) — records screen activity and transcribes calls, storing the results locally by default. Search your history for free or let Claude and Codex query it via MCP. Supports Windows 11 and Apple Silicon Macs running macOS 15 or later.
-	* [remio](https://www.remio.ai/) — a desktop AI agent for Windows and Apple silicon Macs. It searches files, meetings, emails, and web sources and creates editable Word documents, Excel workbooks, and PowerPoint decks.
+	* [remio](https://www.remio.ai/) — a desktop AI agent for Windows 10 or later (x64) and Macs with Apple silicon. It searches files, meetings, emails, and web sources and creates editable Word documents, Excel workbooks, and PowerPoint decks. The [free plan](https://www.remio.ai/pricing) includes basic chat and search with 500 AI credits per month.
 
 ### Platforms and Directories
 
