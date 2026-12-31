@@ -682,7 +682,7 @@
 * [The Face Report](https://thefacereport.com/tools/face-shape)：免费检测脸型和面部比例，无需注册，照片仅在浏览器本地处理。完整造型报告需一次性付费。另提供只读 [MCP 服务](https://thefacereport.com/plugin)和按 CC BY 4.0 授权的[面部测量统计数据](https://github.com/TaroSchenker/facial-measurement-norms)。
 * [TheFaceRatio](https://thefaceratio.com/)：在浏览器中免费分析人像照片，通过 478 个面部关键点测量五官比例，还可分析适合你的季节色彩。本地分析无需上传照片，可另选云端 AI 渲染。
 * [FaceIndexLab](https://faceindexlab.com/tools/face-shape/)：在浏览器本地用 MediaPipe 识别 478 个面部关键点，据此判断脸型。免费，无需登录，照片不会上传。网站另提供发型搭配和四季色彩分析工具。
-* [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。 
+* [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。
 * [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)：Microsoft Edge 扩展，可将单个 ChatGPT、Claude 或 Gemini 对话导出为 Markdown、Word 或适合打印的 HTML/PDF。据作者介绍，导出在浏览器本地完成，每天免费 3 次，一次性购买 Pro 后不限次数。
 * [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/)：通过免费只读的 [MCP 服务](https://payment-monitor.zerolog.ch/api-docs)查询支付网络状态。每 5 分钟检查一次官方信息，[分别报告清算状态和网站可用性](https://payment-monitor.zerolog.ch/methodology)。无需 API 密钥，每个 IP 地址每分钟最多请求 180 次。
 * [Fair Value Calculator](https://www.fairvalue-calculator.com/)：通过 [MCP](https://www.fairvalue-calculator.com/integrations) 接入 Claude 或 ChatGPT，查询股票的公允价值估算和质量评分，比较和筛选股票。免费账号每天可查看 3 份完整评估，最多可添加 10 只自选股。Pro 账号每天可查看 50 份完整评估。
@@ -690,7 +690,7 @@
 	* [免费转换工具](https://getramenai.com/tools/)：粘贴 ChatGPT、Claude 或 Gemini 的回答，即可得到 Word、PDF、Excel、PowerPoint、日历或 Anki 文件。文件在浏览器里生成，不上传，也无需注册。
 * [Quock](https://www.quock.app/)：免费的第三方 Ollama Cloud 客户端，适用于 iPhone。用 ollama.com 账号登录后可聊天、添加图片和 PDF 附件或开启联网搜索。模型在云端运行，用量受账号套餐限制。聊天记录保存在手机上。[源码](https://github.com/matteocelani/quock)采用 MIT 许可。
 * [CleanPrint](https://github.com/963239327/cleanprint-ai-chat-to-pdf)：采用 MIT 许可的开源浏览器扩展，支持 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/) 和 [Edge](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag)，可将 ChatGPT、Claude、Gemini、DeepSeek 或 Perplexity 对话存成适合打印的 PDF 或 Markdown，长代码自动换行，并去掉深色背景。从 1.1.8 版起还可导出 Word 文档（.docx）。对话在浏览器本地处理。单个对话导出免费，不限次数。一次性购买 Pro（5.99 美元）后可将多个对话合并为一份 PDF，并使用更多排版主题。
-* [NuboTrip](https://nubotrip.com)：免费的免鉴权旅行实用工具集与[只读 MCP 服务](https://nubotrip.com/mcp)（[JSON API](https://nubotrip.com/api/public/travel-dossier.json)、[源码仓库](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)），涵盖 11 本护照 × 14 个目的地的双边签证与官方电子入境卡入口、运营商漫游与 5G eSIM 对比以及 EU261/UK261 航班延误赔偿规则。
+* [NuboTrip](https://nubotrip.com)：通过免费的[只读 MCP 服务](https://nubotrip.com/mcp)查询签证信息和官方电子入境卡入口、比较国际漫游与 eSIM 费用，或了解航班延误赔偿规则。无需 API 密钥。[源码](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)。
 
 ### 教程
 
