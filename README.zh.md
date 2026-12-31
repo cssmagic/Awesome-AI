@@ -594,6 +594,7 @@
 * [GetYouTubeTranscript](https://getyoutubetranscript.com/)：粘贴 YouTube 链接即可免费查看和复制已有字幕，无需登录。注册免费账号后可下载纯文本（TXT）或带时间戳的字幕（SRT、VTT）。AI 总结和问答每次消耗 1 积分，无字幕视频按每分钟 3 积分转写。月付 5 美元含 1,000 积分。网页版、Chrome 扩展、REST API 和 MCP 服务器共用[积分](https://getyoutubetranscript.com/pricing)。
 * [YouTube Transcripts API](https://apify.com/johnvc/YoutubeTranscripts)：非官方工具，可通过 REST API 或 Apify 的 MCP 服务批量获取 YouTube 视频和 Shorts 的带时间戳字幕，返回 JSON 数据供大模型分析。需要 Apify 账号，按成功获取字幕的视频数量计费。
 * [TranscriptFetch](https://transcriptfetch.com/)：通过 API 或托管的 MCP 服务获取 YouTube、TikTok 和 Instagram 视频的带时间戳逐字稿。新账号一次性获赠 50 积分。提取已有字幕每条视频消耗 1 积分。无字幕时默认用 AI 转写音频，每 5 分钟消耗 1 积分，不足 5 分钟按 5 分钟计。请求失败不扣积分。
+* [Retenu](https://retenu.app/zh-hans/)：iPhone 应用，可将分享给它的 Instagram、TikTok 和 Facebook 视频整理成结构化笔记，例如菜谱的食材和步骤、旅行地点、AI 视频中的工具和提示词。同时识别语音和画面文字，并以你选择的语言生成笔记。免费下载，含 5 个免费积分，每个积分对应一段 90 秒以内的视频。付费套餐每月 2.99 美元起；4.99 美元套餐另含只读 MCP 服务器，可在 Claude 或 ChatGPT 中搜索笔记。
 * [Lansy Notetaker](https://lansy.ai/desk)：在 macOS 或 Windows 上录制通话，无需机器人入会。自动整理决策、任务负责人和截止时间，也可通过 Claude 或 ChatGPT 查询带时间戳的原话。初始免费额度为 50 场，完成应用内任务最多再获 50 场。
 * [Google Lens OCR](https://apify.com/getascraper/google-lens-ocr)：第三方开发的 Apify 工具，借助 Google Lens 提取图片、截图和扫描版 PDF 中的文字，返回字词、行和段落的边界框，也可翻译文字。需用 Apify 账号通过 REST API 或 Apify 的 MCP 服务调用，按处理的图片数量计费。
 * [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown)：将公开网页、PDF、Word 文档、PowerPoint 演示文稿和 Excel 表格转为 Markdown。通过 REST API 或 Apify 的 MCP 服务每次最多提交 1,000 个链接。需注册 Apify 账号，按成功转换的页面数量计费。跳过需要登录、付费或人机验证的页面。
