@@ -704,6 +704,7 @@ This list is updated regularly.
 
 
 ---
+* [WareRushAI](https://warerushai.com) — European AI multichannel e-commerce platform with built-in AI Photo Studio, 18-language catalog localization, dynamic Buy-Box repricing, 60+ EU couriers, and an Official OAuth 2.1 Remote MCP server.
 
 ## License
 
