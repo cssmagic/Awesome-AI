@@ -438,7 +438,7 @@
 * [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
 * [echo99](https://www.echo99.app/)：免费的 Mac 通话录音工具，支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 15 或更高版本。可分轨录制麦克风和系统声音，首次下载模型后即可离线转写通话并生成摘要，无需注册。
 * [Cue by Sophon](https://heycue.io/zh)：在 macOS 和 Windows 上语音输入、实时转写通话并生成会议纪要，无需机器人入会。历史记录保存在本地，转写时可能[上传音频](https://heycue.io/security)。[免费版](https://heycue.io/pricing)每天提供 200 AI 积分。
-* [Dicta](https://actnow.dev/dicta)：Mac 会议录音与转写工具，没有机器人加入会议，用本地模型转写、区分说话人并生成摘要，也可转写音视频文件和链接。推荐模型约占 8 GB。需配备 Apple 芯片并运行 macOS 15 或更高版本。下载需登录免费账号，可免费试用 15 天。目前的买断优惠价为 5.99 美元，可用于两台 Mac。
+* [Dicta](https://actnow.dev/dicta)：Mac 会议录音与转写工具，没有机器人加入会议，用本地模型转写、区分说话人并生成摘要，也可转写音视频文件和链接。推荐模型约占 8 GB。需配备 Apple 芯片并运行 macOS 15 或更高版本。下载需登录免费账号，可免费试用 15 天。买断价为 8.99 美元，可用于两台 Mac。
 * [OpenAI 语音转写 API](https://developers.openai.com/api/docs/guides/transcription)：上传已有录音转写可用 `gpt-transcribe`；给麦克风或直播流生成实时字幕可用 `gpt-live-transcribe`。由 OpenAI 托管，按用量计费。
 * [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/)：在浏览器中用 Whisper 为 MP4、MOV、WebM 视频生成 SRT 或 VTT 字幕，可调整每条字幕的时间后下载。视频不上传，模型首次使用时下载一次。免费、无需注册，网站有广告。
 * [VideoTranslator.org](https://videotranslator.org/)：支持 31 种语言的视频字幕翻译与配音工具，单个视频最长 2 小时、最大 2 GB。可对照编辑双语字幕，导出 SRT、VTT、TXT，或生成带字幕或配音的 MP4。长视频可免费预览前 2 分钟。[字幕文件翻译器](https://videotranslator.org/tools/srt-translator)免登录每个文件限 50 条字幕，免费账号限 500 条。另售[积分包和月度套餐](https://videotranslator.org/plans)。
@@ -554,7 +554,7 @@
 * [Offline GIF Editor](https://offlinegifeditor.com/)：免费在浏览器中裁剪、压缩 GIF 动图，无需注册或上传文件。可选用 AI 人像抠图，首次使用时下载 U²-Net 模型，在本地运行。支持导出 MP4、WebP 和 APNG。
 * [PixGT](https://www.pixgt.cn)：上传商品照片，生成场景图和展示短视频。支持服装试穿、配饰试戴、更换模特和调整姿势。注册后可免费试用。
 * [cv.cm 深度图生成器](https://cv.cm/zh-cn/depth-map/)：在浏览器中用 Depth Anything V2 Small 从照片生成深度图，可下载与原图同尺寸的灰度或彩色 PNG，用于 ControlNet、Blender 置换贴图或 3D 照片效果。模型约 25–100 MB，只需下载一次，照片不上传。免费，无需注册。深度为相对值，不是实际米数。
-* [Refto](https://refto.one/)：在 Mac 上管理图片、视频、PDF 和网页，使用本地模型按文字或相似图片搜索素材。AI 助手可通过本地 MCP 服务访问素材库。需配备 Apple 芯片并运行 macOS 15 或更高版本。下载需登录免费账号，每台 Mac 可试用 15 天。两台 Mac 的买断价为 12.99 美元。
+* [Refto](https://refto.one/)：在 Mac 和 Windows 上管理图片、视频、PDF 和网页，使用本地模型按文字或相似图片搜索素材。AI 助手可通过本地 MCP 服务访问素材库。需要配备 Apple 芯片、运行 macOS 15 或更高版本的 Mac，或 64 位 Windows 10/11 电脑。下载需登录免费账号，每台电脑可试用 15 天。买断价为 18.99 美元，可用于两台电脑，Mac 和 Windows 可任意搭配。
 * AI 抠图工具：[四款免费的 AI 抠图工具，最后一个不敢相信！](https://www.cssmagic.net/blog/wx/56)
 
 ### 写作 / PPT 幻灯片
