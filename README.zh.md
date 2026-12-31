@@ -703,6 +703,7 @@
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源的英文网页动画手册（MIT 许可），无需注册。收录 176 种动画技巧，每种都有在线演示和可交给 AI 编程助手的提示词，多数演示可调节参数。
 * [Words for AI prompts](https://stillcuriouscat.com/words/)：英文图解词典，收录 200 多个设计、编程、写作等领域的术语，每条附通俗解释和可复制的提示词。例如，用 “accent color”（强调色）指定只在注册按钮上使用橙色。无需注册。
 * [Vibe Games: All You Need](https://wiki.lumiogames.cn/docs/index.html)：免费介绍如何在 Steam、App Store、Google Play、微信小游戏等平台发行游戏。可用配套提示词和 [MIT 许可的技能包](https://github.com/LumioGames/vibe-game-publishing)让编程智能体帮你比较发行平台。提供简中、英、日、韩四种语言，无需注册。
+* [AI Understanding](https://aiunderstanding.org/learn)：免费的美国 501(c)(3) 非营利 AI 教育平台，提供 3,000+ 篇通俗 AI 指南、经一手信源核实的每日 AI 新闻、交互式实验、测验、免费 AI 导师 NOVA、可核验免费证书，以及按 CC BY 4.0 授权的开放数据集（[AI News Observatory](https://aiunderstanding.org/research/ai-news-observatory)）。阅读无需注册。
 
 （持续更新中……）
 
