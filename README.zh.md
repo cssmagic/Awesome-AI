@@ -656,6 +656,7 @@
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/)：兼容 OpenAI 接口的模型推理服务，提供 Qwen4 35B 和 Hemmingway 写作模型。Qwen4 35B 支持 1M token 上下文，每百万 token 的输入、缓存输入、输出费用分别为 0.30、0.06、1 美元。写作模型支持 256K 上下文，按[各自费率](https://cloud.hemmingway.io/models/pricing.json)计费。登录后可免费试用 3 次对话提问。
+* [Teapot Router](https://teapotrouter.com/)：面向 Claude Code、Codex 等客户端的第三方 API 服务，只提供 Anthropic Claude 与 OpenAI GPT 两条模型线路，同一 base URL 和同一把 Key 同时兼容 Anthropic Messages 与 OpenAI 协议。预充值、按量计费，最低 $3 起充，余额不过期，每笔请求都有扣费记录。[茶壶画室](https://teapotrouter.com/zh/teapot-studio)定时给 GPT 出同一道绘画题并保存作品，方便在充值前对比模型不同时段的输出；[品牌短片](https://teapotrouter.com/zh/418/film)介绍了名字的由来，即 HTTP 状态码 418「我是一只茶壶」。
 
 ### 其他工具 / 开源项目
 

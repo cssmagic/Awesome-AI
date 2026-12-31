@@ -656,6 +656,7 @@ This list is updated regularly.
 
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/) — an OpenAI-compatible inference API for Qwen4 35B and specialized Hemmingway writing models. Qwen4 35B supports a 1M-token context and costs $0.30 per million input tokens, $0.06 for cached input, and $1 for output. The writing models support a 256K context and have [separate rates](https://cloud.hemmingway.io/models/pricing.json). Sign in for three free chat prompts.
+* [Teapot Router](https://teapotrouter.com/) — a hosted API that serves only Anthropic Claude and OpenAI GPT models behind one base URL and one key, with both the Anthropic Messages and OpenAI protocols, for Claude Code, Codex and other compatible clients. Usage is prepaid and pay as you go, with a $3 minimum top-up, a balance that does not expire, and a billing record for each request. [Teapot Studio](https://teapotrouter.com/en/teapot-studio) publishes GPT’s drawings for the same prompt on a schedule so you can compare outputs over time, and a [four-minute film](https://teapotrouter.com/en/418/film) explains the name, which comes from HTTP status code 418, "I’m a teapot".
 
 ### Other Tools and Open-Source Projects
 
