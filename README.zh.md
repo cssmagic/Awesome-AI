@@ -308,6 +308,7 @@
 * [Veida AI](https://veida.ai/)：在线生成图片和编辑照片，首张图无需注册。用 Google 账号登录后可免费不限次使用 Veida AI Image v1。按积分计费时，[GPT Image 2](https://veida.ai/image/gpt-image-2) 每张图消耗 50 积分。也支持通过 MCP 接入。
 * [ImagineArt](https://imagine.art/)：生成图像和视频，也可放大图片、去除背景。开发者可通过 API 接入。使用[托管的 MCP 服务](https://www.imagine.art/mcp)时，登录 ImagineArt 账号即可在 Claude 或 ChatGPT 中生成内容，消耗账号积分，无需 API 密钥。
 * [Profilfoto KI](https://www.profilfoto-ki.de/)：德语的 AI 肖像服务，用一张自拍生成适用于求职、LinkedIn 或 Xing 的影棚风格照片。第一张测试照免费（带水印），去水印解锁 4.99 欧元起，一次性付费，无订阅。服务器位于德国。
+* [轻画 AI（LightCanvas AI）](https://lightcanvasai.com/zh-hans/) 支持输入文字免费生图，无需注册即可下载无水印 PNG。优先生成和 2K 输出需消耗点数。
 
 ### AI 视频生成
 
