@@ -116,8 +116,7 @@
 * [LLM Cost](https://llmcost.tech/)：输入每次请求的输入和输出 Token 数以及每天的请求次数，即可估算并比较 100 多个模型的单次和每月 API 费用。免费免注册。[价格数据](https://llmcost.tech/prices.json)以 JSON 格式提供，采用 CC BY 4.0 许可。
 * [Mode VC LLM Inference Cost Calculator](https://modevc.com/tools/llm-inference-calculator)：根据请求量和输入、输出 token 数估算每月模型开支与单用户成本。可调整提示词缓存命中比例，或将部分请求分给低价模型，比较不同方案。毛利率估算仅从收入中扣除模型费用。浏览器端免费使用，无需账号或 API Key。
 * [ArtificialWatch](https://artificialwatch.com/)：AI 新模型发布追踪器，每 60 秒检查各大模型厂商的 API，新模型一上线就通过邮件、浏览器推送、短信或电话提醒你。有免费版。
-* [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。
-* [TokenMost](https://tokenmost.com/)：AI API 免费额度、试用积分和折扣目录。可按服务商查看领取条件、领取方法和最近核验日期，区分已核实、待复核和已过期的活动。无需注册。
+* [Free LLM API Hub](https://freellmapihub.com/)：可查询提供免费额度或试用积分的模型 API。每条记录均附核实日期和服务商官方文档，支持下载 CSV、llms.txt，或通过免认证的 [JSON API](https://freellmapihub.com/api/) 读取。数据集采用 MIT 许可，其中 LMArena 评分数据采用 CC BY 4.0 许可。 [TokenMost](https://tokenmost.com/)：AI API 免费额度、试用积分和折扣目录。可按服务商查看领取条件、领取方法和最近核验日期，区分已核实、待复核和已过期的活动。无需注册。
 * [MeetNewAI](https://meetnewai.com/zh/free-tokens#credit-sample)：可按地区和验证方式筛选免费 API 额度。以 Groq 为例，演示如何根据请求数和 Token 数两项上限估算每天能调用多少次。
 * [API Latency Test](https://apilatencytest.com/)：在线测量 OpenAI 兼容接口和 Anthropic API 的首个 Token 响应时间（TTFT）、输出速度和流式传输延迟。工具免费，无需注册。实测需自备 API 密钥，调用可能产生费用。开发者建议使用低额度的临时密钥。[源码](https://github.com/renyuanhang415-gif/apilatencytest)采用 MIT 许可。
 * [AIModels.sh](https://aimodels.sh/)：收录文本、编程、推理、图像、视频和音频模型，可比较 Token 价格、上下文窗口、开放权重许可和发布日期。
@@ -682,9 +681,7 @@
 * [The Face Report](https://thefacereport.com/tools/face-shape)：免费检测脸型和面部比例，无需注册，照片仅在浏览器本地处理。完整造型报告需一次性付费。另提供只读 [MCP 服务](https://thefacereport.com/plugin)和按 CC BY 4.0 授权的[面部测量统计数据](https://github.com/TaroSchenker/facial-measurement-norms)。
 * [TheFaceRatio](https://thefaceratio.com/)：在浏览器中免费分析人像照片，通过 478 个面部关键点测量五官比例，还可分析适合你的季节色彩。本地分析无需上传照片，可另选云端 AI 渲染。
 * [FaceIndexLab](https://faceindexlab.com/tools/face-shape/)：在浏览器本地用 MediaPipe 识别 478 个面部关键点，据此判断脸型。免费，无需登录，照片不会上传。网站另提供发型搭配和四季色彩分析工具。
-* [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。* 
-
-
+* [Points & Stays](https://pointsandstays.com/)：AI 助手可通过只读 [MCP 服务](https://pointsandstays-mcp.team-f86.workers.dev/mcp)查询度假村附加费、旅游税、航空行李费和积分转移奖励，无需 API 密钥。可用[计算器](https://pointsandstays.com/calculator/)估算度假村住宿总开销。[源码](https://github.com/DPWonder/pointsandstays-mcp)采用 MIT 许可，[旅行数据集](https://pointsandstays.com/data/)采用 CC BY 4.0 许可。 
 * [ConvoExport](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)：Microsoft Edge 扩展，可将单个 ChatGPT、Claude 或 Gemini 对话导出为 Markdown、Word 或适合打印的 HTML/PDF。据作者介绍，导出在浏览器本地完成，每天免费 3 次，一次性购买 Pro 后不限次数。
 * [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/)：通过免费只读的 [MCP 服务](https://payment-monitor.zerolog.ch/api-docs)查询支付网络状态。每 5 分钟检查一次官方信息，[分别报告清算状态和网站可用性](https://payment-monitor.zerolog.ch/methodology)。无需 API 密钥，每个 IP 地址每分钟最多请求 180 次。
 * [Fair Value Calculator](https://www.fairvalue-calculator.com/)：通过 [MCP](https://www.fairvalue-calculator.com/integrations) 接入 Claude 或 ChatGPT，查询股票的公允价值估算和质量评分，比较和筛选股票。免费账号每天可查看 3 份完整评估，最多可添加 10 只自选股。Pro 账号每天可查看 50 份完整评估。
@@ -692,9 +689,9 @@
 	* [免费转换工具](https://getramenai.com/tools/)：粘贴 ChatGPT、Claude 或 Gemini 的回答，即可得到 Word、PDF、Excel、PowerPoint、日历或 Anki 文件。文件在浏览器里生成，不上传，也无需注册。
 * [Quock](https://www.quock.app/)：免费的第三方 Ollama Cloud 客户端，适用于 iPhone。用 ollama.com 账号登录后可聊天、添加图片和 PDF 附件或开启联网搜索。模型在云端运行，用量受账号套餐限制。聊天记录保存在手机上。[源码](https://github.com/matteocelani/quock)采用 MIT 许可。
 * [CleanPrint](https://github.com/963239327/cleanprint-ai-chat-to-pdf)：采用 MIT 许可的开源浏览器扩展，支持 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/) 和 [Edge](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag)，可将 ChatGPT、Claude、Gemini、DeepSeek 或 Perplexity 对话存成适合打印的 PDF 或 Markdown，长代码自动换行，并去掉深色背景。从 1.1.8 版起还可导出 Word 文档（.docx）。对话在浏览器本地处理。单个对话导出免费，不限次数。一次性购买 Pro（5.99 美元）后可将多个对话合并为一份 PDF，并使用更多排版主题。
-
-
 * [NuboTrip](https://nubotrip.com)：免费的免鉴权旅行实用工具集与[只读 MCP 服务](https://nubotrip.com/mcp)（[JSON API](https://nubotrip.com/api/public/travel-dossier.json)、[源码仓库](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)），涵盖 11 本护照 × 14 个目的地的双边签证与官方电子入境卡入口、运营商漫游与 5G eSIM 对比以及 EU261/UK261 航班延误赔偿规则。
+
+
 ### 教程
 
 * [OpenAI Cookbook](https://developers.openai.com/cookbook)：OpenAI 官方的 API 实战指南和代码示例，可按任务查找资料，再从[源码仓库](https://github.com/openai/openai-cookbook)下载 Notebook 运行。
