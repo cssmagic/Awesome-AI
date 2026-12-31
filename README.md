@@ -104,6 +104,9 @@ A curated guide to using and building with AI, covering large language models (L
 	* [ModelBest / MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V/blob/main/README_zh.md) — a family of on-device multimodal models that produce high-quality text from images and text. Inference runs on phones and tablets. In the team’s [OpenCompass single-image evaluation](https://huggingface.co/openbmb/MiniCPM-V-2_6), the 8B-parameter MiniCPM-V 2.6 outscored GPT-4V.
 		* Demo: https://huggingface.co/spaces/openbmb/MiniCPM-V-2_6
 	* Open-source Chinese LLMs: https://github.com/HqWu-HITCS/Awesome-Chinese-LLM
+* [Arka](https://arka.builditomi.com/) — BuildItOmi’s proprietary model for reasoning, software engineering, and autonomous execution. Arka 1.3 Max accepts text, images, and speech through an OpenAI-compatible API, with a 262,144-token context window.
+	* New accounts receive 10 million free tokens once, with no card required. After that, input costs $0.10 and output costs $0.40 per million tokens. [Pricing](https://arka.builditomi.com/billing)
+	* API documentation: https://arka.builditomi.com/docs
 * Image understanding APIs
 	* [OpenAI vision](https://developers.openai.com/api/docs/guides/images-vision) — send images and questions to a GPT model with vision support to read text in a screenshot or compare two photos.
 	* Gemini Pro Vision: https://ai.google.dev/tutorials/rest_quickstart#text-and-image_input
