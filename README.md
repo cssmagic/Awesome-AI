@@ -426,6 +426,8 @@ A curated guide to using and building with AI, covering large language models (L
 
 ### Audio and Video Processing
 
+* [Bazarr+](https://github.com/LavX/bazarr) — a GPL-3.0 self-hosted subtitle manager that supports local Whisper transcription, OCR, context-aware subtitle repair, translation, and synchronization. It works with local media or media servers without requiring Sonarr or Radarr. Docker images are available for amd64 and arm64; optional external AI services may charge usage fees.
+
 * [vocal-separate](https://github.com/jianchang512/vocal-separate) — a minimal open-source tool for separating vocals from background music. Use its local web interface offline.
 * [pyVideoTrans](https://pyvideotrans.com/) — open-source video translation software that generates and translates subtitles, creates a dub, and combines the tracks into a new subtitled and dubbed video in one workflow.
 * [VoxSail](https://voxsail.com/zh/) — localize existing audio or video in a web workspace that combines transcription, subtitle translation, AI dubbing, and human review. Depending on the project type, export video, audio, transcripts, or SRT/ASS subtitles. A one-time credit allowance is available. Continued use requires a subscription, and subscribers can buy extra credits.
