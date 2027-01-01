@@ -467,6 +467,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff) — an open-source virtual try-off model that reconstructs a standalone product image of a garment from a photo of someone wearing it. [Online demo](https://huggingface.co/spaces/rizavelioglu/tryoffdiff).
 * [Hang a Masterpiece](https://hangamasterpiece.com/your-room) — a free AI assistant that suggests public-domain paintings, frames, and layouts. Upload a room photo to preview the artwork to scale, or describe your space without a photo. Framed prints cost extra and shipping excludes China.
 * [WeFork AI](https://wefork.ai/) — play public 2D and 3D games for free in a desktop or mobile browser. Sign in to create games by chatting with AI or remix games whose creators allow it.
+* [DSH Explore](https://dshapp.ai/?lang=en) — try interactive games and 3D scenes in a browser, then adapt a [prompt template](https://dshapp.ai/templates?lang=en) and use its test steps to check what your AI coding tool builds.
 
 This list is updated regularly.
 
