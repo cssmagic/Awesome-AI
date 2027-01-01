@@ -439,6 +439,7 @@
 * [GVS 硬字幕提取](https://pyvideotrans.com/aiocr)：智能识别视频硬字幕，快速提取，支持中英文。
 * [OpenAI Whisper](https://github.com/openai/whisper)：开源多语言语音识别模型，可在本地转写采访、播客和视频，导出 SRT、VTT 等字幕，也可把外语语音译为英文。代码和模型权重均采用 MIT 许可。
 * [Plainsay](https://plainsay.app/)：Mac 语音输入工具，按下快捷键说话，松开后文字即插入光标所在位置。首次下载模型后，可用 Whisper 或 Parakeet 在本机免费转写，无需账号。[客户端](https://github.com/conrader/plainsay)采用 MIT 许可，支持搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。文字润色可接入自己的模型服务，也可订阅 Plainsay Cloud（月付 4 美元或年付 40 美元）。
+* [VoxtMini](https://actnow.dev/zh/voxtmini)：Mac 语音输入工具，在任意应用中按下快捷键说话，文字即出现在光标处，也可翻译所说内容或改写选中的文字。支持中文、英文和日文。默认使用本地模型，可为单项功能选用远程服务。免费，[源码](https://github.com/hehehai/VoxtMini)采用 Apache-2.0 许可。需配备 Apple 芯片并运行 macOS 15 或更高版本。官网下载需登录免费账号，GitHub Releases 无需登录。
 * [Audio Visualizer Online](https://audiovisualizeronline.com/audio-transcriber)：免费用 Whisper 在浏览器本地转写音频文件，无需注册或上传，可导出文本和字幕。可选的实时听写功能可能将麦克风音频发送给浏览器厂商。
 * [Stenografista](https://stenografista.com/)：适用于 Apple 芯片 Mac 的免费通话录音工具，需要 macOS 14.2 或更高版本。麦克风和通话应用的声音分别录制。首次下载模型后，可在本机转写通话、区分说话人、搜索记录并生成摘要。[源码](https://github.com/pantafive/stenografista)采用 MIT 许可。
 * [echo99](https://www.echo99.app/)：免费的 Mac 通话录音工具，支持搭载 Apple 芯片或 Intel 处理器的 Mac，需要 macOS 15 或更高版本。可分轨录制麦克风和系统声音，首次下载模型后即可离线转写通话并生成摘要，无需注册。
