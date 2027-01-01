@@ -379,6 +379,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Mint Modeler](https://mint.gg/) — describe a 3D object and download a static GLB model with embedded textures. Generate in the browser, through a remote MCP server, or via the REST API. Generation uses credits, with 5,000 included for new accounts. Mint also offers a separate library of free CC0 models.
 * [TrueDraft CAD](https://www.truedraftcad.com/) — an [open-source](https://github.com/truedraftcad/truedraft-cad) browser tool for drawing floor plans and previewing them in 3D. AI traces walls from uploaded sketches or PDFs twice per 24 hours for free without sign-up. Exporting watermark-free PDFs, DXF files, or 3D models costs $9 or more as a one-time purchase.
 * [itwalks](https://abdumutalipabay0.github.io/itwalks/) — an [open-source](https://github.com/abdumutalipabay0/itwalks) skill for Claude Code and Codex that lets you customize a 3D-printable robot dog. When you change the leg length, the agent updates the parts and shopping list and searches for a new gait. The project has been tested in simulation. Building it requires an ESP32 and 12 servos. MIT license.
+* [BotsTest AI Lab](https://ai.botstest.com/) — Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks.
 
 ### AI Avatars, Audio-Driven Video, and Text-to-Speech
 
