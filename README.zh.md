@@ -104,6 +104,9 @@
 	* [面壁智能 / MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V/blob/main/README_zh.md)：面壁智能出品的端侧多模态大模型系列，接受图像和文本输入，提供高质量的文本输出。可运行于手机、平板等智能终端进行推理。在团队公布的 [OpenCompass 单图理解评测](https://huggingface.co/openbmb/MiniCPM-V-2_6)中，8B 参数的 MiniCPM-V 2.6 得分超过 GPT-4V。
 		* 体验地址：https://huggingface.co/spaces/openbmb/MiniCPM-V-2_6
 	* 开源的中文 LLM：https://github.com/HqWu-HITCS/Awesome-Chinese-LLM
+* [Arka](https://arka.builditomi.com/)：BuildItOmi 推出的闭源模型，面向推理、软件工程和自主执行任务。Arka 1.3 Max 支持文本、图片和语音输入，提供兼容 OpenAI 的 API，上下文窗口为 262,144 tokens。
+	* 新账号一次性获得 1,000 万免费 tokens，无需绑卡。之后按量计费：输入 0.10 美元、输出 0.40 美元 / 百万 tokens。[定价](https://arka.builditomi.com/billing)
+	* API 文档：https://arka.builditomi.com/docs
 * 图片识别 API：
 	* [OpenAI 图像理解](https://developers.openai.com/api/docs/guides/images-vision)：向支持视觉输入的 GPT 模型提交图片和问题，比如读取截图里的文字，或对比两张照片的差异。
 	* Gemini Pro Vision：https://ai.google.dev/tutorials/rest_quickstart#text-and-image_input
