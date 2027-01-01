@@ -663,6 +663,7 @@
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/)：兼容 OpenAI 接口的模型推理服务，提供 Qwen4 35B 和 Hemmingway 写作模型。Qwen4 35B 支持 1M token 上下文，每百万 token 的输入、缓存输入、输出费用分别为 0.30、0.06、1 美元。写作模型支持 256K 上下文，按[各自费率](https://cloud.hemmingway.io/models/pricing.json)计费。登录后可免费试用 3 次对话提问。
+* [9RouterX](https://github.com/yanstd888/9routerx)：MIT 协议开源的单二进制 Go 自托管 LLM 网关，内置 Web 面板，提供 OpenAI 与 Anthropic 兼容接口、多账号自动容灾与按 Key 预算控制，适合 Claude Code、Cursor、Cline 与 Codex 本地统一接入（[文档](https://9routerx.yanstd.dev/)）。
 
 ### 其他工具 / 开源项目
 
