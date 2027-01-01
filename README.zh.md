@@ -658,6 +658,7 @@
 * [ZHITONG Content Distributor](https://app.xingyuzhitong.com/)：通过网页后台起草、定时和发布社交媒体帖子，也可通过 OAuth 授权 AI 助手接入 [MCP 服务](https://app.xingyuzhitong.com/developers)。[免费版](https://app.xingyuzhitong.com/pricing)可从 7 个平台中选 2 个，每个平台连接 1 个账号。每天最多发 2 条，每月有 10 次发布额度，同一条帖子发到两个平台计 2 次。Pro 版每月 7 美元起，支持在 X 上发帖。
 * [AskPull](https://askpull.app/)：采集豆包、DeepSeek、千问、ChatGPT、Gemini、Perplexity 等 AI 平台的回答、来源和检索词，查看品牌是否被提及、网站是否被引用。可通过网页控制台、REST API 或托管的 [MCP 服务](https://askpull.app/mcp)使用。[费率](https://askpull.app/pricing)因平台而异，最低为 Google AI Overviews 每条有效回答 0.0016 美元。采集失败或模型拒答不收费。新账号获赠 0.20 美元试用额度。
 * [WareRushAI](https://warerushai.com)：集中管理多家网店的库存和订单，用 AI 编辑商品照片、翻译商品介绍。可通过 MCP 接入 ChatGPT 或 Claude。免费试用 14 天，无需绑卡。
+* [Verpeak](https://verpeak.com/)：追踪品牌在 10 个 AI 引擎（ChatGPT、Perplexity、Claude、Gemini、Google AI Overviews、Copilot、Grok、Meta AI、DeepSeek）中的可见度、引用来源和 AI Shopping 展示，并可通过托管的 [MCP 服务](https://verpeak.com/mcp)查询可见度指标与修复包。提供 9 款免注册浏览器工具（42 爬虫检测、/llms.txt 生成、/pricing.md 校验、JSON-LD 检测）及[免费版](https://verpeak.com/pricing)。付费套餐每月 99 美元起，不限团队席位。
 
 ### 模型推理平台
 
