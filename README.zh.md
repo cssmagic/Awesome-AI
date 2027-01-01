@@ -589,6 +589,7 @@
 * [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector)：英文 AI 文本检测工具，至少需 50 词，输出整体评分和疑似 AI 生成的片段，少于 120 词时仅给整体评分。检测结果为概率估计，不能作为 AI 代写的证明。网页端测试期免费，免登录每天可检测 3 次，每次最多 3,000 词。API 和远程 MCP 调用消耗账户积分。
 * [通义听悟](https://tingwu.aliyun.com/)：语音文件识别为文本，拆分章节，提炼关键信息，识别多人发言，适合处理录音采访、播客、会议记录等内容。
 * [听听笔记](https://www.tingtingnotes.com/)：按发言人整理访谈逐字稿，从会议录音中提取决议和待办。实时转写时拍下的白板或课件会插入对应段落，方便对照照片回听原声。中国区[个人月套餐](https://www.tingtingnotes.com/pricing/) 29 元含 10 小时转写。
+* [DailyVox](https://getdailyvox.com/?utm_source=cssmagic-awesome-ai&utm_medium=listing)：免费的语音日记应用，支持 iPhone、iPad 和 Android。对着手机说话，转写在手机本地完成，生成文字日记，无需账号，也不经过服务器。还可以向自己的日记提问。
 * [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md)：文档解析工具，支持 PDF、扫描图片、Office 文档、网页和电子书，可提取文本、表格与公式并导出 Markdown 等格式。支持本地运行，提供 CLI、SDK 和 API。[在线体验](https://mineru.net/OpenSourceTools/Extractor)。源码采用附加条款的 Apache-2.0 许可，商用门槛与在线服务标识要求见[许可文件](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md)。
 * [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)：将 PDF、扫描件、照片和 Office 文档转为 Markdown 或表格，也可提取自定义字段并标注页码和坐标。默认将页面发送给 Claude，需自备 API 密钥。也可使用 OpenAI 或本地视觉模型。提供 Python 库、MCP 服务和 HTTP API，采用 Apache 2.0 许可。
 * [Gemini Notebook（原 NotebookLM）](https://notebook.google/)：Google 的资料研究助手，可导入 PDF、网页、音频与公开视频等资料，进行基于来源的问答、摘要和交叉对照，并提供引用，也可将资料生成播客式音频摘要。适合阅读论文、整理课程或分析访谈。
