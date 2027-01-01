@@ -142,6 +142,7 @@ A curated guide to using and building with AI, covering large language models (L
 * Codex shares plan limits with ChatGPT Work. Free and Go offer limited desktop access. Plus adds the CLI, IDE extension, and cloud integrations. Pro raises usage limits. An API key lets you pay by usage in environments such as CI. [Compare access by plan](https://learn.chatgpt.com/docs/pricing).
 * [DidItReset](https://diditreset.com/) — a free community tracker for global Codex usage resets and banked resets you can redeem later. It uses past events to estimate the chance of either happening in the next 24 or 48 hours. Enter the weekly reset time from `/status` for a personal countdown saved in your browser. No signup is needed.
 * [Alook Codex Config Generator](https://alook.ai/tools/codex-config-generator) — a free third-party tool that builds and checks Codex CLI `config.toml` files locally in your browser. Choose a model provider, approval policy, and sandbox mode, or paste an existing configuration to check for common errors.
+* [DinGo](https://cedar15243.github.io/dingo-for-codex/en/) — a third-party helper for the Microsoft Store version of Codex on Windows. It can refine a draft or suggest the next instruction. Edit or undo the text before sending it yourself. The desktop UI is in Chinese and model charges may apply. The browser demo uses preset examples.
 
 ### Claude Code <a name="claude-code"></a>
 
