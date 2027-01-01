@@ -379,7 +379,6 @@ A curated guide to using and building with AI, covering large language models (L
 * [Mint Modeler](https://mint.gg/) — describe a 3D object and download a static GLB model with embedded textures. Generate in the browser, through a remote MCP server, or via the REST API. Generation uses credits, with 5,000 included for new accounts. Mint also offers a separate library of free CC0 models.
 * [TrueDraft CAD](https://www.truedraftcad.com/) — an [open-source](https://github.com/truedraftcad/truedraft-cad) browser tool for drawing floor plans and previewing them in 3D. AI traces walls from uploaded sketches or PDFs twice per 24 hours for free without sign-up. Exporting watermark-free PDFs, DXF files, or 3D models costs $9 or more as a one-time purchase.
 * [itwalks](https://abdumutalipabay0.github.io/itwalks/) — an [open-source](https://github.com/abdumutalipabay0/itwalks) skill for Claude Code and Codex that lets you customize a 3D-printable robot dog. When you change the leg length, the agent updates the parts and shopping list and searches for a new gait. The project has been tested in simulation. Building it requires an ESP32 and 12 servos. MIT license.
-* [BotsTest AI Lab](https://ai.botstest.com/) — Free in-browser 3D robotics and embodied-AI simulation environment with 74 MuJoCo Menagerie robots, 41 Easy/Medium/Hard RL and control tasks, and 18 VLA policy benchmarks.
 
 ### AI Avatars, Audio-Driven Video, and Text-to-Speech
 
@@ -589,7 +588,7 @@ This list is updated regularly.
 
 * [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) — estimates whether English text is AI-generated. It requires at least 50 words and returns an overall score, with suspected passages highlighted for texts of 120 words or more. The score is a probability estimate and cannot establish AI authorship. During beta, the web tool offers three free checks per day without login, up to 3,000 words each. API and remote MCP calls use account credits.
 * [Tongyi Tingwu](https://tingwu.aliyun.com/) — transcribe audio, divide it into chapters, extract key points, and distinguish speakers in recorded interviews, podcasts, or meetings.
-* [TingTing Notes](https://www.tingtingnotes.com/) — transcribe interviews by speaker and generate meeting notes with action items. Photos taken during live transcription appear alongside the corresponding passage for audio review.
+* [TingTing Notes](https://www.tingtingnotes.com/) — transcribe interviews by speaker and generate meeting notes with action items. Photos taken during live transcription appear alongside the corresponding passage for audio review. In China, the [individual monthly plan](https://www.tingtingnotes.com/pricing/) includes 10 hours of transcription for ¥29.
 * [MinerU](https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md) — parse PDFs, scans, Office documents, web pages, and e-books. Extract text, tables, and formulas and export to Markdown or other formats. Runs locally and offers a CLI, SDK, and API. [Online demo](https://mineru.net/OpenSourceTools/Extractor). The source uses Apache 2.0 with additional terms. See the [license](https://github.com/opendatalab/MinerU/blob/master/LICENSE.md) for commercial-use thresholds and branding requirements for online services.
 * [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) — convert PDFs, scans, photos and Office files to Markdown or tables. Extract custom fields with page numbers and coordinates. By default, pages go to Claude using your own API key. You can also use OpenAI or a local vision model. Available as a Python library, MCP server and HTTP API under Apache 2.0.
 * [Gemini Notebook (formerly NotebookLM)](https://notebook.google/) — Google’s research assistant answers questions, summarizes, and compares information across your sources with citations. Import PDFs, web pages, audio, and public videos, or generate podcast-style audio overviews. Useful for reading papers, organizing course materials, and analyzing interviews.
@@ -666,6 +665,7 @@ This list is updated regularly.
 
 ### Other Tools and Open-Source Projects
 
+* [BotsTest AI Lab](https://ai.botstest.com/) — simulate robot motion with MuJoCo in your browser, tune control algorithms, and compare embodied AI policies.
 * [Perplexity](https://www.perplexity.ai/) — an AI search engine.
 * [Metaso AI Search](https://metaso.cn/) — organizes search results into a structured answer. Search the web or academic sources, and choose a concise, in-depth, or research-level response.
 * [Skywork (Tiangong AI)](https://www.tiangong.cn/) — AI search and a conversational assistant.
