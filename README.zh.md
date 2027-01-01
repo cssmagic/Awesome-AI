@@ -467,7 +467,7 @@
 * [TryOffDiff](https://github.com/rizavelioglu/tryoffdiff)：一个开源的 “脱衣” 模型，从图片中提取服装标准图。[在线演示](https://huggingface.co/spaces/rizavelioglu/tryoffdiff)。
 * [Hang a Masterpiece](https://hangamasterpiece.com/your-room)：免费的 AI 挂画助手，可根据房间描述推荐公有领域的画作、画框和摆放方案。也可上传房间照片，按实际比例预览上墙效果。装裱画另收费，暂不配送至中国。
 * [WeFork AI](https://wefork.ai/)（[中文站](https://wefork.com/)）：在电脑或手机浏览器中免费试玩公开的 2D 和 3D 游戏。登录后可与 AI 对话制作游戏，也可改编作者允许二创的作品。
-* [DSH Explore](https://dshapp.ai/)：在浏览器里试玩小游戏、探索 3D 场景，再改写[提示词模板](https://dshapp.ai/templates)，按模板里的步骤测试 AI 编程工具生成的作品。
+* [DSH Explore](https://dshapp.ai/)：无需安装插件即可在浏览器中试玩游戏、探索 3D 场景。可用[提示词模板](https://dshapp.ai/templates)让 AI 编程工具生成作品，再按附带的步骤测试。安装 [DeepSeek Harness 插件](https://github.com/beacon-ai-labs/dsh-explore)后，还能在对话中改编支持 Remix 的作品。
 
 （持续更新中……）
 
