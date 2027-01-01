@@ -427,6 +427,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [VocalMe](https://vocalme.app/) — turn a prompt or lyrics into a song with vocals. You can also create instrumentals, add vocals, extend songs, and separate tracks. New accounts receive free credits without a payment card.
 * [Name in Tune](https://nameintune.com/) — turn a name and shared memories into an English song with AI vocals. Review and edit lyrics for free. A single recording costs $9 and includes MP3 and WAV downloads and a private gift page.
 * [Music AI Analyzer](https://musicaianalyzer.com/) — estimate tempo and key for free in your browser without signing in or uploading audio. Premium analysis uploads up to the first six minutes to identify instruments and musical style and generate prompts for Suno and Udio. Eligible new accounts get one free analysis. [Plans](https://musicaianalyzer.com/pricing) start at $9/month for 40 analyses, or pay $12 once for 50 credits that never expire.
+* [Trymusic AI](https://trymusic.ai/) — turn text descriptions or lyrics into songs with vocals or instrumental tracks, and extend songs or separate them into stems.
 
 ### Audio and Video Processing
 

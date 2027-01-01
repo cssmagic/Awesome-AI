@@ -427,6 +427,7 @@
 * [VocalMe](https://vocalme.app/)：根据文字描述或歌词生成带人声的歌曲，也可生成纯音乐、添加人声、续写歌曲和分离音轨。新用户注册即获免费积分，无需绑卡。
 * [Name in Tune](https://nameintune.com/)：输入姓名和共同回忆，生成由 AI 演唱的英文歌曲。可免费查看和修改歌词。完整录音单首 9 美元，含 MP3 和 WAV 下载及私人赠礼页面。
 * [Music AI Analyzer](https://musicaianalyzer.com/)：在浏览器本地免费估算曲速（BPM）和调性，无需登录或上传音频。深度分析会上传音频开头最多 6 分钟的片段，识别乐器和曲风，生成适用于 Suno 和 Udio 的提示词。符合条件的新账号可免费体验一次。[订阅](https://musicaianalyzer.com/pricing)每月 9 美元起，含 40 次分析，也可一次性支付 12 美元购买 50 次分析额度，长期有效。
+* [Trymusic AI](https://trymusic.ai/)：将文字描述或歌词生成带人声的歌曲或纯音乐，也可延长歌曲、分离音轨。
 
 ### 音频视频处理
 
