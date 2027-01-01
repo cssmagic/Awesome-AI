@@ -699,6 +699,7 @@
 * [Quock](https://www.quock.app/)：免费的第三方 Ollama Cloud 客户端，适用于 iPhone。用 ollama.com 账号登录后可聊天、添加图片和 PDF 附件或开启联网搜索。模型在云端运行，用量受账号套餐限制。聊天记录保存在手机上。[源码](https://github.com/matteocelani/quock)采用 MIT 许可。
 * [CleanPrint](https://github.com/963239327/cleanprint-ai-chat-to-pdf)：采用 MIT 许可的开源浏览器扩展，支持 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/) 和 [Edge](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag)，可将 ChatGPT、Claude、Gemini、DeepSeek 或 Perplexity 对话存成适合打印的 PDF 或 Markdown，长代码自动换行，并去掉深色背景。从 1.1.8 版起还可导出 Word 文档（.docx）。对话在浏览器本地处理。单个对话导出免费，不限次数。一次性购买 Pro（5.99 美元）后可将多个对话合并为一份 PDF，并使用更多排版主题。
 * [NuboTrip](https://nubotrip.com)：通过免费的[只读 MCP 服务](https://nubotrip.com/mcp)查询签证信息和官方电子入境卡入口、比较国际漫游与 eSIM 费用，或了解航班延误赔偿规则。无需 API 密钥。[源码](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)。
+* [GiftBack](https://joingiftback.com/)：免费免鉴权的 [Streamable HTTP MCP 服务](https://joingiftback.com/ai)（14 个工具），支持 AI 助手按预算筛选礼物、发起 Secret Santa / White Elephant 抽签，以及规划宝宝、婚礼和节日礼单。无需 API 密钥或访客登录。[开源数据集与 MCP 配置](https://github.com/JohnLemonNFT/giftback-open-data)采用 CC BY 4.0 许可。
 
 ### 教程
 
