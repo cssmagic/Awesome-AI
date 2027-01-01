@@ -106,7 +106,7 @@
 	* 开源的中文 LLM：https://github.com/HqWu-HITCS/Awesome-Chinese-LLM
 * [Arka](https://arka.builditomi.com/)：BuildItOmi 推出的闭源模型，面向推理、软件工程和自主执行任务。Arka 1.3 Max 支持文本、图片和语音输入，提供兼容 OpenAI 的 API，上下文窗口为 262,144 tokens。
 	* 新账号一次性获得 1,000 万免费 tokens，无需绑卡。之后按量计费：输入 0.10 美元、输出 0.40 美元 / 百万 tokens。[定价](https://arka.builditomi.com/billing)
-	* API 文档：https://arka.builditomi.com/docs
+	* [API 文档](https://arka.builditomi.com/docs) — `arka-1.3-max`
 * 图片识别 API：
 	* [OpenAI 图像理解](https://developers.openai.com/api/docs/guides/images-vision)：向支持视觉输入的 GPT 模型提交图片和问题，比如读取截图里的文字，或对比两张照片的差异。
 	* Gemini Pro Vision：https://ai.google.dev/tutorials/rest_quickstart#text-and-image_input
@@ -427,7 +427,7 @@
 * [VocalMe](https://vocalme.app/)：根据文字描述或歌词生成带人声的歌曲，也可生成纯音乐、添加人声、续写歌曲和分离音轨。新用户注册即获免费积分，无需绑卡。
 * [Name in Tune](https://nameintune.com/)：输入姓名和共同回忆，生成由 AI 演唱的英文歌曲。可免费查看和修改歌词。完整录音单首 9 美元，含 MP3 和 WAV 下载及私人赠礼页面。
 * [Music AI Analyzer](https://musicaianalyzer.com/)：在浏览器本地免费估算曲速（BPM）和调性，无需登录或上传音频。深度分析会上传音频开头最多 6 分钟的片段，识别乐器和曲风，生成适用于 Suno 和 Udio 的提示词。符合条件的新账号可免费体验一次。[订阅](https://musicaianalyzer.com/pricing)每月 9 美元起，含 40 次分析，也可一次性支付 12 美元购买 50 次分析额度，长期有效。
-* [Trymusic AI](https://trymusic.ai/)：将文字描述或歌词生成带人声的歌曲或纯音乐，也可延长歌曲、分离音轨。
+* [Trymusic AI](https://trymusic.ai/)：根据文字描述或歌词生成带人声的歌曲或纯音乐，也可续写歌曲、分离音轨。[基础版](https://trymusic.ai/pricing)按年付费时折合每月 8.33 美元，每年含 4,800 积分。
 
 ### 音频视频处理
 
@@ -707,7 +707,7 @@
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/)：免费开源的英文网页动画手册（MIT 许可），无需注册。收录 176 种动画技巧，每种都有在线演示和可交给 AI 编程助手的提示词，多数演示可调节参数。
 * [Words for AI prompts](https://stillcuriouscat.com/words/)：英文图解词典，收录 200 多个设计、编程、写作等领域的术语，每条附通俗解释和可复制的提示词。例如，用 “accent color”（强调色）指定只在注册按钮上使用橙色。无需注册。
 * [Vibe Games: All You Need](https://wiki.lumiogames.cn/docs/index.html)：免费介绍如何在 Steam、App Store、Google Play、微信小游戏等平台发行游戏。可用配套提示词和 [MIT 许可的技能包](https://github.com/LumioGames/vibe-game-publishing)让编程智能体帮你比较发行平台。提供简中、英、日、韩四种语言，无需注册。
-* [AI Understanding](https://aiunderstanding.org/learn)：免费的美国 501(c)(3) 非营利 AI 教育平台，提供 3,000+ 篇通俗 AI 指南、经一手信源核实的每日 AI 新闻、交互式实验、测验、免费 AI 导师 NOVA、可核验免费证书，以及按 CC BY 4.0 授权的开放数据集（[AI News Observatory](https://aiunderstanding.org/research/ai-news-observatory)）。阅读无需注册。
+* [AI Understanding](https://aiunderstanding.org/learn)：通过免费的英文短篇指南、课程和测验学习 AI 基础知识。阅读指南无需注册，还可按学习路线完成课程并获取 AI 素养证书。
 
 （持续更新中……）
 

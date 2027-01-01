@@ -106,7 +106,7 @@ A curated guide to using and building with AI, covering large language models (L
 	* Open-source Chinese LLMs: https://github.com/HqWu-HITCS/Awesome-Chinese-LLM
 * [Arka](https://arka.builditomi.com/) — BuildItOmi’s proprietary model for reasoning, software engineering, and autonomous execution. Arka 1.3 Max accepts text, images, and speech through an OpenAI-compatible API, with a 262,144-token context window.
 	* New accounts receive 10 million free tokens once, with no card required. After that, input costs $0.10 and output costs $0.40 per million tokens. [Pricing](https://arka.builditomi.com/billing)
-	* API documentation: https://arka.builditomi.com/docs
+	* [API documentation](https://arka.builditomi.com/docs) — `arka-1.3-max`
 * Image understanding APIs
 	* [OpenAI vision](https://developers.openai.com/api/docs/guides/images-vision) — send images and questions to a GPT model with vision support to read text in a screenshot or compare two photos.
 	* Gemini Pro Vision: https://ai.google.dev/tutorials/rest_quickstart#text-and-image_input
@@ -427,7 +427,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [VocalMe](https://vocalme.app/) — turn a prompt or lyrics into a song with vocals. You can also create instrumentals, add vocals, extend songs, and separate tracks. New accounts receive free credits without a payment card.
 * [Name in Tune](https://nameintune.com/) — turn a name and shared memories into an English song with AI vocals. Review and edit lyrics for free. A single recording costs $9 and includes MP3 and WAV downloads and a private gift page.
 * [Music AI Analyzer](https://musicaianalyzer.com/) — estimate tempo and key for free in your browser without signing in or uploading audio. Premium analysis uploads up to the first six minutes to identify instruments and musical style and generate prompts for Suno and Udio. Eligible new accounts get one free analysis. [Plans](https://musicaianalyzer.com/pricing) start at $9/month for 40 analyses, or pay $12 once for 50 credits that never expire.
-* [Trymusic AI](https://trymusic.ai/) — turn text descriptions or lyrics into songs with vocals or instrumental tracks, and extend songs or separate them into stems.
+* [Trymusic AI](https://trymusic.ai/) — turn a description or lyrics into a song with vocals or an instrumental track. You can also extend songs and separate tracks. The [Basic plan](https://trymusic.ai/pricing) includes 4,800 credits per year and costs $8.33 per month when billed annually.
 
 ### Audio and Video Processing
 
@@ -705,7 +705,7 @@ This list is updated regularly.
 * [NanoBanana for Photos: product-photo prompt guide](https://nanobananaforphotos.com/best-nanobanana-prompts-for-product-photos) — six copyable prompt templates for product images, a downloadable text pack, and an offline checklist for reviewing logos, packaging text, color, shape, and other details. Free to read and download without an account; image generation uses an external service with its own access limits and fees.
 * [The AI Engineer's Field Guide](https://ai-purplemaple.com/learn/en/books/ai-engineering/) — a free 10-chapter guide to LLMs, hybrid retrieval for RAG, MCP agents, evaluation, and deployment. Includes Python 3.12 examples and Colab notebooks. Available in English and Simplified and Traditional Chinese.
 * [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) — a free, MIT-licensed guide to 176 web animation techniques. Each has a live demo and a prompt for AI coding assistants. Most demos have adjustable settings. No sign-up required.
-* [AI Understanding](https://aiunderstanding.org/learn) — a free 501(c)(3) nonprofit AI education platform with 3,000+ plain-language guides, daily primary-source-verified AI news, interactive labs, quizzes, a free AI tutor (NOVA), a verifiable certificate, and CC BY 4.0 datasets ([AI News Observatory](https://aiunderstanding.org/research/ai-news-observatory)). No sign-up required to read.
+* [AI Understanding](https://aiunderstanding.org/learn) — learn AI fundamentals with free, short guides, courses, and quizzes. You can read the guides without an account and follow a learning track to earn an AI literacy certificate.
 * [Words for AI prompts](https://stillcuriouscat.com/words/) — an illustrated glossary of over 200 terms from design, programming, writing, and other fields. Each entry pairs a plain explanation with a prompt you can copy. For example, use “accent color” to tell the AI where to apply a contrasting color. No sign-up required.
 * [Vibe Games: All You Need](https://wiki.lumio.games/docs/index.html) — free guides to publishing games on Steam, the App Store, Google Play, and other platforms. Use the prompts and [MIT-licensed skill](https://github.com/LumioGames/vibe-game-publishing) to compare platforms with a coding agent. Available in English, Simplified Chinese, Japanese, and Korean without signing in.
 
