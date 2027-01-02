@@ -203,8 +203,8 @@
 	* [Trae Agent](https://github.com/bytedance/trae-agent)：字节跳动开源的命令行编程 Agent，支持多家模型、文件编辑、Shell 执行和操作轨迹记录。架构模块化，适合研究和定制编程 Agent；它与 Trae 编辑器是不同项目。MIT 开源，需配置模型服务。
 	* [Imagera Code](https://imagera.ai/code)：在终端运行的 AI 编程 Agent，可读取和修改项目代码、运行命令和测试，支持非交互运行（`imagera-code run`，用于脚本和 CI），并可把 MCP 服务器作为工具。一个订阅可使用 Claude、GPT、Gemini 等数百个模型，用量额度每 3 小时重置，另有每周上限。通过 `npm i -g imagera-code` 安装，支持 macOS、Linux 和 Windows。
 		* 定价：专属订阅每月 20 美元起。已有 Imagera 付费套餐的用户也可按积分使用。
-	* [Saetta AI Code](https://saettaai.com/code.html)：在终端运行的 AI 编程 Agent，另有 VS Code 扩展。可读取 `AGENTS.md`，使用 MCP 服务器，每次修改都以 diff 显示，并可用 `/undo` 恢复文件。可选择只做规划、修改前先询问或自动编辑。支持 Apple 芯片的 macOS、Linux 和 Windows 11。
-		* 定价：包含在 Saetta AI 的所有付费套餐中，每月 15 美元起，按每周总用量计算。
+	* [Saetta AI Code](https://saettaai.com/code.html)：在终端运行的 AI 编程助手，另有 VS Code 扩展。可读取 `AGENTS.md`、连接 MCP 服务器并显示文件差异。`/undo` 可撤销文件编辑，无法撤销执行命令产生的影响。支持配备 Apple 芯片且运行 macOS 12 或更高版本的 Mac、Linux 和 Windows 11。
+		* 定价：所有[付费套餐](https://saettaai.com/plans.html)均包含编程功能，每月 15 美元起，用量按周计算。
 * 网页设计与生成工具：
 	* [Kitfold](https://kitfold.dev/)：为 Claude Code、Cursor 和 Codex 提供网站模板及配套设计规范。无需密钥即可通过[远程 MCP 服务](https://kitfold.dev/docs/mcp)从公开网页提取 DESIGN.md 文件或试用入门模板。注册免费账号可使用三套完整模板。[付费模板](https://kitfold.dev/pricing)单套 29 美元，Pro 版 99 美元包含全部模板，均为一次性买断。
 	* [ChatGPT Sites](https://chatgpt.com/features/sites/)：用对话创建并发布网站或小应用，比如团队看板、计算器。可在预览中反复调整，再选定访问者、分享给工作区或公开发布，支持绑定自己的域名。公测面向符合条件的付费套餐。
