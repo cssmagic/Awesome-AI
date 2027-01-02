@@ -326,7 +326,7 @@ A curated guide to using and building with AI, covering large language models (L
 * [Runway](https://runway.com/) — generate and edit video, images, and audio in one cloud workspace using Runway’s own models or third-party models. A developer API is available. The free plan includes a one-time grant of 125 credits. [Paid plans and allowances](https://runway.com/pricing) · [Start creating](https://app.runwayml.com/).
 * [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) — Tencent Hunyuan’s text-to-video and image-to-video model. The code and weights are public, with local deployment and integrations for ComfyUI and Diffusers. The official native setup targets Linux with an NVIDIA GPU and requires at least 14 GB of VRAM with model offloading enabled.
 * [Pika](https://pika.art/) — a popular video generator known for animating still images. Recent versions emphasize playful video effects. Includes a free allowance.
-* [GenPlenty](https://genplenty.com/) — generate a clip from text or animate a still image with a motion prompt. The service shows the estimated credit cost before generation.
+* [GenPlenty](https://genplenty.com/) — generate a video from text or upload a still image and describe how it should move. You can compare estimated credit costs across models before generating. Eligible new users receive 60 free credits.
 * [PixVerse](https://pixverse.ai/) — generate videos from text, images, or characters. Includes a free allowance.
 * [Stable Video Diffusion](https://stability.ai/stable-video) — Stability AI’s open-source video generation model can run locally.
 	* [Introduction (in Chinese)](https://mp.weixin.qq.com/s/il3YahMQyw55KdQ7acxIow)

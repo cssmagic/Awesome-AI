@@ -326,7 +326,7 @@
 * [Runway](https://runway.com/)：云端 AI 创作平台，可在同一工作区生成和编辑视频、图片与音频。提供自有及第三方创作模型，另有面向开发者的 API。免费版提供一次性 125 credits，付费套餐与额度见[定价页](https://runway.com/pricing)。[开始创作](https://app.runwayml.com/)。
 * [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5)：腾讯混元的视频生成模型，支持文生视频与图生视频，代码和模型权重已公开，可本地部署，并提供 ComfyUI 与 Diffusers 接入方式。官方原生部署面向 Linux + NVIDIA GPU，开启模型卸载时最低需 14GB 显存。
 * [Pika](https://pika.art/)：视频生成领域的热门产品，典型功能为图生视频。新版本主打趣味视频生成功能。有免费额度。
-* [GenPlenty](https://genplenty.com/)：支持文生视频和图生视频。可上传照片或直接生成首帧，再用提示词描述动作，生成前可查看预计消耗的积分。
+* [GenPlenty](https://genplenty.com/)：用文字生成视频，或上传图片并描述画面中的动作。生成前可比较不同模型预计消耗的积分。符合条件的新用户可获赠 60 积分。
 * [PixVerse](https://pixverse.ai/)：视频生成工具，支持文生视频、图生视频、人物生成视频等。有免费额度。
 * [Stable Video Diffusion](https://stability.ai/stable-video)：Stability AI 发布的开源的视频生成模型。可本地部署。
 	* 简介：https://mp.weixin.qq.com/s/il3YahMQyw55KdQ7acxIow
