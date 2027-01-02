@@ -673,6 +673,7 @@
 
 * [硅基流动](https://www.siliconflow.cn/)：通过自研推理引擎提供 DeepSeek、Qwen 等模型的 API，也提供独占算力的专属实例。[相关攻略](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/)：兼容 OpenAI 接口的模型推理服务，提供 Qwen4 35B 和 Hemmingway 写作模型。Qwen4 35B 支持 1M token 上下文，每百万 token 的输入、缓存输入、输出费用分别为 0.30、0.06、1 美元。写作模型支持 256K 上下文，按[各自费率](https://cloud.hemmingway.io/models/pricing.json)计费。登录后可免费试用 3 次对话提问。
+* [OakLM](https://oaklm.com/zh?ref=gh-awesome-ai)：一个密钥使用 DeepSeek、GLM、Kimi、Qwen、MiniMax、Grok、Mistral 和 Gemini 模型，适用于兼容 OpenAI 或 Anthropic 接口的应用。DeepSeek V4.1 Flash 1214 每百万 token 的输入、缓存输入、输出费用分别为 0.018、0.0015、0.09 美元。充值 5 美元起，余额不过期；30 天套餐 19 美元起。没有免费额度。部分模型由独立转售商提供，他们可能看到请求内容。
 
 ### 其他工具 / 开源项目
 

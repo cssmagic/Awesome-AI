@@ -673,6 +673,7 @@ This list is updated regularly.
 
 * [SiliconFlow](https://www.siliconflow.cn/) — serves models such as DeepSeek and Qwen through its own inference engine and offers dedicated compute for deployments. [Practical guide (in Chinese)](https://mp.weixin.qq.com/s/UydlR9HVu2UYoBgtufMARg)
 * [Hemmingway Cloud](https://cloud.hemmingway.io/) — an OpenAI-compatible inference API for Qwen4 35B and specialized Hemmingway writing models. Qwen4 35B supports a 1M-token context and costs $0.30 per million input tokens, $0.06 for cached input, and $1 for output. The writing models support a 256K context and have [separate rates](https://cloud.hemmingway.io/models/pricing.json). Sign in for three free chat prompts.
+* [OakLM](https://oaklm.com/?ref=gh-awesome-ai) — one API key for DeepSeek, GLM, Kimi, Qwen, MiniMax, Grok, Mistral, and Gemini models in apps that accept an OpenAI- or Anthropic-compatible API. DeepSeek V4.1 Flash 1214 costs $0.018 per million input tokens, $0.0015 for cached input, and $0.09 for output. Credit starts at $5 and does not expire. 30-day plans start at $19. There is no free tier, and independent resellers serve some models and could read prompts.
 
 ### Other Tools and Open-Source Projects
 
