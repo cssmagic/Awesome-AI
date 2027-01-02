@@ -271,7 +271,7 @@
 	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：在 Claude Code、Codex 或 Cursor 中比较大模型 API 价格和订阅方案，查看服务状态，排查常见错误。免费、只读，无需认证。可连接远程服务（`https://suzhe.ai/mcp`），也可在本地运行 `uvx suzhe-ai-pricing`。
 	* [PasteShield](https://github.com/963239327/pasteshield-secret-sanitizer)：内容发给 AI 之前，在本地把 API Key、Token、数据库连接串和内网 IP 换成占位符，收到回复后再还原成真实值。提供 [VS Code 扩展](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer)、[Chrome 扩展](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde)、命令行工具、MCP 服务器，以及 Claude Code、Cursor、Codex 等智能体的 Hook。规则匹配可能漏掉特殊格式的密钥，发送前请检查脱敏后的内容。核心免费，采用 MIT 许可，Pro 版 9 美元买断。
 	* [Clew](https://github.com/RutaTang/Clew)：代码阅读工具，可用架构图、函数调用图和文件依赖图了解项目，也可跟随 AI 规划的路线阅读源码。采用 MIT 许可。
-	* [Automater Desktop](https://automater.ai/desktop/)：面向 Claude Code、Codex 等编程智能体的桌面工作台，集成 AI 聊天、可搜索的会话库、终端、浏览器、笔记和任务看板，支持 Windows、macOS（Apple 芯片）和 Linux。闭源，提供免费版，Desktop Pro 为每月 25 美元。
+	* [Automater Desktop](https://automater.ai/desktop/)：面向 Claude Code、Codex 等编程智能体的桌面工作台，集成 AI 聊天、可搜索的会话库、终端、浏览器、笔记和任务看板，支持 Windows、macOS（Apple 芯片）和 Linux。核心功能免费，Desktop Pro 常规月价为 25 美元。
 
 
 
@@ -595,6 +595,7 @@
 ### 内容分析、识别、提炼
 
 * [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector)：英文 AI 文本检测工具，至少需 50 词，输出整体评分和疑似 AI 生成的片段，少于 120 词时仅给整体评分。检测结果为概率估计，不能作为 AI 代写的证明。网页端测试期免费，免登录每天可检测 3 次，每次最多 3,000 词。API 和远程 MCP 调用消耗账户积分。
+* [AI Code Detector](https://ai-code-detector.com/for-teachers)：帮助教师筛查编程作业中可能由 AI 生成的代码，标出值得复核的片段。单文件检测免费，Pro 版可上传 ZIP 批量检测并逐文件评分。评分仅供人工复核参考，不能单独用来认定作弊。
 * [通义听悟](https://tingwu.aliyun.com/)：语音文件识别为文本，拆分章节，提炼关键信息，识别多人发言，适合处理录音采访、播客、会议记录等内容。
 * [听听笔记](https://www.tingtingnotes.com/)：按发言人整理访谈逐字稿，从会议录音中提取决议和待办。实时转写时拍下的白板或课件会插入对应段落，方便对照照片回听原声。中国区[个人月套餐](https://www.tingtingnotes.com/pricing/) 29 元含 10 小时转写。
 * [DailyVox](https://getdailyvox.com/)：免费的语音日记应用，支持 iPhone、iPad 和 Android。录音在设备上转写，无需注册。iPhone 版可针对过往日记提问，也可开启 iCloud 同步文字，录音留在本机。Android 版暂不支持日记问答。
