@@ -271,6 +271,7 @@
 	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：在 Claude Code、Codex 或 Cursor 中比较大模型 API 价格和订阅方案，查看服务状态，排查常见错误。免费、只读，无需认证。可连接远程服务（`https://suzhe.ai/mcp`），也可在本地运行 `uvx suzhe-ai-pricing`。
 	* [PasteShield](https://github.com/963239327/pasteshield-secret-sanitizer)：内容发给 AI 之前，在本地把 API Key、Token、数据库连接串和内网 IP 换成占位符，收到回复后再还原成真实值。提供 [VS Code 扩展](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer)、[Chrome 扩展](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde)、命令行工具、MCP 服务器，以及 Claude Code、Cursor、Codex 等智能体的 Hook。规则匹配可能漏掉特殊格式的密钥，发送前请检查脱敏后的内容。核心免费，采用 MIT 许可，Pro 版 9 美元买断。
 	* [Clew](https://github.com/RutaTang/Clew)：代码阅读工具，可用架构图、函数调用图和文件依赖图了解项目，也可跟随 AI 规划的路线阅读源码。采用 MIT 许可。
+	* [Automater Desktop](https://automater.ai/desktop/)：面向 Claude Code、Codex 等编程智能体的桌面工作台，集成 AI 聊天、可搜索的会话库、终端、浏览器、笔记和任务看板，支持 Windows、macOS（Apple 芯片）和 Linux。闭源，提供免费版，Desktop Pro 为每月 25 美元。
 
 
 
