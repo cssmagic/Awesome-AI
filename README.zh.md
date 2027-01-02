@@ -658,7 +658,7 @@
 * [ZHITONG Content Distributor](https://app.xingyuzhitong.com/)：通过网页后台起草、定时和发布社交媒体帖子，也可通过 OAuth 授权 AI 助手接入 [MCP 服务](https://app.xingyuzhitong.com/developers)。[免费版](https://app.xingyuzhitong.com/pricing)可从 7 个平台中选 2 个，每个平台连接 1 个账号。每天最多发 2 条，每月有 10 次发布额度，同一条帖子发到两个平台计 2 次。Pro 版每月 7 美元起，支持在 X 上发帖。
 * [AskPull](https://askpull.app/)：采集豆包、DeepSeek、千问、ChatGPT、Gemini、Perplexity 等 AI 平台的回答、来源和检索词，查看品牌是否被提及、网站是否被引用。可通过网页控制台、REST API 或托管的 [MCP 服务](https://askpull.app/mcp)使用。[费率](https://askpull.app/pricing)因平台而异，最低为 Google AI Overviews 每条有效回答 0.0016 美元。采集失败或模型拒答不收费。新账号获赠 0.20 美元试用额度。
 * [WareRushAI](https://warerushai.com)：集中管理多家网店的库存和订单，用 AI 编辑商品照片、翻译商品介绍。可通过 MCP 接入 ChatGPT 或 Claude。免费试用 14 天，无需绑卡。
-* [Verpeak](https://verpeak.com/)：追踪品牌在 10 个 AI 引擎（ChatGPT、Perplexity、Claude、Gemini、Google AI Overviews、Copilot、Grok、Meta AI、DeepSeek）中的可见度、引用来源和 AI Shopping 展示，并可通过托管的 [MCP 服务](https://verpeak.com/mcp)查询可见度指标与修复包。提供 9 款免注册浏览器工具（42 爬虫检测、/llms.txt 生成、/pricing.md 校验、JSON-LD 检测）及[免费版](https://verpeak.com/pricing)。付费套餐每月 99 美元起，不限团队席位。
+* [Verpeak](https://verpeak.com/)：追踪 AI 回答提及品牌的频率和引用的来源。[免费版](https://verpeak.com/pricing)可为一个网站做一次检查，用 10 条提示词在两个 AI 引擎上测试。持续监测需付费。
 
 ### 模型推理平台
 
@@ -700,7 +700,7 @@
 * [Quock](https://www.quock.app/)：免费的第三方 Ollama Cloud 客户端，适用于 iPhone。用 ollama.com 账号登录后可聊天、添加图片和 PDF 附件或开启联网搜索。模型在云端运行，用量受账号套餐限制。聊天记录保存在手机上。[源码](https://github.com/matteocelani/quock)采用 MIT 许可。
 * [CleanPrint](https://github.com/963239327/cleanprint-ai-chat-to-pdf)：采用 MIT 许可的开源浏览器扩展，支持 [Firefox](https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/) 和 [Edge](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag)，可将 ChatGPT、Claude、Gemini、DeepSeek 或 Perplexity 对话存成适合打印的 PDF 或 Markdown，长代码自动换行，并去掉深色背景。从 1.1.8 版起还可导出 Word 文档（.docx）。对话在浏览器本地处理。单个对话导出免费，不限次数。一次性购买 Pro（5.99 美元）后可将多个对话合并为一份 PDF，并使用更多排版主题。
 * [NuboTrip](https://nubotrip.com)：通过免费的[只读 MCP 服务](https://nubotrip.com/mcp)查询签证信息和官方电子入境卡入口、比较国际漫游与 eSIM 费用，或了解航班延误赔偿规则。无需 API 密钥。[源码](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)。
-* [GiftBack](https://joingiftback.com/)：免费免鉴权的 [Streamable HTTP MCP 服务](https://joingiftback.com/ai)（14 个工具），支持 AI 助手按预算筛选礼物、发起 Secret Santa / White Elephant 抽签，以及规划宝宝、婚礼和节日礼单。无需 API 密钥或访客登录。[开源数据集与 MCP 配置](https://github.com/JohnLemonNFT/giftback-open-data)采用 CC BY 4.0 许可。
+* [GiftBack](https://joingiftback.com/)：通过 [MCP 服务](https://joingiftback.com/ai)让 AI 助手按预算挑选礼物，或为礼物交换活动抽签配对。抽签免费，无需 GiftBack 账号或 API 密钥。保存群组时，GiftBack 会记录参与者姓名。
 
 ### 教程
 
