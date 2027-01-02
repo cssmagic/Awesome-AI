@@ -115,6 +115,7 @@
 	* [GPT-Live](https://developers.openai.com/api/docs/models/gpt-live-1.1)：面向开发者的实时语音对话模型。GPT-Live-1.1 可在说话时继续听用户输入，适合需要随时插话或切换语言的语音助手。
 	* [Hume AI](https://www.hume.ai/)：能识别语音情绪的 AI 模型，提供 API。提供了一个 [在线演示](https://demo.hume.ai/)，可以与 AI 机器人语音对话。
 * [Artificial Analysis](https://artificialanalysis.ai/)：大模型性能多维度测评排行榜。
+* [SuperIndex](https://superindex.app/?ref=gh-awesome-ai)：把公开基准测试结果合成一个 0 到 100 的分数给大模型排名，每项结果都链接到来源，并列出 API 价格。另有 [发布时间页](https://superindex.app/zh/release-date/?ref=gh-awesome-ai)，查看大家在等的模型是否已经发布。免费，无需注册，评分采用 CC BY 4.0 许可。
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
 * [LLM Cost](https://llmcost.tech/)：输入每次请求的输入和输出 Token 数以及每天的请求次数，即可估算并比较 100 多个模型的单次和每月 API 费用。免费免注册。[价格数据](https://llmcost.tech/prices.json)以 JSON 格式提供，采用 CC BY 4.0 许可。
 * [Mode VC LLM Inference Cost Calculator](https://modevc.com/tools/llm-inference-calculator)：根据请求量和输入、输出 token 数估算每月模型开支与单用户成本。可调整提示词缓存命中比例，或将部分请求分给低价模型，比较不同方案。毛利率估算仅从收入中扣除模型费用。浏览器端免费使用，无需账号或 API Key。
