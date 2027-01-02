@@ -115,7 +115,7 @@
 	* [GPT-Live](https://developers.openai.com/api/docs/models/gpt-live-1.1)：面向开发者的实时语音对话模型。GPT-Live-1.1 可在说话时继续听用户输入，适合需要随时插话或切换语言的语音助手。
 	* [Hume AI](https://www.hume.ai/)：能识别语音情绪的 AI 模型，提供 API。提供了一个 [在线演示](https://demo.hume.ai/)，可以与 AI 机器人语音对话。
 * [Artificial Analysis](https://artificialanalysis.ai/)：大模型性能多维度测评排行榜。
-* [SuperIndex](https://superindex.app/?ref=gh-awesome-ai)：把公开基准测试结果合成一个 0 到 100 的分数给大模型排名，每项结果都链接到来源，并列出 API 价格。另有 [发布时间页](https://superindex.app/zh/release-date/?ref=gh-awesome-ai)，查看大家在等的模型是否已经发布。免费，无需注册，评分采用 CC BY 4.0 许可。
+* [SuperIndex](https://superindex.app/)：汇总公开基准测试结果，将六类得分等权平均，按 0 到 100 分为大模型排名。可免费查看榜单、对比 API 价格。
 * [InferenceBench](https://inferencebench.io)：大模型推理成本与性能对比排行榜，涵盖模型、GPU 与云服务商的价格、吞吐、上下文窗口与投资回报（ROI）分析。
 * [LLM Cost](https://llmcost.tech/)：输入每次请求的输入和输出 Token 数以及每天的请求次数，即可估算并比较 100 多个模型的单次和每月 API 费用。免费免注册。[价格数据](https://llmcost.tech/prices.json)以 JSON 格式提供，采用 CC BY 4.0 许可。
 * [Mode VC LLM Inference Cost Calculator](https://modevc.com/tools/llm-inference-calculator)：根据请求量和输入、输出 token 数估算每月模型开支与单用户成本。可调整提示词缓存命中比例，或将部分请求分给低价模型，比较不同方案。毛利率估算仅从收入中扣除模型费用。浏览器端免费使用，无需账号或 API Key。
@@ -270,7 +270,7 @@
 	* [BriefGuard](https://briefguard.kasumi-lab.duckdns.org)：把 README 或功能需求交给编程智能体之前，可先用它检查文档。它按 12 项规则加权评分（满分 10 分），标出相关行并给出修改建议。免费，无需登录，不调用模型，也不保存原文。
 	* [SuZhe AI Pricing MCP](https://github.com/suzhe-ai/ai-pricing-mcp)：在 Claude Code、Codex 或 Cursor 中比较大模型 API 价格和订阅方案，查看服务状态，排查常见错误。免费、只读，无需认证。可连接远程服务（`https://suzhe.ai/mcp`），也可在本地运行 `uvx suzhe-ai-pricing`。
 	* [PasteShield](https://github.com/963239327/pasteshield-secret-sanitizer)：内容发给 AI 之前，在本地把 API Key、Token、数据库连接串和内网 IP 换成占位符，收到回复后再还原成真实值。提供 [VS Code 扩展](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer)、[Chrome 扩展](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde)、命令行工具、MCP 服务器，以及 Claude Code、Cursor、Codex 等智能体的 Hook。规则匹配可能漏掉特殊格式的密钥，发送前请检查脱敏后的内容。核心免费，采用 MIT 许可，Pro 版 9 美元买断。
-	* [Clew](https://github.com/RutaTang/Clew)：开源的集成理解环境（IUE），用来阅读、探索和理解 AI 生成与人写的代码。
+	* [Clew](https://github.com/RutaTang/Clew)：代码阅读工具，可用架构图、函数调用图和文件依赖图了解项目，也可跟随 AI 规划的路线阅读源码。采用 MIT 许可。
 
 
 
